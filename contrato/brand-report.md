@@ -1,65 +1,73 @@
 # Instituto Urupema — relatório da marca
 
-Estado em 16 dez 2026, contrato 2.4.1. Reescrito inteiro a cada sessão.
+Estado em 16 dez 2026, contrato 3.0.0. Reescrito inteiro a cada sessão.
 
 ## Estágio atual
 
-COMMIT DIRECTION: três direções e o piso genérico apresentados ao dono em pranchas; aguardando ratificação. Critérios de direção confirmados pelo dono em 16 dez 2026; Urucum mantido como cor da decisão.
+PACKAGE entregue na direção **Malha de estado**, ratificada pelo dono em 16 dez 2026 junto com os nomes de função das cores neutras. A mudança de famílias tipográficas e de paleta base é de primeiro número e, pela governança do contrato, pede aprovação da direção do Instituto antes de ir para a `main`.
 
 | Estágio | Estado | Observação |
 |---|---|---|
-| GROUND | satisfeito | briefing mestre, contrato e guia publicados |
+| GROUND | satisfeito | briefing mestre, contrato e guia |
 | FRAME | satisfeito | quatro critérios pareados confirmados pelo dono |
-| DIVERGE | satisfeito | três linhagens em prancha, mesmas peças e mesmo conteúdo, ao lado do piso |
-| COMMIT DIRECTION | provisório | recomendação: malha de estado, absorvendo o vocabulário de registro e a peneira como momento narrativo |
-| BUILD SYSTEM em diante | obsoleto | tipo de título, neutros e elemento de superfície serão refeitos; símbolo, regra da decisão, registro, arquitetura e voz permanecem |
+| DIVERGE | satisfeito | três linhagens em prancha ao lado do piso |
+| COMMIT DIRECTION | satisfeito | dono ratificou; vocabulário de registro (voz mono, rodapé assinado, tabela de estado) absorvido |
+| BUILD SYSTEM | satisfeito | tipografia, neutros, malha de estado, carimbo e ícones refeitos; símbolo, regra da decisão, registro, arquitetura e voz preservados |
+| TEST IN USE | satisfeito | todas as peças declaradas renderizadas e julgadas às cegas |
+| PACKAGE | provisório | guia e contrato refeitos e checados; falta dado real nas peças públicas e a barra de mercado |
 
-## Direções
+## Critérios de direção em vigor
 
-Julgadas por dois contextos isolados, às cegas, par a par, em ordens invertidas; os dois chegaram à mesma ordem. Não é evidência de público.
+1. Computacional, mas não cyber.
+2. Do futuro, mas não da moda.
+3. De confiança, mas não cartorial nem editorial: prova como estado de sistema.
+4. Brasileira pelo método, mas não artesanal: a malha é estrutura de dados.
 
-1. **Malha de estado** (recomendada). A malha do símbolo continua como grade endereçável em que cada barra é uma unidade real — acelerador, nó, execução — acesa, apagada ou em decisão. Único dispositivo que serve de expressão e de instrumento. Defeito a corrigir na construção: onde a malha não codifica um dado (capa do site, card), ela vira padrão e se aproxima de trama; regra a escrever: nenhuma malha sem legenda contável.
-2. **Peneira**. Dado bruto atravessa o critério e sai ordenado. A mais ligada ao nome; os grãos soltos leem como confete ou material peneirado e somem em tela densa. Fica como momento narrativo, não como sistema.
-3. **Registro**. A prova tipográfica como protagonista. Melhor vocabulário de prova como estado; sem malha, serve a qualquer laboratório e puxa para ferramenta de desenvolvedor e cripto. Seu rodapé assinado e a tabela de estado entram na direção recomendada.
-4. **Piso genérico** (gradiente, rede de pontos). Perdeu para as três em todos os critérios.
+Evitar a leitura de editora ou fundação cultural, de SaaS ou fintech genérico, de empresa de cibersegurança.
 
-Barra: não foi possível inspecionar identidades reais do mercado nesta sessão; a comparação foi feita contra o piso e os critérios. Lacuna aberta.
+## O que mudou
 
-## Veredito da auditoria
+- Títulos em Space Grotesk; a serifa (Newsreader) e o itálico saíram. JetBrains Mono entra como voz de registro: rótulo, identificador, dado, data, legenda de malha.
+- Neutros frios e nomeados pela função: Campo claro, Superfície, Campo escuro. Urucum mantém o nome e ficou mais vivo (#F2551C). Dois campos: o escuro abre, o claro lê.
+- Malha de estado no lugar do símbolo ampliado e das pílulas de fundo: cada barra é uma unidade real, com legenda contável; sem dado, sem malha. O símbolo passa a aparecer sempre inteiro.
+- Carimbo redesenhado com a letra nova. `simbolo-campo*.svg` e as fontes Newsreader foram retirados.
+- As malhas são SVG estático nas páginas (o guia não leva script); `docs/modelos/malha-estado.svg` é o exemplo editável.
 
-**Reprovado** para a percepção pedida (digital, IA, alta computação, futuro). **Aprovado** em confiança institucional e acabamento. Nível da correção: **direção** — não se resolve ajustando peças.
+## Quem julgou
 
-Quem julgou: contexto isolado, às cegas, só com as telas do guia e sete aplicações; leitura do autor em seguida. Não é evidência de público.
+Dois contextos isolados, às cegas, par a par contra a identidade anterior nas mesmas 17 peças, em ordens invertidas. Os dois deram vitória clara ao sistema novo: lido como laboratório de IA e computação, empresa de infraestrutura para desenvolvedores, instituto técnico de pesquisa; o anterior, como fundação cultural, editora, consultoria. Não é evidência de público. As correções feitas depois desse julgamento foram inspecionadas só pelo autor.
 
-- Com o texto coberto, a identidade foi lida como editora ou fundação cultural, estúdio de design ou marca artesanal, e instituto de políticas públicas. Tecnologia não apareceu entre as três primeiras leituras.
-- O que empurra para "antigo", em ordem de peso: a serifa de título (Newsreader) em escala monumental; os neutros quentes de papel (Palha, Areia, Tinta) com terracota; as pílulas grandes em Areia atrás dos títulos, lidas como ornamento; margens de livro.
-- O que já puxa para tecnologia: o símbolo (lido sem explicação como grade ou chip com uma célula ativa), a Space Grotesk em dados e interface, as telas de Forja e Infraestrutura. O símbolo aparece pequeno demais para contrapor as outras camadas.
-- Brasil: a identidade evita o folclore, mas o lugar só existe nos nomes das cores; terracota sobre creme é genérico em qualquer país.
-- Causa na origem: o contrato define a marca por critério, soberania, prova e acesso, e lista o que excluir (neon, brilho, gradiente, estética cyber) sem nenhuma percepção positiva de computação. O trabalho entregue cumpre o contrato; o contrato é que não pede o que o dono pede.
+Defeitos apontados e corrigidos: cronograma da capa da proposta em desacordo com a tabela; malha sem estado variável na tela da Forja (removida); conta de horas do certificado; legenda do crachá; malha cortada no site no celular; semana do alerta divergente entre capa e miolo do relatório; rótulo do gráfico sobre a linha.
 
-## Proposta de evolução (confirmada pelo dono)
+Apontado e mantido, para decisão do dono:
 
-Preservar: nome, símbolo e sua construção, a regra "uma decisão em Urucum", o registro ao fim das peças oficiais, a arquitetura de produtos, a identidade verbal.
-
-Substituir: a voz tipográfica institucional, os neutros de campo, o elemento de superfície e os nomes de cor que descrevem material artesanal.
-
-Critérios de direção propostos, a confirmar pelo dono antes de qualquer rota:
-
-1. Computacional, mas não cyber: lê-se como quem opera máquina e modelo, sem neon, cadeado ou circuito.
-2. Do futuro, mas não da moda: não se parece com a startup do ano.
-3. De confiança, mas não cartorial nem editorial: a prova aparece como estado de sistema, não como papel timbrado.
-4. Brasileira pelo método, mas não artesanal: a malha é estrutura de dados, não fibra.
-
-Leituras a evitar: editora ou fundação cultural; SaaS ou fintech genérico; empresa de cibersegurança.
-
-## Pendências
-
-- Dono: ratificar a direção recomendada ou redirecionar.
-- Dono: quais números reais o Instituto pode mostrar em público (aceleradores, nós, parceiros, execuções). A malha só aparece com dado verdadeiro.
-- Dono: aceitar os nomes de papel para as cores neutras (Campo escuro, Campo claro, Superfície) no lugar de Tinta, Palha e Areia; Urucum mantém o nome.
-- Barra de referência do mercado brasileiro ainda não inspecionada.
-- Fotografia em `docs/fotografia/` segue provisória.
+- Risco moderado de leitura "ferramenta de desenvolvedor" nas telas de produto: grotesca com mono sobre escuro é o uniforme atual do setor. O que segura a diferença é a malha com dado real e o registro.
+- Carimbo circular lido como ornamento cartorial ao lado do selo de verificação. Mantido por ser instrumento de autoria em convênios; pode sair das peças digitais.
+- Formação no celular e Forja: um avaliador preferiu a versão anterior nessas duas, por margem pequena (mais calor para o público de formação; Forja mais limpa).
+- Assinatura de e-mail em Arial: limite do meio.
 
 ## Maturidade por ponto de contato
 
-Todos os onze pontos de contato têm peça renderizada no guia, no nível "protótipo testado" dentro da direção atual; nenhum cumpre a percepção computacional. Produto Forja e painel de infraestrutura são os mais próximos e servem de ponto de partida.
+| Ponto de contato | Maturidade | Nota |
+|---|---|---|
+| Site institucional (mesa e celular) | protótipo testado | números da malha são de exemplo |
+| Proposta, edital e convênio | protótipo testado | |
+| Relatório técnico | protótipo testado | |
+| Forja, evidência de execução | protótipo testado | sem malha: a tela não tem estado contável além da linhagem |
+| Infraestrutura, painel | protótipo testado | números de exemplo |
+| Formação e certificado | protótipo testado | foto provisória |
+| Parceria, coassinatura | protótipo testado | marcas de parceiros são substitutas neutras |
+| Selo de verificação | protótipo testado | |
+| Carimbo e relevo seco | master final em SVG | relevo físico não testado |
+| Apresentação | protótipo testado | |
+| Favicon, avatar, assinatura de e-mail, card, crachá, fundo escuro | protótipo testado | crachá em cena é composição sobre foto, não objeto produzido |
+| Símbolo e assinaturas | master final em SVG | geometria inalterada; só cor |
+
+## Pendências
+
+- Dono: quais números reais o Instituto pode mostrar em público (aceleradores, nós, parceiros, execuções, horas). Até lá, nenhuma malha com número de exemplo vai para peça pública; a peça sai tipográfica.
+- Direção do Instituto: aprovar a versão 3.0.0 (fontes e paleta base) antes da publicação na `main`.
+- Dono: manter ou retirar o carimbo circular das peças digitais.
+- Barra de referência do mercado brasileiro ainda não inspecionada; a comparação foi contra a identidade anterior, o piso e os critérios.
+- Fotografia em `docs/fotografia/` segue provisória.
+- Quem mantém o site e os produtos reais: trocar tokens (`docs/cores/tokens.css`) e fontes (`docs/fontes/`) e remover a serifa; este repositório não edita esses sistemas.
