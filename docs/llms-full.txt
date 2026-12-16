@@ -2,7 +2,7 @@
 
 > Tudo o que um assistente precisa para gerar peça, tela, código ou texto em nome do Instituto Urupema, instituição brasileira de pesquisa, infraestrutura computacional e formação em dados e IA. Em caso de diferença, vale o guia ilustrado em https://urupema.github.io/marca/
 
-Versão 3.2.0 · 16 dez 2026. Peças em português do Brasil.
+Versão 3.3.0 · 16 dez 2026. Peças em português do Brasil.
 
 A marca deve ser lida como instituição de computação e IA, atual e confiável. Não pode parecer editora ou fundação cultural, SaaS ou fintech genérico, nem empresa de cibersegurança. O nome indígena (urupema é a peneira) informa o método, uma malha que decide o que passa, e nunca vira grafismo ou vocabulário pseudoindígena.
 
@@ -67,7 +67,8 @@ Regras:
 - Space Grotesk: títulos (peso 500) e texto corrido (peso 400), interface e o nome na assinatura.
 - JetBrains Mono: o que se pode conferir — rótulo, identificador, versão, data, hora, contagem, número de tabela, legenda de malha, registro. Nunca em título nem em texto corrido.
 - Sem serifa e sem itálico em nenhuma peça.
-- Substitutas em arquivos que terceiros editam sem as fontes da marca: Arial no lugar da Space Grotesk, Courier New no lugar da JetBrains Mono.
+- Onde as fontes da marca podem não carregar, como arquivos que terceiros editam e e-mails, declare Arial depois da Space Grotesk e Courier New depois da JetBrains Mono, com os mesmos papéis.
+- Em telas de produto, o rótulo de um campo de formulário é texto que se lê para agir: Space Grotesk, caixa normal. A JetBrains Mono fica no metadado da tela: estado, identificador, registro, código.
 - Um salto de escala por peça: o título grande tem pelo menos três vezes o tamanho do texto; o resto em dois ou três tamanhos.
 - Títulos grandes com quebra de linha pelo sentido, sem palavra sozinha na última linha, alinhados à esquerda. Nada centralizado por hábito.
 
@@ -78,6 +79,7 @@ Regras:
 | Título | Space Grotesk, 24–40 px, peso 500, entrelinha 1,1, espaçamento −0,02 em |
 | Corpo | Space Grotesk, 16–19 px ou 10–11 pt, peso 400, entrelinha 1,5, linha de 60–72 caracteres |
 | Apoio | Space Grotesk, 14–15 px, peso 400, em Texto reduzido |
+| Campo de formulário | Space Grotesk, 14–15 px, peso 500, caixa normal |
 | Rótulo | JetBrains Mono, 10–12 px, peso 500, caixa alta, espaçamento 0,05 em |
 | Dado | JetBrains Mono, peso 400–500; em números grandes, espaçamento −0,04 em |
 
@@ -164,6 +166,7 @@ Carregue `https://urupema.github.io/marca/cores/tokens.css` (e `https://urupema.
 | `--fonte-sistema` / `--fonte-registro` | Space Grotesk / JetBrains Mono, com substitutas |
 | `--color-state-ok` / `--color-state-warning` / `--color-state-failure` | estados de produto, sempre com rótulo |
 
+- Tema em produto: tela de operação (painel, monitoramento) abre em Campo escuro. Documentação e leitura longa oferecem os dois temas e seguem a preferência do sistema. Fluxo curto de decisão (entrada, cadastro, consentimento) fica num campo só do começo ao fim.
 - Tema escuro: classe `escuro` (ou `data-tema="escuro"`) na peça ou seção; `claro` volta ao campo claro dentro dela.
 - Classes de componentes.css, que já aplicam os tamanhos da tabela de tipografia: `monumental`, `exibicao`, `titulo`, `corpo`, `apoio`, `rotulo`, `dado`, `registro`, `selo`, `malha-estado`, `barra-decisao`, `acao`, `acao cheia`, `estado correto|atencao|falha|neutro`.
 - Ícones: traço de 1,5 px no tamanho de 24 px, pontas e cantos arredondados, sem copiar o símbolo; estados sempre com rótulo de texto.
@@ -227,7 +230,15 @@ Apresentação média: "O Instituto Urupema é uma instituição brasileira de p
 | Programa (de pesquisa, educação ou impacto; ex.: Trilha de engenharia de dados do Instituto Urupema) | nome descritivo + "do Instituto Urupema" | sem assinatura própria; nome próprio só com público externo recorrente e horizonte de vários anos |
 | Componente técnico | sem nome público; descrito pela função | — |
 
-- Sistemas usam o próprio ícone ([Forja](https://urupema.github.io/marca/logo/forja-icone.svg), [IdP](https://urupema.github.io/marca/logo/idp-icone.svg), [Chat](https://urupema.github.io/marca/logo/chat-icone.svg)), nunca o símbolo inteiro.
+- Onde só cabe um ícone (aba do navegador, aplicativo, barra de navegação compacta), o sistema usa o próprio ícone, nunca o símbolo do Instituto sozinho. Onde cabe a assinatura (tela de entrada, cabeçalho largo), usa a assinatura do sistema, negativa sobre Campo escuro.
+
+| Sistema | Assinatura | Assinatura negativa | Ícone |
+|---|---|---|---|
+| IdP Urupema | [SVG](https://urupema.github.io/marca/logo/idp-assinatura.svg) | [SVG](https://urupema.github.io/marca/logo/idp-assinatura-negativa.svg) | [SVG](https://urupema.github.io/marca/logo/idp-icone.svg) · [PNG 32](https://urupema.github.io/marca/logo/idp-icone-32.png) · [PNG 180](https://urupema.github.io/marca/logo/idp-icone-180.png) · [PNG 512](https://urupema.github.io/marca/logo/idp-icone-512.png) |
+| Chat Urupema | [SVG](https://urupema.github.io/marca/logo/chat-assinatura.svg) | [SVG](https://urupema.github.io/marca/logo/chat-assinatura-negativa.svg) | [SVG](https://urupema.github.io/marca/logo/chat-icone.svg) · [PNG 32](https://urupema.github.io/marca/logo/chat-icone-32.png) · [PNG 180](https://urupema.github.io/marca/logo/chat-icone-180.png) · [PNG 512](https://urupema.github.io/marca/logo/chat-icone-512.png) |
+| Forja | [SVG](https://urupema.github.io/marca/logo/forja-assinatura.svg) | [SVG](https://urupema.github.io/marca/logo/forja-assinatura-negativa.svg) | [SVG](https://urupema.github.io/marca/logo/forja-icone.svg) · [PNG 32](https://urupema.github.io/marca/logo/forja-icone-32.png) · [PNG 180](https://urupema.github.io/marca/logo/forja-icone-180.png) · [PNG 512](https://urupema.github.io/marca/logo/forja-icone-512.png) |
+
+- Arquivos do ícone por uso: SVG na aba do navegador; PNG 32 para o .ico e navegadores antigos; PNG 180 para `apple-touch-icon`; PNG 512 para o manifesto de aplicativo web.
 - Com parceiros, ninguém muda a cor de ninguém. O Instituto lidera: a assinatura dele vem primeiro, parceiros depois de "com" ou "em parceria com", menores. O parceiro lidera: a assinatura horizontal do Instituto entra na fila, na mesma altura visual. Paridade: duas assinaturas da mesma altura visual separadas por um filete vertical, com uma célula de cada lado.
 
 ## Modelos prontos em HTML
@@ -252,7 +263,7 @@ Abra, troque o texto e imprima ou salve em PDF; os números são ilustrativos.
 - [ ] Nenhum número, nome, parceiro ou resultado inventado; o que falta está como `[DADO A CONFIRMAR: ...]`, e a peça volta ao responsável antes de publicar.
 - [ ] No máximo um elemento em Urucum, e nenhum sobre Superfície.
 - [ ] Logo de arquivo pronto, versão certa para o fundo, sem alteração.
-- [ ] Space Grotesk e JetBrains Mono nos papéis certos; nenhuma serifa ou itálico.
+- [ ] Space Grotesk e JetBrains Mono nos papéis certos (rótulo de campo de formulário em Space Grotesk); nenhuma serifa ou itálico.
 - [ ] Malha só com contagem real, inteira e com legenda que bate com o número de barras.
 - [ ] Peça oficial termina em registro.
 - [ ] Nenhuma palavra da lista "não usamos"; afirmações com fonte, número ou mecanismo.

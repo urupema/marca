@@ -505,7 +505,8 @@
     <li>Um salto de escala por peça: o título grande tem pelo menos três vezes o tamanho do texto; o resto fica em dois ou três tamanhos.</li>
     <li>Títulos grandes são compostos à mão: quebra de linha pelo sentido, sem palavra sozinha na última linha, alinhados à esquerda.</li>
     <li>O que se pode conferir vai na fonte de registro: identificador, versão, data, hora, contagem. O que se afirma vai na Space Grotesk.</li>
-    <li>Em arquivos que terceiros editam sem as fontes da marca, use Arial no lugar da Space Grotesk e Courier New no lugar da JetBrains Mono, com os mesmos papéis.</li>
+    <li>Onde as fontes da marca podem não carregar, como arquivos que terceiros editam e e-mails, declare Arial depois da Space Grotesk e Courier New depois da JetBrains Mono, com os mesmos papéis.</li>
+    <li>Em telas de produto, o rótulo de um campo de formulário é texto que se lê para agir: Space Grotesk, caixa normal. A JetBrains Mono fica no metadado da tela: estado, identificador, registro, código.</li>
   </ol>
 
   <h3 class="bloco">Tamanhos por papel</h3>
@@ -515,6 +516,7 @@
         <div><p class="nome-papel">Título<span>Space Grotesk, <span class="nb">24–40&nbsp;px</span>, peso 500, entrelinha 1,1, espaçamento −0,02 em</span></p><span style="font:500 32px/1.1 var(--sis);letter-spacing:-.02em">A análise vai até o dado</span></div>
         <div><p class="nome-papel">Corpo<span>Space Grotesk, <span class="nb">16–19&nbsp;px</span> ou <span class="nb">10–11&nbsp;pt</span>, peso 400, entrelinha 1,5, linha de <span class="nb">60–72</span> caracteres</span></p><span style="font-size:17px">Cada participante mantém sua base no próprio ambiente. As consultas conjuntas rodam no local de origem.</span></div>
         <div><p class="nome-papel">Apoio<span>Space Grotesk, <span class="nb">14–15&nbsp;px</span>, peso 400, Texto reduzido</span></p><span style="font-size:15px;color:var(--reduzida)">Infraestrutura computacional própria, operada pela equipe do Instituto.</span></div>
+        <div><p class="nome-papel">Campo de formulário<span>Space Grotesk, <span class="nb">14–15&nbsp;px</span>, peso 500, caixa normal</span></p><span style="font:500 15px/1.4 var(--sis)">E-mail institucional</span></div>
         <div><p class="nome-papel">Rótulo<span>JetBrains Mono, <span class="nb">10–12&nbsp;px</span>, peso 500, caixa alta, espaçamento 0,05 em</span></p><span class="rotulo">Política · Origem · Evidência</span></div>
         <div><p class="nome-papel">Dado<span>JetBrains Mono, peso <span class="nb">400–500</span>; em números grandes, espaçamento −0,04 em</span></p><span class="dado" style="font-size:22px;font-weight:500">99,94% · 46 de 64 · <span class="nb">IU-RT-2026-007</span></span></div>
       </div>
@@ -611,6 +613,7 @@
   <ol class="regras">
     <li><b>Ícones:</b> traço de 1,5&nbsp;px no tamanho de 24&nbsp;px, pontas e cantos arredondados, sem copiar o símbolo. Estados de permissão, origem, revogação e evidência sempre com rótulo.</li>
     <li><b>Gráficos:</b> em Campo escuro e tons de Superfície, com uma única série ou valor em Urucum. Toda figura traz fonte, versão do dado e data no rodapé.</li>
+    <li><b>Tema claro e escuro:</b> tela de operação (painel, monitoramento) abre em Campo escuro. Documentação e leitura longa oferecem os dois temas e seguem a preferência do sistema. Fluxo curto de decisão (entrada, cadastro, consentimento) fica num campo só do começo ao fim.</li>
     <li><b>Diagramas:</b> origem e circulação de dados se desenham como trilha entre entidades com nome, com direção e data.</li>
     <li><b>Movimento:</b> barras entram por eixos retos e travam na malha, sem elasticidade; uma barra muda de estado acendendo ou apagando no lugar, e o Urucum entra por último. De 160 a 280&nbsp;ms nas interações, de 400 a 700&nbsp;ms na assinatura animada. Com movimento reduzido, o estado final aparece de uma vez.</li>
   </ol>
@@ -791,7 +794,8 @@
   </div>
   <ol class="regras">
     <li>Cada sistema com tela ou aplicativo próprio recebe, para sempre, uma das oito barras de fora da malha: a dele fica em Campo claro, o centro em Urucum. Forja, IdP e Chat têm as três de cima; as próximas seguem a ordem de leitura. A barra de um sistema desativado não volta a ser usada.</li>
-    <li>No ícone, na barra de navegação e na tela de entrada de um sistema, use o ícone do sistema; o símbolo inteiro é só do Instituto.</li>
+    <li>Onde só cabe um ícone (aba do navegador, aplicativo, barra de navegação compacta), use o ícone do sistema, nunca o símbolo do Instituto sozinho. Onde cabe a assinatura (tela de entrada, cabeçalho largo), use a assinatura do sistema, negativa sobre Campo escuro.</li>
+    <li>Arquivos do ícone por uso: SVG na aba do navegador; PNG 32 para o .ico e navegadores antigos; PNG 180 para o ícone da tela inicial do iPhone; PNG 512 para o manifesto de aplicativo web.</li>
     <li>Componentes internos não recebem nome público nem ícone; são descritos pela função.</li>
     <li>Iniciativa que não passa no teste da urupema (tecnologia bruta entra, passa por critério, vira valor para quem precisa) não recebe nome nem assinatura.</li>
   </ol>
