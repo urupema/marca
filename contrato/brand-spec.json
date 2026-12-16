@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 5,
-    "version": "3.0.0",
+    "version": "3.1.0",
     "brand_name": "Instituto Urupema",
     "tier": "full",
     "touchpoints": [
@@ -13,7 +13,7 @@
       "education and work: landing page, learning track, certificate and job-placement communication",
       "partnership: co-branding with universities, government, companies and social organisations",
       "verification seal: digital and print versions",
-      "institutional stamp and blind embossing",
+      "institutional stamp and blind embossing: paper only",
       "institutional presentation",
       "micro-applications: favicon, avatar, email signature, social card, badge, dark background"
     ]
@@ -544,7 +544,7 @@
         "symbol": "16 px with the pixel-fitted favicon; 20 px with the master; 6 mm in print",
         "horizontal_signature": "symbol at least 44 px tall on screen or 8.5 mm in print (drawing about 160 px or 30 mm wide), so that INSTITUTO stays legible; below that, the symbol alone",
         "vertical_signature": "the same minimum symbol height: 44 px or 8.5 mm",
-        "stamp": "40 mm diameter; on screen from 160 px; below that, the symbol in one colour",
+        "stamp": "40 mm diameter; below that, the symbol in one colour",
         "stamp_basis": "At 25 mm the lower ring text measured 0.6 mm cap height and the inner ring 0.13 mm; 40 mm is the smallest size at which the upper text reaches 1.6 mm and the inner ring 0.2 mm."
       },
       "variants": "Campo escuro and Urucum on light, with INSTITUTO in Texto reduzido; Campo claro and Urucum on Campo escuro; one colour Campo escuro for stamp, blind embossing and engraving; one colour Campo claro on dark. Stamp lettering is Space Grotesk 500 in outline.",
@@ -552,7 +552,8 @@
         "Do not redraw, rotate, mirror, respace or reorder the bars; do not place letters inside the symbol.",
         "The symbol is always whole: never cropped, never enlarged into a field, never a pattern or texture. What extends across a surface is the malha de estado, not the symbol.",
         "The whole symbol belongs to the Institute alone; systems use their system icon, never the symbol.",
-        "The signature carries no fixed sector descriptor."
+        "The signature carries no fixed sector descriptor.",
+        "The stamp exists only on paper, inked or blind-embossed on hand-signed documents; it never appears in a PDF, screen, slide or digital certificate, where authorship is carried by the record and the verification seal."
       ]
     },
     "composition": {

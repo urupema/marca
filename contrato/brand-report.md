@@ -1,6 +1,6 @@
 # Instituto Urupema — relatório da marca
 
-Estado em 16 dez 2026, contrato 3.0.0. Reescrito inteiro a cada sessão.
+Estado em 16 dez 2026, contrato 3.1.0. Reescrito inteiro a cada sessão.
 
 ## Estágio atual
 
@@ -30,7 +30,7 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou fintech genérico
 - Títulos em Space Grotesk; a serifa (Newsreader) e o itálico saíram. JetBrains Mono entra como voz de registro: rótulo, identificador, dado, data, legenda de malha.
 - Neutros frios e nomeados pela função: Campo claro, Superfície, Campo escuro. Urucum mantém o nome e ficou mais vivo (#F2551C). Dois campos: o escuro abre, o claro lê.
 - Malha de estado no lugar do símbolo ampliado e das pílulas de fundo: cada barra é uma unidade real, com legenda contável; sem dado, sem malha. O símbolo passa a aparecer sempre inteiro.
-- Carimbo redesenhado com a letra nova. `simbolo-campo*.svg` e as fontes Newsreader foram retirados.
+- Carimbo redesenhado com a letra nova e restrito ao papel (decisão do dono): saiu da proposta e do certificado; em peça digital a autoria é o registro e o selo de verificação. `simbolo-campo*.svg` e as fontes Newsreader foram retirados.
 - As malhas são SVG estático nas páginas (o guia não leva script); `docs/modelos/malha-estado.svg` é o exemplo editável.
 
 ## Quem julgou
@@ -42,7 +42,6 @@ Defeitos apontados e corrigidos: cronograma da capa da proposta em desacordo com
 Apontado e mantido, para decisão do dono:
 
 - Risco moderado de leitura "ferramenta de desenvolvedor" nas telas de produto: grotesca com mono sobre escuro é o uniforme atual do setor. O que segura a diferença é a malha com dado real e o registro.
-- Carimbo circular lido como ornamento cartorial ao lado do selo de verificação. Mantido por ser instrumento de autoria em convênios; pode sair das peças digitais.
 - Formação no celular e Forja: um avaliador preferiu a versão anterior nessas duas, por margem pequena (mais calor para o público de formação; Forja mais limpa).
 - Assinatura de e-mail em Arial: limite do meio.
 
@@ -66,8 +65,7 @@ Apontado e mantido, para decisão do dono:
 ## Pendências
 
 - Dono: quais números reais o Instituto pode mostrar em público (aceleradores, nós, parceiros, execuções, horas). Até lá, nenhuma malha com número de exemplo vai para peça pública; a peça sai tipográfica.
-- Direção do Instituto: aprovar a versão 3.0.0 (fontes e paleta base) antes da publicação na `main`.
-- Dono: manter ou retirar o carimbo circular das peças digitais.
+- Direção do Instituto: aprovar a mudança de fontes e paleta base (3.0.0 em diante) (fontes e paleta base) antes da publicação na `main`.
 - Barra de referência do mercado brasileiro ainda não inspecionada; a comparação foi contra a identidade anterior, o piso e os critérios.
 - Fotografia em `docs/fotografia/` segue provisória.
 - Quem mantém o site e os produtos reais: trocar tokens (`docs/cores/tokens.css`) e fontes (`docs/fontes/`) e remover a serifa; este repositório não edita esses sistemas.

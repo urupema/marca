@@ -37,10 +37,9 @@
   td.n, th.n { text-align: right; }
   td.n { font-family: var(--fonte-registro); font-size: .94em; }
   tr.total td { border-bottom: 0; border-top: 1px solid var(--papel-texto); font-weight: 600; }
-  .assinaturas { display: grid; grid-template-columns: 1fr 1fr 34mm; column-gap: 8mm; align-items: end; margin-top: auto; padding-top: 10mm; }
+  .assinaturas { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; align-items: end; margin-top: auto; padding-top: 10mm; }
   .assinaturas .linha { border-top: 1px solid var(--papel-texto); padding-top: 2mm; font-size: 8.5pt; }
   .assinaturas .linha b { display: block; font-weight: 600; font-size: 9pt; }
-  .assinaturas img { width: 30mm; opacity: .92; }
   .miolo .registro { margin-top: 8mm; --colunas: 5; }
   .folio { position: absolute; right: 18mm; bottom: 9mm; font-size: 8pt; color: var(--papel-texto-secundario); }
 </style>
@@ -102,7 +101,6 @@
   <div class="assinaturas">
     <div class="linha"><b>Pelo Instituto Urupema</b>Diretoria de Pesquisa e Desenvolvimento</div>
     <div class="linha"><b>Pela parte parceira</b>Nome e cargo</div>
-    <img src="../logo/carimbo.svg" alt="Carimbo institucional do Instituto Urupema">
   </div>
 
   <dl class="registro">
