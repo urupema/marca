@@ -1,6 +1,6 @@
 # Instituto Urupema — relatório da marca
 
-Estado em 16 dez 2026, contrato 3.2.0. Reescrito inteiro a cada sessão.
+Estado em 16 dez 2026, contrato 3.3.0. Reescrito inteiro a cada sessão.
 
 ## Estágio atual
 
@@ -32,6 +32,7 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou fintech genérico
 - Malha de estado no lugar do símbolo ampliado e das pílulas de fundo: cada barra é uma unidade real, com legenda contável; sem dado, sem malha. O símbolo passa a aparecer sempre inteiro.
 - Carimbo redesenhado com a letra nova e restrito ao papel (decisão do dono): saiu da proposta e do certificado; em peça digital a autoria é o registro e o selo de verificação. `simbolo-campo*.svg` e as fontes Newsreader foram retirados.
 - Para assistentes de IA: `docs/llms.txt` (resumo e índice) e `docs/llms-full.txt` (guia completo em texto, com variáveis CSS, construção da malha, exemplos de texto e lista de conferência). `ferramentas/checar_llms.py` falha quando divergem do contrato, de `tokens.json` ou do guia. Testado com um assistente isolado gerando um card só a partir do `llms-full.txt`: saiu na marca, sem número inventado; as lacunas que ele apontou foram fechadas.
+- 3.3.0, a partir da aplicação no IdP: o rótulo de campo de formulário é texto (Space Grotesk, caixa normal), a mono fica no metadado da tela; tema por tipo de tela (operação em Campo escuro, documentação com os dois temas, fluxo curto de decisão num campo só); assinatura do sistema onde ela cabe e ícone onde só cabe ícone, com o arquivo de ícone por uso; substitutas Arial e Courier New também em e-mail. Regra de tema derivada de "o escuro abre, o claro lê", ratificada pelo dono em 16 dez 2026.
 - As malhas são SVG estático nas páginas (o guia não leva script); `docs/modelos/malha-estado.svg` é o exemplo editável.
 
 ## Quem julgou
@@ -62,6 +63,7 @@ Apontado e mantido, para decisão do dono:
 | Apresentação | protótipo testado | |
 | Favicon, avatar, assinatura de e-mail, card, crachá, fundo escuro | protótipo testado | crachá em cena é composição sobre foto, não objeto produzido |
 | Símbolo e assinaturas | master final em SVG | geometria inalterada; só cor |
+| IdP (login, e-mail, documentação) | aplicado em produção (branch) | tema Keycloak, e-mail e site em urupema/idp; suíte e2e e axe WCAG 2.1 AA passaram |
 
 ## Pendências
 
@@ -69,4 +71,5 @@ Apontado e mantido, para decisão do dono:
 - Direção do Instituto: aprovar a mudança de fontes e paleta base (3.0.0 em diante) (fontes e paleta base) antes da publicação na `main`.
 - Barra de referência do mercado brasileiro ainda não inspecionada; a comparação foi contra a identidade anterior, o piso e os critérios.
 - Fotografia em `docs/fotografia/` segue provisória.
+- Contrato e guia divergem nos tamanhos de Monumental, Exibição, Título e Rótulo; o guia é o que os leitores usam. Alinhar o contrato ao guia na próxima revisão.
 - Quem mantém o site e os produtos reais: trocar tokens (`docs/cores/tokens.css`) e fontes (`docs/fontes/`) e remover a serifa; este repositório não edita esses sistemas.

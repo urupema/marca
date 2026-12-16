@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 5,
-    "version": "3.2.0",
+    "version": "3.3.0",
     "brand_name": "Instituto Urupema",
     "tier": "full",
     "touchpoints": [
@@ -512,7 +512,7 @@
         {
           "name": "Arial and Courier New",
           "role": "office substitutes",
-          "use": "only in files edited by third parties without the brand families"
+          "use": "wherever the brand families may not load: files edited by third parties, email; declared after the brand family in the same role"
         }
       ],
       "roles": {
@@ -522,13 +522,15 @@
         "body": "Space Grotesk, 16–19 px or 10–11 pt, weight 400, leading 1.5, 60–72 characters per line",
         "support": "Space Grotesk, 14–15 px, weight 400, Texto reduzido",
         "label": "JetBrains Mono, 11–13 px, weight 500, uppercase, tracking 0.06 em",
-        "data": "JetBrains Mono, weight 400–500; figures in tables, identifiers, timestamps and the record"
+        "data": "JetBrains Mono, weight 400–500; figures in tables, identifiers, timestamps and the record",
+        "field_label": "Space Grotesk, 14–15 px, weight 500, sentence case; a form field label is text read to act, not a record label"
       },
       "rules": [
         "One scale jump per piece: the large heading is at least three times the body size.",
         "JetBrains Mono never sets a sentence or a heading; it sets what a system would print: label, value, identifier, date, count.",
         "Display headings are set by hand: line breaks by meaning, no widows, aligned to the visible edge.",
-        "No italic and no serif anywhere in the system."
+        "No italic and no serif anywhere in the system.",
+        "In product screens JetBrains Mono sets the metadata (state, identifier, record, code), never the labels of form fields or the text of controls."
       ]
     },
     "logo": {
@@ -563,7 +565,8 @@
         "A blank surface becomes the Institute's with one malha de estado and its caption; without a real count to show, the surface stays typographic.",
         "The decision bar has the proportion of the symbol's bar (2.4 : 1, rounded ends) and marks the piece's single decision: main call to action, current step, value that matters or destination section. Long rules are Campo escuro or Superfície, never Urucum.",
         "Controlled asymmetry: the heading takes the left column or the upper third; nothing is centred by habit.",
-        "Official pieces end in the record: labels in JetBrains Mono uppercase and values in JetBrains Mono, over a rule."
+        "Official pieces end in the record: labels in JetBrains Mono uppercase and values in JetBrains Mono, over a rule.",
+        "Themes in product: operation screens (dashboards, monitoring) open in Campo escuro; documentation and long reading offer both themes and follow the system preference; a short decision flow (sign-in, sign-up, consent) keeps one field from start to end."
       ]
     },
     "imagery": {
@@ -591,7 +594,9 @@
     "system_icons": {
       "construction": "Rounded square (corner radius 22% of the side) in Campo escuro; a crop of the mesh, 200 units wide, centred midway between the system's pill and the symbol's centre bar; the system's pill in Campo claro, the centre bar in Urucum, the other bars in #2E3238; a dimmed bar that would show less than 40% of itself at the edge is left out.",
       "assignment": "Each system with its own screen or app receives one of the eight outer pills of the mesh, in reading order from top left, and keeps it for good; a retired system's pill is not reassigned. The centre bar is the Institute's and is never assigned. Components receive no pill.",
-      "institute": "The Institute's own app icon is the whole symbol, negative, in the same rounded square."
+      "institute": "The Institute's own app icon is the whole symbol, negative, in the same rounded square.",
+      "use": "Where only a symbol-sized mark fits (browser tab, app icon, compact navigation bar) use the system icon, never the Institute symbol alone; where the signature fits (sign-in screen, wide header) use the system signature, negative on Campo escuro.",
+      "files": "SVG for the browser tab; PNG 32 for .ico and older browsers; PNG 180 for apple-touch-icon; PNG 512 for the web app manifest."
     },
     "motion": {
       "rules": [
