@@ -1,6 +1,6 @@
 /* Instituto Urupema — componentes de marca para modelos em HTML.
    Depende de ../cores/tokens.css. */
-@import url("../cores/tokens.css?v=3.1.0");
+@import url("../cores/tokens.css?v=3.4.0");
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
@@ -32,11 +32,14 @@ body {
 .rotulo {
   font-family: var(--fonte-registro);
   font-size: 11px; line-height: 1.4; font-weight: 500;
-  letter-spacing: 0.05em; text-transform: uppercase;
+  letter-spacing: 0.06em; text-transform: uppercase;
   color: var(--papel-texto-secundario);
   margin: 0;
 }
 .dado { font-family: var(--fonte-registro); font-size: .92em; font-variant-numeric: tabular-nums; }
+
+/* ---------- foco do teclado: sempre visível, na cor do texto ---------- */
+:focus-visible { outline: 2px solid var(--papel-texto); outline-offset: 3px; }
 
 /* ---------- barra de decisão: a barra central do símbolo, 81 x 34 ---------- */
 .barra-decisao {
@@ -67,7 +70,7 @@ body {
   padding-top: var(--space-3);
 }
 .registro > div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-.registro dt, .registro .r { font-family: var(--fonte-registro); font-size: 10px; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; color: var(--papel-texto-secundario); }
+.registro dt, .registro .r { font-family: var(--fonte-registro); font-size: 11px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--papel-texto-secundario); }
 .registro dd, .registro .v { margin: 0; font-family: var(--fonte-registro); font-size: 12px; color: var(--papel-texto); white-space: nowrap; }
 
 /* ---------- selo de verificação: estado com registro, nunca ornamento ---------- */
@@ -82,11 +85,11 @@ body {
   background: var(--papel-fundo);
 }
 .selo img, .selo svg { width: 28px; height: 28px; display: block; margin-top: 1px; }
-.selo .selo-cabeca { font-family: var(--fonte-registro); font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1.25; }
+.selo .selo-cabeca { font-family: var(--fonte-registro); font-size: 11px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1.25; }
 .selo .selo-cabeca span { font-weight: 500; color: var(--papel-texto-secundario); white-space: nowrap; }
 .selo .selo-cabeca { white-space: nowrap; }
 .selo dl { margin: 6px 0 0; display: grid; grid-template-columns: max-content max-content; column-gap: var(--space-3); row-gap: 1px; }
-.selo dt { font-family: var(--fonte-registro); font-size: 9.5px; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; color: var(--papel-texto-secundario); padding-top: 2px; }
+.selo dt { font-family: var(--fonte-registro); font-size: 9.5px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--papel-texto-secundario); padding-top: 2px; }
 .selo dd { margin: 0; font-family: var(--fonte-registro); font-size: 11.5px; }
 
 /* ---------- malha de estado: cada barra é uma unidade real; sem dado, sem malha ----------
@@ -99,7 +102,7 @@ body {
 .malha-estado .acesa { fill: var(--papel-texto); }
 .malha-estado .apagada { fill: var(--papel-apagada); }
 .malha-estado .decisao { fill: var(--papel-decisao); }
-.malha-estado > figcaption { display: block; border: 0; padding: 0; font: 500 11px/1.4 var(--fonte-registro); letter-spacing: 0.05em; text-transform: uppercase; color: var(--papel-texto-secundario); margin-top: 1.2em; text-wrap: balance; }
+.malha-estado > figcaption { display: block; border: 0; padding: 0; font: 500 11px/1.4 var(--fonte-registro); letter-spacing: 0.06em; text-transform: uppercase; color: var(--papel-texto-secundario); margin-top: 1.2em; text-wrap: balance; }
 
 /* ---------- ação ---------- */
 .acao {
