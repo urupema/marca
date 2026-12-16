@@ -28,7 +28,7 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
 ## O que mudou na 3.4.0
 
 - **Guia redesenhado.** Doze seções, cada uma com abertura de página inteira em Campo escuro e uma prancha própria, faixa de seção fixa, blocos numerados e registro no fecho. A malha conta coisas do próprio guia: as 12 seções na capa, as 40 combinações de contraste na abertura de Elementos (28 acesas, conferíveis na tabela 04.5), as oito barras de sistema em Produtos.
-- **Edição impressa.** A3 deitado, 59 páginas, com cabeça e número de página, aberturas sangradas, um modelo por prancha de página inteira e a lista de arquivos com o caminho de cada um.
+- **Edição impressa.** A3 deitado, 53 páginas, com cabeça e número de página, aberturas sangradas, um modelo por prancha de página inteira e a lista de arquivos com o caminho de cada um.
 - **Dados de gráfica.** CMYK por papel (couché e offset, perfis FOGRA51 e FOGRA52), oito PDF vetoriais em CMYK e em preto, tamanhos mínimos por assinatura e por processo, respiro separado da célula de página.
 - **Para quem programa.** As variáveis de papel (`--papel-*`), que trocam com o tema, passam a ser as documentadas; os valores fixos (`--color-*`) ficam como referência. Trecho de `head` com os arquivos do próprio sistema; foco de teclado nos componentes.
 - **Formatos de escrita.** Nome, títulos, datas, números, identificadores, legenda de malha e o marcador de dado que falta.
@@ -93,4 +93,8 @@ Dependências de realidade e de capacidade:
 
 ## Último julgamento
 
-Em andamento no fechamento desta versão do relatório: terceiro avaliador isolado lendo a versão corrigida em mesa, celular e nas 59 páginas impressas. O resultado substitui este parágrafo.
+Terceiro avaliador isolado, sobre a versão corrigida, em mesa, celular e todas as páginas impressas: **"sim, depois da lista de correções"**. Ao lado da barra: acima do GitHub como documento e igual em utilidade; abaixo da IBM em profundidade, igual em tipografia; acima do Nubank em rigor e utilidade, abaixo em calor. De fato impressionante, nas palavras dele: o guia obedece à própria regra do dado (a malha da abertura de Elementos codifica a tabela de contraste, contada linha a linha; a capa são as doze seções; os ícones de sistema ocupam barras reais do símbolo) e a lista de arquivos impressa traz o caminho de cada um.
+
+A lista dele foi aplicada: títulos grandes sem palavra sozinha na última linha (capa, aberturas, painel), miolo dos modelos A4 em branco, paridade de parceiros no celular, e a paginação impressa (de 59 para 53 páginas, sem bloco solto). Essas últimas correções foram inspecionadas só pelo autor; nenhum avaliador isolado viu a versão final.
+
+Mantido do terceiro julgamento, além do que já está em "Apontado e mantido": as telas de Forja e do painel, sem a malha, leem como painel administrativo qualquer; os seis ícones de interface são genéricos (sugestão: redesenhar a partir da barra); apresentação, card e assinatura de e-mail ocupam pouco da prancha impressa.
