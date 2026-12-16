@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 5,
-    "version": "3.3.0",
+    "version": "3.4.0",
     "brand_name": "Instituto Urupema",
     "tier": "full",
     "touchpoints": [
@@ -163,7 +163,16 @@
       "institute": "Pesquisa, infraestrutura e formação em dados, IA e computação.",
       "forja": "Circulação e processamento federado de dados, com soberania e evidência."
     },
-    "seal_rule": "“VERIFICADO · INSTITUTO URUPEMA” is a state, not an ornament: it appears only with the record that answers what was verified, by whom, when, in which version, under which rule and with which evidence."
+    "seal_rule": "“VERIFICADO · INSTITUTO URUPEMA” is a state, not an ornament: it appears only with the record that answers what was verified, by whom, when, in which version, under which rule and with which evidence.",
+    "formats": {
+      "name": "Instituto Urupema on first mention; afterwards, o Instituto. Lowercase only inside the logo. No acronym.",
+      "headings": "Capital only on the first word and on proper names. No full stop; the tagline and the proofline are the exception.",
+      "brand_terms": "Colour names take an initial capital (Campo escuro, Urucum); element names are lowercase in running text (a malha de estado, o registro).",
+      "dates": "Written out in running text (30 de setembro de 2026); abbreviated without full stop in records, captions and tables (30 set 2026).",
+      "numbers": "Decimal comma and thousands point (99,94%; 1.240). A count is written as part of a whole (46 de 64).",
+      "identifiers": "In JetBrains Mono, exactly as the system issues them, never translated or abbreviated (IU-RT-2026-007; ev.forja/FJ-2048).",
+      "mesh_caption": "Total and unit · how many are lit · what the Urucum bar is (64 aceleradores · 46 em uso · 1 reserva aguardando decisão)."
+    }
   },
   "visual": {
     "tokens": {
@@ -351,7 +360,26 @@
         "In print, body pages use white paper; Campo claro is the field of screens.",
         "Urucum texto sobre escuro only at 16 px or more with weight 500 or more: call to action, state or highlight, never body text.",
         "Neutrals are cool and carry no hue of their own; warmth exists only in Urucum."
-      ]
+      ],
+      "print": {
+        "coated": {
+          "Campo escuro": "C78 M64 Y49 K91",
+          "Urucum": "C0 M76 Y91 K0",
+          "Campo claro": "C0 M0 Y0 K0 (paper white)",
+          "Superfície": "C12 M7 Y6 K0"
+        },
+        "uncoated": {
+          "Campo escuro": "C90 M62 Y41 K89",
+          "Urucum": "C0 M75 Y100 K0",
+          "Campo claro": "C0 M0 Y0 K0 (paper white)",
+          "Superfície": "C10 M5 Y4 K0"
+        },
+        "basis": "Converted from sRGB to PSO Coated v3 (FOGRA51) and PSO Uncoated v3 (FOGRA52), relative colorimetric with black point compensation. Urucum is out of gamut on uncoated stock (ΔE about 26): where it decides the piece, a spot ink is chosen with a physical swatch and proofed. No spot reference is in force until the owner approves one.",
+        "rules": [
+          "Text, rules and the small signature in Campo escuro print as K100 only; the four-colour build is for large areas.",
+          "Body pages use the white of the paper; Campo claro is not printed."
+        ]
+      }
     },
     "contrast_pairs": [
       {
@@ -540,26 +568,29 @@
         "master_path": "docs/logo/simbolo.svg",
         "criterion": "SVG masters with outlined lettering, symbol geometry identical to the 285-unit master, and structural check with no font, raster or script. Masters are final files: a change is made in the SVG itself and checked again."
       },
-      "construction": "3 × 3 mesh of 81 × 34 bars with radius 17, alternating horizontal and vertical; the horizontal centre bar is Urucum. Cell = one third of the symbol side. In the signatures, the cap height of INSTITUTO equals the bar thickness (34), the x-height of urupema equals the bar length (81), the gap between the two lines equals the gap between bars (44.5), the distance from symbol to text is one bar length (81) in both signatures, and in the horizontal signature the text block, from cap top to the end of the descenders, is centred on the symbol's height.",
-      "clear_space": "One cell around the symbol or the signature; signature files already include it.",
+      "construction": "3 × 3 mesh of 81 × 34 bars with radius 17, alternating horizontal and vertical; the horizontal centre bar is Urucum. Respiro = one third of the symbol side (95 units of the 285-unit master). In the signatures, the cap height of INSTITUTO equals the bar thickness (34), the x-height of urupema equals the bar length (81), the gap between the two lines equals the gap between bars (44.5), the distance from symbol to text is one bar length (81) in both signatures, and in the horizontal signature the text block, from cap top to the end of the descenders, is centred on the symbol's height.",
+      "clear_space": "One respiro (one third of the symbol side) on every side of the symbol or the signature; the files already include it as their own edge. The respiro is the logo's unit and is not the page cell of the grid.",
       "minimum_size": {
-        "symbol": "16 px with the pixel-fitted favicon; 20 px with the master; 6 mm in print",
-        "horizontal_signature": "symbol at least 44 px tall on screen or 8.5 mm in print (drawing about 160 px or 30 mm wide), so that INSTITUTO stays legible; below that, the symbol alone",
-        "vertical_signature": "the same minimum symbol height: 44 px or 8.5 mm",
+        "symbol": "20 px with the master; 16 to 20 px with the pixel-fitted favicon files; 6 mm in print",
+        "horizontal_signature": "symbol at least 44 px tall on screen (signature 164 px wide) or 8.5 mm in print (signature 32 mm wide), so that INSTITUTO stays legible; below that, the symbol alone",
+        "vertical_signature": "the same minimum symbol height: 44 px (signature 108 px wide) or 8.5 mm (signature 21 mm wide)",
+        "single_ink_relief": "symbol at least 12 mm in blind embossing, screen print or embroidery, so that the bars do not close",
+        "single_ink_relief_basis": "Studio recommendation from the 1.4 mm bar thickness at that size; not yet confirmed by a production proof.",
         "stamp": "40 mm diameter; below that, the symbol in one colour",
         "stamp_basis": "At 25 mm the lower ring text measured 0.6 mm cap height and the inner ring 0.13 mm; 40 mm is the smallest size at which the upper text reaches 1.6 mm and the inner ring 0.2 mm."
       },
       "variants": "Campo escuro and Urucum on light, with INSTITUTO in Texto reduzido; Campo claro and Urucum on Campo escuro; one colour Campo escuro for stamp, blind embossing and engraving; one colour Campo claro on dark. Stamp lettering is Space Grotesk 500 in outline.",
       "rules": [
         "Do not redraw, rotate, mirror, respace or reorder the bars; do not place letters inside the symbol.",
-        "The symbol is always whole: never cropped, never enlarged into a field, never a pattern or texture. What extends across a surface is the malha de estado, not the symbol.",
+        "The symbol is always whole: never cropped, never enlarged into a field, never a pattern or texture. What extends across a surface is the malha de estado, not the symbol. The one declared crop is the system icon, drawn once and delivered as a file; nobody crops the symbol to make another.",
         "The whole symbol belongs to the Institute alone; systems use their system icon, never the symbol.",
         "The signature carries no fixed sector descriptor.",
         "The stamp exists only on paper, inked or blind-embossed on hand-signed documents; it never appears in a PDF, screen, slide or digital certificate, where authorship is carried by the record and the verification seal."
-      ]
+      ],
+      "print_files": "docs/logo/impressao: vector PDF in CMYK for coated paper, Campo escuro as K100, Urucum as C0 M76 Y91 K0, INSTITUTO as K70, Campo claro as paper white; written by ferramentas/gerar_pdf_cmyk.py from the SVG masters."
     },
     "composition": {
-      "grid": "Mesh of cells: the usable width divides into 3, 6 or 12 columns; the minimum margin is one cell (96 px on screen; 18 mm on A4).",
+      "grid": "Mesh of cells: the usable width divides into 3, 6 or 12 columns; the minimum margin is one page cell (96 px on screen; 18 mm on A4). The page cell is the grid's unit and is not the logo's respiro.",
       "rules": [
         "Structure appears before content: Superfície rules mark the cells and content occupies whole cells.",
         "A blank surface becomes the Institute's with one malha de estado and its caption; without a real count to show, the surface stays typographic.",
@@ -592,7 +623,7 @@
       ]
     },
     "system_icons": {
-      "construction": "Rounded square (corner radius 22% of the side) in Campo escuro; a crop of the mesh, 200 units wide, centred midway between the system's pill and the symbol's centre bar; the system's pill in Campo claro, the centre bar in Urucum, the other bars in #2E3238; a dimmed bar that would show less than 40% of itself at the edge is left out.",
+      "construction": "Rounded square (corner radius 22% of the side) in Campo escuro; the one declared crop of the mesh, 200 units wide, centred midway between the system's pill and the symbol's centre bar; the system's pill in Campo claro, the centre bar in Urucum, the other bars in #2E3238; a dimmed bar that would show less than 40% of itself at the edge is left out.",
       "assignment": "Each system with its own screen or app receives one of the eight outer pills of the mesh, in reading order from top left, and keeps it for good; a retired system's pill is not reassigned. The centre bar is the Institute's and is never assigned. Components receive no pill.",
       "institute": "The Institute's own app icon is the whole symbol, negative, in the same rounded square.",
       "use": "Where only a symbol-sized mark fits (browser tab, app icon, compact navigation bar) use the system icon, never the Institute symbol alone; where the signature fits (sign-in screen, wide header) use the system signature, negative on Campo escuro.",
