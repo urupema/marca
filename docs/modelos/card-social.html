@@ -5,26 +5,38 @@
 <title>Modelo — Card social 1200 × 630 · Instituto Urupema</title>
 <link rel="stylesheet" href="componentes.css">
 <style>
-  body { background: #d9d3c7; }
+  body { background: #D5D9DE; }
   .card { width: 1200px; height: 630px; position: relative; overflow: hidden; background: var(--papel-fundo); padding: 64px 72px 56px; display: flex; flex-direction: column; margin-bottom: 40px; }
-  .card .simbolo-campo { width: 600px; left: 780px; top: 15px; }
+  .card { display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto 1fr; column-gap: 64px; }
+  .card .texto { align-self: end; }
+  .card .malha-estado { grid-row: 1 / 3; grid-column: 2; align-self: end; width: 300px; }
+  .card .malha-estado figcaption { font-size: 13px; }
+  .card.largo { display: flex; }
+  .card.largo .malha-estado { align-self: stretch; width: auto; margin-top: auto; max-width: 560px; margin-bottom: 36px; }
   .card img.marca { height: 74px; margin: -14.8px 0 0 -14.8px; width: auto; align-self: flex-start; }
-  .card .rotulo { font-size: 15px; margin-top: auto; margin-bottom: 20px; }
-  .card h1 { font-size: 64px; line-height: 1.0; max-width: 680px; }
-  .card.escuro .simbolo-campo { width: 760px; left: 640px; top: -70px; }
-  .card.escuro h1 { max-width: 560px; }
+  .card .rotulo { font-size: 14px; margin-bottom: 20px; }
+  .card h1 { font-size: 60px; line-height: 1.0; max-width: 700px; }
+  .card.largo h1 { font-size: 54px; max-width: none; }
 </style>
 </head>
 <body>
-<section class="card campo">
-  <img class="simbolo-campo" src="../logo/simbolo-campo.svg" alt="">
+<section class="card">
   <img class="marca" src="../logo/assinatura-horizontal-mono.svg" alt="Instituto Urupema">
-  <p class="rotulo">Chamada de parceria · até 30 nov 2026</p>
-  <h1 class="exibicao">Procuramos secretarias que queiram cooperar com dados de saúde</h1>
+  <div class="texto">
+    <p class="rotulo">Chamada de parceria · até 30 nov 2026</p>
+    <h1 class="exibicao">Procuramos secretarias que queiram cooperar com dados de saúde</h1>
+  </div>
+  <figure class="malha-estado" data-colunas="2" data-unidades="4" data-acesas="3" data-decisao="4">
+<svg viewBox="0 0 183 183" role="img" aria-label="3 secretarias na federação · 1 lugar aberto"><rect class="acesa" x="0" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="23.5" y="102" width="34" height="81" rx="17"></rect><rect class="decisao" x="102" y="125.5" width="81" height="34" rx="17"></rect></svg>
+    <figcaption>3 secretarias na federação · 1 lugar aberto</figcaption>
+  </figure>
 </section>
-<section class="card campo escuro">
-  <img class="simbolo-campo" src="../logo/simbolo-campo-escuro.svg" alt="">
+<section class="card largo escuro">
   <img class="marca" src="../logo/assinatura-horizontal-mono-negativa.svg" alt="Instituto Urupema">
+  <figure class="malha-estado" data-colunas="12" data-unidades="36" data-acesas="36" data-decisao="32">
+<svg viewBox="0 0 1203 285" role="img" aria-label="36 execuções conjuntas · 12 semanas × 3 nós · 1 alerta antecipado"><rect class="acesa" x="0" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="329.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="737.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="816" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="941.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1020" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1145.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="23.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="102" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="227.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="306" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="431.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="510" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="635.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="714" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="839.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="918" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1043.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="1122" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="0" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="329.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="227.5" width="81" height="34" rx="17"></rect><rect class="decisao" x="737.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="816" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="941.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="1020" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1145.5" y="204" width="34" height="81" rx="17"></rect></svg>
+    <figcaption>36 execuções conjuntas · 12 semanas × 3 nós · 1 alerta antecipado</figcaption>
+  </figure>
   <p class="rotulo">Relatório técnico · 30 set 2026</p>
   <h1 class="exibicao">Doze semanas de consultas conjuntas sem mover um registro</h1>
 </section>

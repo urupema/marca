@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 5,
-    "version": "2.4.1",
+    "version": "3.0.0",
     "brand_name": "Instituto Urupema",
     "tier": "full",
     "touchpoints": [
@@ -46,7 +46,7 @@
       "statement": "Institutional governance, federated data operation, own sovereign computing, R&D&I and an access mission under one roof, with criteria and evidence existing before and during circulation.",
       "basis": "Strategic hypothesis: market uniqueness has not been verified and must not be claimed publicly."
     },
-    "desired_meaning": "Criteria before flow; sovereignty as collaboration under control, not isolation; proof instead of promise; access as capacity to work, not benevolence."
+    "desired_meaning": "Criteria before flow; sovereignty as collaboration under control, not isolation; proof instead of promise; access as capacity to work, not benevolence. The institution reads as present-day high computing: the Indigenous name is a method (a mesh that selects), never a period or a craft."
   },
   "creative_direction": {
     "thesis": "A malha vem antes do fluxo.",
@@ -62,7 +62,7 @@
       },
       {
         "name": "Legible structure, not decorative network",
-        "rule": "Every line connects labelled entities and has a consequence; cells, trails and alignments replace dot clouds, circuits and networks."
+        "rule": "Every line connects labelled entities and every mesh counts real units; cells, trails and alignments replace dot clouds, circuits and networks."
       },
       {
         "name": "Every official piece leaves a record",
@@ -73,8 +73,21 @@
         "rule": "People appear researching, building, studying and working; never as passive recipients of benevolence."
       }
     ],
-    "signature": "Nine bars, one decision: the symbol's centre bar reappears as the single decision mark of each piece, over a mesh of cells and rules that appears before the content; on covers, the symbol enters at field scale, cropped by the frame, with the centre always visible.",
-    "excludes": "Green as a brand colour, illustrated leaves, fibres or basketry, a literal sieve, pseudo-Indigenous graphics, gradients, neon, glow, 3D, shields and padlocks as a sign of sovereignty, dot networks, blockchain or cybersecurity aesthetics, Urucum as a dominant field, the symbol repeated as a texture."
+    "signature": "Malha de estado: the symbol's 3 × 3 mesh continues as an addressable grid in which each bar is one real unit (accelerator, node, run, hour, section), lit, unlit or, once, the decision in Urucum; a countable caption in the record face says what the bars are. The piece ends in the record.",
+    "excludes": "Serif or bookish typography, warm paper tones, green as a brand colour, illustrated leaves, fibres or basketry, a literal sieve, pseudo-Indigenous graphics, gradients, neon, glow, 3D, shields and padlocks as a sign of sovereignty, dot networks, blockchain or cybersecurity aesthetics, Urucum as a dominant field, the symbol or the mesh as texture, a mesh that counts nothing.",
+    "criteria": {
+      "produce": [
+        "Computational, but not cyber: reads as an institution that runs heavy computing, without hacker, neon or security-vendor codes.",
+        "Of the future, but not of fashion: nothing that dates to a product season (gradients, glass, AI sparkle).",
+        "Trustworthy, but neither notarial nor editorial: proof shown as system state (reading, count, identifier), not as ornament of authority or bookish seriousness.",
+        "Brazilian by method, but not handmade: the mesh is a data structure, never fibre, weave or craft."
+      ],
+      "avoid": [
+        "A publisher, cultural foundation or think tank.",
+        "A generic SaaS or fintech.",
+        "A cybersecurity company."
+      ]
+    }
   },
   "verbal": {
     "tagline": "Refinar tecnologia em bem comum.",
@@ -113,8 +126,34 @@
     },
     "vocabulary": {
       "language_note": "Lists are in Portuguese because they govern Portuguese copy.",
-      "own": ["critério", "prova", "evidência", "origem", "soberania", "federação", "circulação", "capacidade", "acesso", "trabalho", "responsabilidade", "revogação", "versão", "infraestrutura", "cooperação"],
-      "avoid": ["disruptivo", "revolucionário", "transformação digital", "solução 360°", "ecossistema sem estrutura real", "democratizar sem mecanismo e medida", "empoderar", "de ponta", "líder"]
+      "own": [
+        "critério",
+        "prova",
+        "evidência",
+        "origem",
+        "soberania",
+        "federação",
+        "circulação",
+        "capacidade",
+        "acesso",
+        "trabalho",
+        "responsabilidade",
+        "revogação",
+        "versão",
+        "infraestrutura",
+        "cooperação"
+      ],
+      "avoid": [
+        "disruptivo",
+        "revolucionário",
+        "transformação digital",
+        "solução 360°",
+        "ecossistema sem estrutura real",
+        "democratizar sem mecanismo e medida",
+        "empoderar",
+        "de ponta",
+        "líder"
+      ]
     },
     "boilerplates": {
       "short": "O Instituto Urupema refina tecnologia em bem comum: pesquisa, infraestrutura e formação para que dados, computação e conhecimento circulem com critério, soberania e prova.",
@@ -129,109 +168,367 @@
   "visual": {
     "tokens": {
       "color": {
-        "background": { "$type": "color", "$value": "#F6F1E7", "name": "Palha" },
-        "surface": { "$type": "color", "$value": "#E7DFD0", "name": "Areia" },
-        "text": { "$type": "color", "$value": "#221F1A", "name": "Tinta" },
-        "decision": { "$type": "color", "$value": "#B4602F", "name": "Urucum" },
-        "text_secondary": { "$type": "color", "$value": "#686157", "name": "Tinta reduzida" },
-        "decision_text": { "$type": "color", "$value": "#A85626", "name": "Urucum texto" },
-        "rule_strong": { "$type": "color", "$value": "#8E887F", "name": "Filete forte" },
-        "paper": { "$type": "color", "$value": "#FFFFFF", "name": "Branco papel" },
+        "background": {
+          "$type": "color",
+          "$value": "#F2F3F4",
+          "name": "Campo claro"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#E3E6E9",
+          "name": "Superfície"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "#0B0C0E",
+          "name": "Campo escuro"
+        },
+        "decision": {
+          "$type": "color",
+          "$value": "#F2551C",
+          "name": "Urucum"
+        },
+        "text_secondary": {
+          "$type": "color",
+          "$value": "#5A616A",
+          "name": "Texto reduzido"
+        },
+        "decision_text": {
+          "$type": "color",
+          "$value": "#BE3F0B",
+          "name": "Urucum texto"
+        },
+        "rule_strong": {
+          "$type": "color",
+          "$value": "#7E858E",
+          "name": "Filete forte"
+        },
+        "paper": {
+          "$type": "color",
+          "$value": "#FFFFFF",
+          "name": "Branco papel"
+        },
         "dark": {
-          "background": { "$type": "color", "$value": "{color.text}", "name": "Tinta" },
-          "surface": { "$type": "color", "$value": "#2D2A24", "name": "Tinta elevada" },
-          "rule": { "$type": "color", "$value": "#3B3731", "name": "Filete escuro" },
-          "text": { "$type": "color", "$value": "{color.background}", "name": "Palha" },
-          "text_secondary": { "$type": "color", "$value": "#BCB8AE", "name": "Palha reduzida" },
-          "decision_text": { "$type": "color", "$value": "#EB9461", "name": "Urucum texto sobre Tinta" },
-          "rule_strong": { "$type": "color", "$value": "#706B64", "name": "Filete forte escuro" }
+          "background": {
+            "$type": "color",
+            "$value": "{color.text}",
+            "name": "Campo escuro"
+          },
+          "surface": {
+            "$type": "color",
+            "$value": "#14161A",
+            "name": "Superfície escura"
+          },
+          "rule": {
+            "$type": "color",
+            "$value": "#262A30",
+            "name": "Filete escuro"
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.background}",
+            "name": "Campo claro"
+          },
+          "text_secondary": {
+            "$type": "color",
+            "$value": "#9AA0A8",
+            "name": "Texto reduzido sobre escuro"
+          },
+          "decision_text": {
+            "$type": "color",
+            "$value": "#FF7A45",
+            "name": "Urucum texto sobre escuro"
+          },
+          "rule_strong": {
+            "$type": "color",
+            "$value": "#6B727B",
+            "name": "Filete forte escuro"
+          },
+          "unlit": {
+            "$type": "color",
+            "$value": "#2E3238",
+            "name": "Barra apagada sobre escuro"
+          }
         },
         "state": {
-          "ok": { "$type": "color", "$value": "#426B4B", "name": "Estado correto" },
-          "warning": { "$type": "color", "$value": "#805B09", "name": "Estado de atenção" },
-          "failure": { "$type": "color", "$value": "#AC3942", "name": "Estado de falha" },
-          "ok_dark": { "$type": "color", "$value": "#8DBA96", "name": "Estado correto sobre Tinta" },
-          "warning_dark": { "$type": "color", "$value": "#CDAB62", "name": "Estado de atenção sobre Tinta" },
-          "failure_dark": { "$type": "color", "$value": "#EA98A6", "name": "Estado de falha sobre Tinta" }
+          "ok": {
+            "$type": "color",
+            "$value": "#2F6B45",
+            "name": "Estado correto"
+          },
+          "warning": {
+            "$type": "color",
+            "$value": "#7A5A00",
+            "name": "Estado de atenção"
+          },
+          "failure": {
+            "$type": "color",
+            "$value": "#B3303C",
+            "name": "Estado de falha"
+          },
+          "ok_dark": {
+            "$type": "color",
+            "$value": "#7FCB98",
+            "name": "Estado correto sobre escuro"
+          },
+          "warning_dark": {
+            "$type": "color",
+            "$value": "#D9B45A",
+            "name": "Estado de atenção sobre escuro"
+          },
+          "failure_dark": {
+            "$type": "color",
+            "$value": "#F08C9B",
+            "name": "Estado de falha sobre escuro"
+          }
+        },
+        "unlit": {
+          "$type": "color",
+          "$value": "#CDD2D8",
+          "name": "Barra apagada"
         }
       },
       "space": {
-        "1": { "$type": "dimension", "$value": "4px" },
-        "2": { "$type": "dimension", "$value": "8px" },
-        "3": { "$type": "dimension", "$value": "12px" },
-        "4": { "$type": "dimension", "$value": "16px" },
-        "5": { "$type": "dimension", "$value": "24px" },
-        "6": { "$type": "dimension", "$value": "32px" },
-        "7": { "$type": "dimension", "$value": "48px" },
-        "8": { "$type": "dimension", "$value": "64px" },
-        "cell": { "$type": "dimension", "$value": "96px", "name": "Célula" }
+        "1": {
+          "$type": "dimension",
+          "$value": "4px"
+        },
+        "2": {
+          "$type": "dimension",
+          "$value": "8px"
+        },
+        "3": {
+          "$type": "dimension",
+          "$value": "12px"
+        },
+        "4": {
+          "$type": "dimension",
+          "$value": "16px"
+        },
+        "5": {
+          "$type": "dimension",
+          "$value": "24px"
+        },
+        "6": {
+          "$type": "dimension",
+          "$value": "32px"
+        },
+        "7": {
+          "$type": "dimension",
+          "$value": "48px"
+        },
+        "8": {
+          "$type": "dimension",
+          "$value": "64px"
+        },
+        "cell": {
+          "$type": "dimension",
+          "$value": "96px",
+          "name": "Célula"
+        }
       },
       "radius": {
-        "bar": { "$type": "dimension", "$value": "999px", "name": "Ponta da barra" },
-        "surface": { "$type": "dimension", "$value": "4px", "name": "Canto de superfície" }
+        "bar": {
+          "$type": "dimension",
+          "$value": "999px",
+          "name": "Ponta da barra"
+        },
+        "surface": {
+          "$type": "dimension",
+          "$value": "4px",
+          "name": "Canto de superfície"
+        }
       }
     },
     "palette": {
-      "names_note": "Colour and token display names (Palha, Areia, Tinta, Urucum and their derivatives) are the system's proper names in Portuguese and are not translated.",
-      "behavior": "Palha or white dominate the field; Tinta carries text, symbol and dark backgrounds; Areia separates and groups; Urucum appears once per composition as the decision. Functional colours exist for contrast and states and never represent the brand in communication.",
+      "names_note": "Colour names state the role (Campo claro, Superfície, Campo escuro, Texto reduzido, Filete forte); Urucum is the one proper name. Names are Portuguese and are not translated.",
+      "behavior": "Two fields: Campo escuro opens (covers, hero, product and operations screens) and Campo claro or white reads (body, documents, tables). Superfície separates and groups. Urucum appears once per composition as the decision. Functional colours exist for contrast and states and never represent the brand in communication.",
       "rules": [
-        "Text in Urucum uses Urucum texto, and only on Palha or white; on Areia, text is Tinta or Tinta reduzida.",
-        "An Areia rule separates only where space already separates; borders of fields, buttons and controls use Filete forte (3:1).",
+        "Text in Urucum uses Urucum texto, and only on Campo claro or white; on Superfície, text is Campo escuro or Texto reduzido, and no Urucum bar sits on Superfície (2.75:1).",
+        "A Superfície rule separates only where space already separates; borders of fields, buttons and controls use Filete forte (3:1).",
         "State colours exist only in product and operations, always with a label; never in institutional communication.",
-        "A Tinta background is a decision for a whole piece or a whole section, not a loose dark card.",
-        "In print, body pages use white paper; Palha is the field of screens and covers.",
-        "Urucum texto on Tinta only at 16 px or more with weight 500 or more: call to action, state or highlight, never body text."
+        "A Campo escuro background is a decision for a whole piece or a whole section, not a loose dark card.",
+        "In print, body pages use white paper; Campo claro is the field of screens.",
+        "Urucum texto sobre escuro only at 16 px or more with weight 500 or more: call to action, state or highlight, never body text.",
+        "Neutrals are cool and carry no hue of their own; warmth exists only in Urucum."
       ]
     },
     "contrast_pairs": [
-      { "text": "{color.text}", "background": "{color.background}", "usage": "body" },
-      { "text": "{color.text}", "background": "{color.surface}", "usage": "body" },
-      { "text": "{color.text}", "background": "{color.paper}", "usage": "body" },
-      { "text": "{color.text_secondary}", "background": "{color.background}", "usage": "body" },
-      { "text": "{color.text_secondary}", "background": "{color.surface}", "usage": "body" },
-      { "text": "{color.text_secondary}", "background": "{color.paper}", "usage": "body" },
-      { "text": "{color.decision_text}", "background": "{color.background}", "usage": "body" },
-      { "text": "{color.decision_text}", "background": "{color.paper}", "usage": "body" },
-      { "text": "{color.decision}", "background": "{color.background}", "usage": "large" },
-      { "text": "{color.decision}", "background": "{color.paper}", "usage": "large" },
-      { "text": "{color.rule_strong}", "background": "{color.background}", "usage": "ui" },
-      { "text": "{color.rule_strong}", "background": "{color.paper}", "usage": "ui" },
-      { "text": "{color.dark.text}", "background": "{color.dark.background}", "usage": "body" },
-      { "text": "{color.dark.text_secondary}", "background": "{color.dark.background}", "usage": "body" },
-      { "text": "{color.dark.text_secondary}", "background": "{color.dark.surface}", "usage": "body" },
-      { "text": "{color.dark.decision_text}", "background": "{color.dark.background}", "usage": "body" },
-      { "text": "{color.dark.decision_text}", "background": "{color.dark.surface}", "usage": "body" },
-      { "text": "{color.decision}", "background": "{color.dark.background}", "usage": "ui" },
-      { "text": "{color.dark.rule_strong}", "background": "{color.dark.background}", "usage": "ui" },
-      { "text": "{color.state.ok}", "background": "{color.background}", "usage": "body" },
-      { "text": "{color.state.ok}", "background": "{color.paper}", "usage": "body" },
-      { "text": "{color.state.warning}", "background": "{color.background}", "usage": "body" },
-      { "text": "{color.state.warning}", "background": "{color.paper}", "usage": "body" },
-      { "text": "{color.state.failure}", "background": "{color.background}", "usage": "body" },
-      { "text": "{color.state.failure}", "background": "{color.paper}", "usage": "body" },
-      { "text": "{color.state.ok_dark}", "background": "{color.dark.background}", "usage": "body" },
-      { "text": "{color.state.warning_dark}", "background": "{color.dark.background}", "usage": "body" },
-      { "text": "{color.state.failure_dark}", "background": "{color.dark.background}", "usage": "body" }
+      {
+        "text": "{color.text}",
+        "background": "{color.background}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.text}",
+        "background": "{color.surface}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.text}",
+        "background": "{color.paper}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.text_secondary}",
+        "background": "{color.background}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.text_secondary}",
+        "background": "{color.surface}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.text_secondary}",
+        "background": "{color.paper}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.decision_text}",
+        "background": "{color.background}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.decision_text}",
+        "background": "{color.paper}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.decision}",
+        "background": "{color.background}",
+        "usage": "large"
+      },
+      {
+        "text": "{color.decision}",
+        "background": "{color.paper}",
+        "usage": "large"
+      },
+      {
+        "text": "{color.rule_strong}",
+        "background": "{color.background}",
+        "usage": "ui"
+      },
+      {
+        "text": "{color.rule_strong}",
+        "background": "{color.paper}",
+        "usage": "ui"
+      },
+      {
+        "text": "{color.dark.text}",
+        "background": "{color.dark.background}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.dark.text_secondary}",
+        "background": "{color.dark.background}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.dark.text_secondary}",
+        "background": "{color.dark.surface}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.dark.decision_text}",
+        "background": "{color.dark.background}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.dark.decision_text}",
+        "background": "{color.dark.surface}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.decision}",
+        "background": "{color.dark.background}",
+        "usage": "ui"
+      },
+      {
+        "text": "{color.dark.rule_strong}",
+        "background": "{color.dark.background}",
+        "usage": "ui"
+      },
+      {
+        "text": "{color.state.ok}",
+        "background": "{color.background}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.state.ok}",
+        "background": "{color.paper}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.state.warning}",
+        "background": "{color.background}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.state.warning}",
+        "background": "{color.paper}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.state.failure}",
+        "background": "{color.background}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.state.failure}",
+        "background": "{color.paper}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.state.ok_dark}",
+        "background": "{color.dark.background}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.state.warning_dark}",
+        "background": "{color.dark.background}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.state.failure_dark}",
+        "background": "{color.dark.background}",
+        "usage": "body"
+      }
     ],
     "typography": {
       "families": [
-        { "name": "Newsreader", "role": "institutional voice", "license": "SIL OFL 1.1", "use": "headings, document openings, manifesto, quotations, stamp" },
-        { "name": "Space Grotesk", "role": "system voice", "license": "SIL OFL 1.1", "use": "body, interface, data, labels, record, name in the signature" },
-        { "name": "Georgia and Arial", "role": "office substitutes", "use": "only in files edited by third parties without the brand families" }
+        {
+          "name": "Space Grotesk",
+          "role": "system voice",
+          "license": "SIL OFL 1.1",
+          "use": "headings, body, interface, name in the signature, stamp"
+        },
+        {
+          "name": "JetBrains Mono",
+          "role": "record voice",
+          "license": "SIL OFL 1.1",
+          "use": "labels, identifiers, data, dates, the record, mesh captions, code"
+        },
+        {
+          "name": "Arial and Courier New",
+          "role": "office substitutes",
+          "use": "only in files edited by third parties without the brand families"
+        }
       ],
       "roles": {
-        "monumental": "Newsreader, 96–200 px or 60–120 pt, weight 400, leading 0.92, optical size at maximum; one per piece, on covers and openings",
-        "display": "Newsreader, 48–80 px, weight 400–500, leading 0.98–1.04",
-        "title": "Newsreader, 28–40 px, weight 500, leading 1.1",
+        "monumental": "Space Grotesk, 96–200 px or 60–120 pt, weight 500, leading 0.92, tracking −0.04 em; one per piece, on covers and openings",
+        "display": "Space Grotesk, 48–80 px, weight 500, leading 0.98–1.04, tracking −0.03 em",
+        "title": "Space Grotesk, 28–40 px, weight 500, leading 1.1, tracking −0.02 em",
         "body": "Space Grotesk, 16–19 px or 10–11 pt, weight 400, leading 1.5, 60–72 characters per line",
-        "support": "Space Grotesk, 14–15 px, weight 400, Tinta reduzida",
-        "label": "Space Grotesk, 11–13 px, weight 500, uppercase, tracking 0.08 em",
-        "data": "Space Grotesk with tabular figures, weight 400–500"
+        "support": "Space Grotesk, 14–15 px, weight 400, Texto reduzido",
+        "label": "JetBrains Mono, 11–13 px, weight 500, uppercase, tracking 0.06 em",
+        "data": "JetBrains Mono, weight 400–500; figures in tables, identifiers, timestamps and the record"
       },
       "rules": [
         "One scale jump per piece: the large heading is at least three times the body size.",
-        "Newsreader never in labels, tables or interface; Space Grotesk never in the opening heading of an institutional document.",
-        "Display headings are set by hand: line breaks by meaning, no widows, aligned to the visible edge."
+        "JetBrains Mono never sets a sentence or a heading; it sets what a system would print: label, value, identifier, date, count.",
+        "Display headings are set by hand: line breaks by meaning, no widows, aligned to the visible edge.",
+        "No italic and no serif anywhere in the system."
       ]
     },
     "logo": {
@@ -250,28 +547,29 @@
         "stamp": "40 mm diameter; on screen from 160 px; below that, the symbol in one colour",
         "stamp_basis": "At 25 mm the lower ring text measured 0.6 mm cap height and the inner ring 0.13 mm; 40 mm is the smallest size at which the upper text reaches 1.6 mm and the inner ring 0.2 mm."
       },
-      "variants": "Tinta and Urucum on light, with INSTITUTO in Tinta reduzida; Palha and Urucum on Tinta; one colour Tinta for stamp, blind embossing and engraving; one colour Palha on dark.",
+      "variants": "Campo escuro and Urucum on light, with INSTITUTO in Texto reduzido; Campo claro and Urucum on Campo escuro; one colour Campo escuro for stamp, blind embossing and engraving; one colour Campo claro on dark. Stamp lettering is Space Grotesk 500 in outline.",
       "rules": [
         "Do not redraw, rotate, mirror, respace or reorder the bars; do not place letters inside the symbol.",
-        "The symbol may enter at field scale, cropped by the frame, once per piece, with the centre bar always whole and visible.",
-        "The whole symbol belongs to the Institute alone and never becomes a pattern or texture; systems use their system icon, never the symbol.",
+        "The symbol is always whole: never cropped, never enlarged into a field, never a pattern or texture. What extends across a surface is the malha de estado, not the symbol.",
+        "The whole symbol belongs to the Institute alone; systems use their system icon, never the symbol.",
         "The signature carries no fixed sector descriptor."
       ]
     },
     "composition": {
       "grid": "Mesh of cells: the usable width divides into 3, 6 or 12 columns; the minimum margin is one cell (96 px on screen; 18 mm on A4).",
       "rules": [
-        "Structure appears before content: Areia rules mark the cells and content occupies whole cells.",
-        "The decision bar has the proportion of the symbol's bar (2.4 : 1, rounded ends) and marks the piece's single decision: main call to action, current step, value that matters or destination section. Long rules are Tinta or Areia, never Urucum.",
+        "Structure appears before content: Superfície rules mark the cells and content occupies whole cells.",
+        "A blank surface becomes the Institute's with one malha de estado and its caption; without a real count to show, the surface stays typographic.",
+        "The decision bar has the proportion of the symbol's bar (2.4 : 1, rounded ends) and marks the piece's single decision: main call to action, current step, value that matters or destination section. Long rules are Campo escuro or Superfície, never Urucum.",
         "Controlled asymmetry: the heading takes the left column or the upper third; nothing is centred by habit.",
-        "Official pieces end in the record: labels in Space Grotesk uppercase and values in tabular figures, over a rule."
+        "Official pieces end in the record: labels in JetBrains Mono uppercase and values in JetBrains Mono, over a rule."
       ]
     },
     "imagery": {
       "rules": [
         "Documentary photography of real work: laboratory, machine room, field, research and classroom; hands, tools, screens, notebooks and cables before posed portraits.",
         "People as researchers, technicians, students, professionals and partners.",
-        "Natural or neutral light, natural colour; no brand duotone or orange filter. Warmth comes from the graphic Urucum.",
+        "Natural or neutral light, natural colour; no brand duotone or orange filter. Colour comes from the graphic Urucum.",
         "Impact pieces (results reports, accountability, press) use only real records of the project, person or place they speak about."
       ]
     },
@@ -284,13 +582,13 @@
     },
     "data": {
       "rules": [
-        "Charts in Tinta and Areia tones; a single series or value in Urucum, the one the piece wants decided.",
+        "Charts in Campo escuro and Superfície tones; a single series or value in Urucum, the one the piece wants decided.",
         "Lineage is drawn as a trail between labelled entities, with direction and date; never as a network of unlabelled nodes.",
         "Every figure carries source, data version and date in its footer."
       ]
     },
     "system_icons": {
-      "construction": "Rounded square (corner radius 22% of the side) in Tinta; a crop of the mesh, 200 units wide, centred midway between the system's pill and the symbol's centre bar; the system's pill in Palha, the centre bar in Urucum, the other bars in #3E3A34; a dimmed bar that would show less than 40% of itself at the edge is left out.",
+      "construction": "Rounded square (corner radius 22% of the side) in Campo escuro; a crop of the mesh, 200 units wide, centred midway between the system's pill and the symbol's centre bar; the system's pill in Campo claro, the centre bar in Urucum, the other bars in #2E3238; a dimmed bar that would show less than 40% of itself at the edge is left out.",
       "assignment": "Each system with its own screen or app receives one of the eight outer pills of the mesh, in reading order from top left, and keeps it for good; a retired system's pill is not reassigned. The centre bar is the Institute's and is never assigned. Components receive no pill.",
       "institute": "The Institute's own app icon is the whole symbol, negative, in the same rounded square."
     },
@@ -301,14 +599,39 @@
         "160–280 ms for micro-interactions; 400–700 ms for the animated signature.",
         "With reduced motion, the final state appears immediately."
       ]
+    },
+    "state_mesh": {
+      "construction": "The symbol's bar (81 × 34, radius 17) on a 102 pitch, alternating horizontal and vertical from a horizontal first bar; any number of columns and rows; lit bars in the text colour of the field, unlit in Barra apagada, at most one in Urucum.",
+      "rules": [
+        "No data, no mesh: each bar is one real, countable unit and the mesh is never filled to look fuller.",
+        "The mesh is always whole and carries a caption in the record face that states the count, the unit and what the Urucum bar is.",
+        "The Urucum bar in a mesh is the piece's one decision: nothing else in that piece is Urucum besides the symbol's centre.",
+        "Bars keep their proportion and pitch; the mesh scales as a whole and is never cropped by the frame, tilted, overlapped by text or used behind content.",
+        "Figures shown in public pieces are real and dated; an example value is never published as the Institute's."
+      ],
+      "source": "Static SVG, one rect per unit; docs/modelos/malha-estado.svg is the editable example and docs/modelos/componentes.css styles it."
     }
   },
   "architecture": {
     "model": "endorsed",
     "systems": [
-      { "name": "Forja", "type": "endorsed_product", "pill": "top left" },
-      { "name": "IdP Urupema", "type": "house_service", "service_name": "IdP", "pill": "top centre" },
-      { "name": "Chat Urupema", "type": "house_service", "service_name": "Chat", "pill": "top right" }
+      {
+        "name": "Forja",
+        "type": "endorsed_product",
+        "pill": "top left"
+      },
+      {
+        "name": "IdP Urupema",
+        "type": "house_service",
+        "service_name": "IdP",
+        "pill": "top centre"
+      },
+      {
+        "name": "Chat Urupema",
+        "type": "house_service",
+        "service_name": "Chat",
+        "pill": "top right"
+      }
     ],
     "rules": [
       "Instituto Urupema is the parent brand and the only source of institutional authority; the symbol belongs to it alone.",
