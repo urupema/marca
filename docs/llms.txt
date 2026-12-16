@@ -1,0 +1,56 @@
+# Marca do Instituto Urupema
+
+> Guia da marca do Instituto Urupema, instituição brasileira de pesquisa, infraestrutura computacional e formação em dados e IA. Este arquivo resume as regras e aponta os arquivos para quem vai gerar uma peça, uma tela ou um texto em nome do Instituto. Em caso de diferença, vale o guia: https://urupema.github.io/marca/
+
+Idioma das peças: português do Brasil. Frase da marca: "Refinar tecnologia em bem comum."
+
+## Regras que valem em toda peça
+
+- Logo: use os arquivos prontos; nunca redesenhe, gire, recolora ou recorte o símbolo. O símbolo aparece sempre inteiro e nunca vira padrão ou textura.
+- Dois campos: Campo escuro (#0B0C0E) abre capas, aberturas e telas de operação; Campo claro (#F2F3F4) ou branco carrega a leitura. Superfície (#E3E6E9) separa e agrupa.
+- Urucum (#F2551C), uma vez: no máximo um elemento em Urucum por página, tela ou peça, o que pede ação ou decide. O centro do símbolo não conta. Texto em Urucum usa #BE3F0B sobre claro e #FF7A45 sobre escuro. Nada em Urucum sobre Superfície.
+- Fontes: Space Grotesk em títulos (peso 500) e texto (peso 400); JetBrains Mono só no que um sistema imprimiria: rótulo, identificador, dado, data, contagem. Sem serifa e sem itálico. Substitutas em arquivos de escritório: Arial e Courier New.
+- Malha de estado: grade de barras de 81 × 34 (raio 17) em passo de 102, alternando deitada e em pé. Cada barra é uma unidade real e contável; acesa, apagada ou, no máximo uma, em Urucum. Sempre inteira e com legenda em JetBrains Mono dizendo o que é uma barra e quantas são. Sem dado real, não há malha: a peça leva só o símbolo.
+- Registro: documento, certificado, relatório e tela de evidência terminam com o que é, versão, data, responsável e identificador. Registro sem dado real não se imprime.
+- Carimbo: só no papel, sobre documento assinado à mão. Nunca em PDF, tela ou certificado digital.
+- Números: nunca invente número, parceiro, resultado ou depoimento do Instituto. Os valores nos modelos são ilustrativos.
+- Não usar: gradiente, neon, brilho, 3D, rede de pontos, circuito, cadeado ou escudo como sinal de soberania, grafismo pseudoindígena, fibra, cestaria ou peneira literal, verde como cor de marca.
+
+## Texto
+
+- Voz sóbria, precisa e pública: diz quem decide, o que circula, onde roda, sob quais condições e que prova fica.
+- Prova antes de superlativo; concreto antes de abstração; brasileiro sem folclore; acesso sem paternalismo; promessa só com o mecanismo que a sustenta.
+- Não escrever: disruptivo, revolucionário, transformação digital, solução 360°, de ponta, líder, empoderar, democratizar sem mecanismo e medida.
+- Não chamar o Instituto de "ICT privada sem fins lucrativos" em peça pública sem confirmação de que o estatuto sustenta a qualificação.
+
+## Produtos e parceiros
+
+- O Instituto é a marca-mãe. Forja é produto endossado ("um produto do Instituto Urupema"); IdP Urupema e Chat Urupema são serviços da casa. Sistemas usam o próprio ícone, nunca o símbolo inteiro.
+- Com parceiros, ninguém muda a cor de ninguém; assinaturas na mesma altura visual, com uma célula de espaço.
+
+## Arquivos
+
+- [Guia completo](https://urupema.github.io/marca/): todas as regras, com exemplos
+- [Cores em CSS](https://urupema.github.io/marca/cores/tokens.css): variáveis para tema claro e escuro
+- [Cores em JSON](https://urupema.github.io/marca/cores/tokens.json): os mesmos valores, formato de design tokens
+- [Estilo dos modelos](https://urupema.github.io/marca/modelos/componentes.css): papéis tipográficos, registro, malha de estado, barra de decisão
+- [Malha de estado, exemplo](https://urupema.github.io/marca/modelos/malha-estado.svg): SVG para editar barra a barra
+- [Símbolo](https://urupema.github.io/marca/logo/simbolo.svg) e [símbolo negativo](https://urupema.github.io/marca/logo/simbolo-negativa.svg)
+- [Assinatura horizontal](https://urupema.github.io/marca/logo/assinatura-horizontal.svg) e [negativa](https://urupema.github.io/marca/logo/assinatura-horizontal-negativa.svg)
+- [Assinatura vertical](https://urupema.github.io/marca/logo/assinatura-vertical.svg) e [negativa](https://urupema.github.io/marca/logo/assinatura-vertical-negativa.svg)
+- [Space Grotesk](https://urupema.github.io/marca/fontes/SpaceGrotesk-Variavel.woff2) e [JetBrains Mono](https://urupema.github.io/marca/fontes/JetBrainsMono-Variavel.woff2): fontes variáveis, licença SIL OFL
+
+## Modelos em HTML
+
+- [Site institucional](https://urupema.github.io/marca/modelos/site-home.html)
+- [Proposta](https://urupema.github.io/marca/modelos/proposta.html)
+- [Relatório técnico](https://urupema.github.io/marca/modelos/relatorio.html)
+- [Apresentação](https://urupema.github.io/marca/modelos/apresentacao.html)
+- [Certificado](https://urupema.github.io/marca/modelos/certificado.html)
+- [Página de formação](https://urupema.github.io/marca/modelos/formacao.html)
+- [Forja, evidência de execução](https://urupema.github.io/marca/modelos/forja-evidencia.html)
+- [Painel de infraestrutura](https://urupema.github.io/marca/modelos/infra-painel.html)
+- [Card para redes](https://urupema.github.io/marca/modelos/card-social.html)
+- [Crachá](https://urupema.github.io/marca/modelos/cracha.html)
+- [Assinatura de e-mail](https://urupema.github.io/marca/modelos/assinatura-email.html)
+- [Coassinatura com parceiros](https://urupema.github.io/marca/modelos/coassinatura.html)
