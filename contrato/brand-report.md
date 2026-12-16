@@ -1,6 +1,6 @@
 # Instituto Urupema — relatório da marca
 
-Estado em 16 dez 2026, contrato 3.1.0. Reescrito inteiro a cada sessão.
+Estado em 16 dez 2026, contrato 3.2.0. Reescrito inteiro a cada sessão.
 
 ## Estágio atual
 
@@ -31,6 +31,7 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou fintech genérico
 - Neutros frios e nomeados pela função: Campo claro, Superfície, Campo escuro. Urucum mantém o nome e ficou mais vivo (#F2551C). Dois campos: o escuro abre, o claro lê.
 - Malha de estado no lugar do símbolo ampliado e das pílulas de fundo: cada barra é uma unidade real, com legenda contável; sem dado, sem malha. O símbolo passa a aparecer sempre inteiro.
 - Carimbo redesenhado com a letra nova e restrito ao papel (decisão do dono): saiu da proposta e do certificado; em peça digital a autoria é o registro e o selo de verificação. `simbolo-campo*.svg` e as fontes Newsreader foram retirados.
+- Para assistentes de IA: `docs/llms.txt` (resumo e índice) e `docs/llms-full.txt` (guia completo em texto, com variáveis CSS, construção da malha, exemplos de texto e lista de conferência). `ferramentas/checar_llms.py` falha quando divergem do contrato, de `tokens.json` ou do guia. Testado com um assistente isolado gerando um card só a partir do `llms-full.txt`: saiu na marca, sem número inventado; as lacunas que ele apontou foram fechadas.
 - As malhas são SVG estático nas páginas (o guia não leva script); `docs/modelos/malha-estado.svg` é o exemplo editável.
 
 ## Quem julgou
