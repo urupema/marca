@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="componentes.css">
 <style>
   @page { size: A4; margin: 0; }
-  body { background: #d9d3c7; }
+  body { background: #D5D9DE; }
   .pagina {
     width: 210mm; height: 297mm; margin: 0 auto 12mm; position: relative; overflow: hidden;
     background: var(--papel-fundo); padding: 18mm 18mm 12mm; display: flex; flex-direction: column;
@@ -15,46 +15,49 @@
   @media print { body { background: none; } .pagina { margin: 0; page-break-after: always; } }
 
   /* capa */
-  .capa .simbolo-campo { width: 174mm; left: 18mm; top: 88.5mm; } /* a malha do símbolo é a malha da página */
-  .capa .topo { position: relative; display: flex; justify-content: space-between; align-items: flex-start; }
+  .capa .malha-estado { margin-top: auto; margin-bottom: 14mm; } /* o cronograma da proposta: 4 etapas × 10 meses */
+  .capa .topo { display: flex; justify-content: space-between; align-items: flex-start; }
   .capa .topo img { height: 15mm; margin: -3mm 0 0 -3mm; }
-  .capa .tipo { margin-top: 5mm; }
+  .capa .tipo { margin-top: 24mm; }
   .capa .tipo .rotulo { margin-bottom: 7mm; }
-  .capa h1 { font-size: 31pt; max-width: 150mm; }
+  .capa h1 { font-size: 33pt; max-width: 165mm; line-height: 1.02; }
   .capa .sub { font: 400 13pt/1.45 var(--fonte-sistema); max-width: 104mm; margin: 8mm 0 0; color: var(--papel-texto-secundario); }
-  .capa .registro { margin-top: auto; --colunas: 4; }
+  .capa .registro { --colunas: 4; }
 
   /* miolo */
   .miolo header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 3mm; border-bottom: 1px solid var(--papel-filete); }
   .miolo header img { height: 6mm; }  /* abaixo do mínimo da assinatura: só o símbolo */
   .miolo .secao { display: grid; grid-template-columns: 38mm 1fr; column-gap: 8mm; margin-top: 12mm; }
   .miolo .secao > .rotulo { padding-top: 2.2mm; }
-  .miolo h2 { font-family: var(--fonte-institucional); font-weight: 500; font-variation-settings: "opsz" 36; font-size: 19pt; line-height: 1.12; margin: 0 0 4mm; letter-spacing: -0.005em; }
+  .miolo h2 { font-family: var(--fonte-sistema); font-weight: 500; font-size: 18pt; line-height: 1.12; margin: 0 0 4mm; letter-spacing: -0.02em; }
   .miolo p { margin: 0 0 3mm; max-width: 118mm; }
   table { width: 100%; border-collapse: collapse; font-size: 9pt; margin-top: 2mm; }
-  th { text-align: left; font-size: 7.5pt; font-weight: 500; letter-spacing: 0.09em; text-transform: uppercase; color: var(--papel-texto-secundario); padding: 0 0 2mm; border-bottom: 1px solid var(--papel-texto); }
+  th { text-align: left; font: 500 7.5pt var(--fonte-registro); letter-spacing: .05em; text-transform: uppercase; color: var(--papel-texto-secundario); padding: 0 0 2mm; border-bottom: 1px solid var(--papel-texto); }
   td { padding: 2.2mm 0; border-bottom: 1px solid var(--papel-filete); vertical-align: top; }
-  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  td.n, th.n { text-align: right; }
+  td.n { font-family: var(--fonte-registro); font-size: .94em; }
   tr.total td { border-bottom: 0; border-top: 1px solid var(--papel-texto); font-weight: 600; }
-  .assinaturas { display: grid; grid-template-columns: 1fr 1fr 34mm; column-gap: 8mm; align-items: end; margin-top: auto; padding-top: 10mm; }
+  .assinaturas { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; align-items: end; margin-top: auto; padding-top: 10mm; }
   .assinaturas .linha { border-top: 1px solid var(--papel-texto); padding-top: 2mm; font-size: 8.5pt; }
   .assinaturas .linha b { display: block; font-weight: 600; font-size: 9pt; }
-  .assinaturas img { width: 30mm; opacity: .92; }
   .miolo .registro { margin-top: 8mm; --colunas: 5; }
   .folio { position: absolute; right: 18mm; bottom: 9mm; font-size: 8pt; color: var(--papel-texto-secundario); }
 </style>
 </head>
 <body>
 
-<section class="pagina capa campo">
-  <img class="simbolo-campo" src="../logo/simbolo-campo.svg" alt="">
+<section class="pagina capa">
   <div class="topo">
-    <img src="../logo/assinatura-horizontal-mono.svg" alt="Instituto Urupema">
+    <img src="../logo/assinatura-horizontal.svg" alt="Instituto Urupema">
   </div>
   <div class="tipo">
     <p class="rotulo">Proposta de cooperação técnica</p>
     <h1 class="exibicao">Dados de vigilância em saúde que cooperam sem sair da origem</h1>
   </div>
+  <figure class="malha-estado" data-colunas="10" data-unidades="40" data-estados="aaoooooooooaaaaoooooooooaaaaaoooooooaaaa">
+<svg viewBox="0 0 999 387" role="img" aria-label="Cronograma · linhas: etapas 1 a 4 · colunas: meses 1 a 10 · barra acesa: mês de trabalho na etapa"><rect class="acesa" x="0" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="0" width="34" height="81" rx="17"></rect><rect class="apagada" x="204" y="23.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="329.5" y="0" width="34" height="81" rx="17"></rect><rect class="apagada" x="408" y="23.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="533.5" y="0" width="34" height="81" rx="17"></rect><rect class="apagada" x="612" y="23.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="737.5" y="0" width="34" height="81" rx="17"></rect><rect class="apagada" x="816" y="23.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="941.5" y="0" width="34" height="81" rx="17"></rect><rect class="apagada" x="23.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="102" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="227.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="306" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="431.5" y="102" width="34" height="81" rx="17"></rect><rect class="apagada" x="510" y="125.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="635.5" y="102" width="34" height="81" rx="17"></rect><rect class="apagada" x="714" y="125.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="839.5" y="102" width="34" height="81" rx="17"></rect><rect class="apagada" x="918" y="125.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="0" y="227.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="125.5" y="204" width="34" height="81" rx="17"></rect><rect class="apagada" x="204" y="227.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="329.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="737.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="816" y="227.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="941.5" y="204" width="34" height="81" rx="17"></rect><rect class="apagada" x="23.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="102" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="227.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="306" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="431.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="510" y="329.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="635.5" y="306" width="34" height="81" rx="17"></rect><rect class="acesa" x="714" y="329.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="839.5" y="306" width="34" height="81" rx="17"></rect><rect class="acesa" x="918" y="329.5" width="81" height="34" rx="17"></rect></svg>
+    <figcaption>Cronograma · linhas: etapas 1 a 4 · colunas: meses 1 a 10 · barra acesa: mês de trabalho na etapa</figcaption>
+  </figure>
   <dl class="registro">
     <div><dt>Documento</dt><dd>Proposta institucional</dd></div>
     <div><dt>Versão</dt><dd>1.0</dd></div>
@@ -98,7 +101,6 @@
   <div class="assinaturas">
     <div class="linha"><b>Pelo Instituto Urupema</b>Diretoria de Pesquisa e Desenvolvimento</div>
     <div class="linha"><b>Pela parte parceira</b>Nome e cargo</div>
-    <img src="../logo/carimbo.svg" alt="Carimbo institucional do Instituto Urupema">
   </div>
 
   <dl class="registro">

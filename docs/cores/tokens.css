@@ -1,30 +1,29 @@
-/* Instituto Urupema — tokens de marca. Gerado a partir do contrato; não editar à mão. */
-@font-face { font-family: "Newsreader"; src: url("../fontes/Newsreader-Variavel.woff2") format("woff2-variations"); font-weight: 200 800; font-style: normal; font-display: swap; }
-@font-face { font-family: "Newsreader"; src: url("../fontes/Newsreader-Variavel-Italico.woff2") format("woff2-variations"); font-weight: 200 800; font-style: italic; font-display: swap; }
+/* Instituto Urupema — tokens de marca. Muda junto com o contrato. */
+@font-face { font-family: "JetBrains Mono"; src: url("../fontes/JetBrainsMono-Variavel.woff2") format("woff2-variations"); font-weight: 100 800; font-style: normal; font-display: swap; }
 @font-face { font-family: "Space Grotesk"; src: url("../fontes/SpaceGrotesk-Variavel.woff2") format("woff2-variations"); font-weight: 300 700; font-style: normal; font-display: swap; }
 
 :root {
-  --color-background: #F6F1E7;  /* Palha */
-  --color-surface: #E7DFD0;  /* Areia */
-  --color-text: #221F1A;  /* Tinta */
-  --color-decision: #B4602F;  /* Urucum */
-  --color-text-secondary: #686157;  /* Tinta reduzida */
-  --color-decision-text: #A85626;  /* Urucum texto */
-  --color-rule-strong: #8E887F;  /* Filete forte */
+  --color-background: #F2F3F4;  /* Campo claro */
+  --color-surface: #E3E6E9;  /* Superfície */
+  --color-text: #0B0C0E;  /* Campo escuro */
+  --color-decision: #F2551C;  /* Urucum */
+  --color-text-secondary: #5A616A;  /* Texto reduzido */
+  --color-decision-text: #BE3F0B;  /* Urucum texto */
+  --color-rule-strong: #7E858E;  /* Filete forte */
   --color-paper: #FFFFFF;  /* Branco papel */
-  --color-dark-background: #221F1A;  /* Tinta */
-  --color-dark-surface: #2D2A24;  /* Tinta elevada */
-  --color-dark-rule: #3B3731;  /* Filete escuro */
-  --color-dark-text: #F6F1E7;  /* Palha */
-  --color-dark-text-secondary: #BCB8AE;  /* Palha reduzida */
-  --color-dark-decision-text: #EB9461;  /* Urucum texto sobre Tinta */
-  --color-dark-rule-strong: #706B64;  /* Filete forte escuro */
-  --color-state-ok: #426B4B;  /* Estado correto */
-  --color-state-warning: #805B09;  /* Estado de atenção */
-  --color-state-failure: #AC3942;  /* Estado de falha */
-  --color-state-ok-dark: #8DBA96;  /* Estado correto sobre Tinta */
-  --color-state-warning-dark: #CDAB62;  /* Estado de atenção sobre Tinta */
-  --color-state-failure-dark: #EA98A6;  /* Estado de falha sobre Tinta */
+  --color-dark-background: #0B0C0E;  /* Campo escuro */
+  --color-dark-surface: #14161A;  /* Superfície escura */
+  --color-dark-rule: #262A30;  /* Filete escuro */
+  --color-dark-text: #F2F3F4;  /* Campo claro */
+  --color-dark-text-secondary: #9AA0A8;  /* Texto reduzido sobre escuro */
+  --color-dark-decision-text: #FF7A45;  /* Urucum texto sobre escuro */
+  --color-dark-rule-strong: #6B727B;  /* Filete forte escuro */
+  --color-state-ok: #2F6B45;  /* Estado correto */
+  --color-state-warning: #7A5A00;  /* Estado de atenção */
+  --color-state-failure: #B3303C;  /* Estado de falha */
+  --color-state-ok-dark: #7FCB98;  /* Estado correto sobre escuro */
+  --color-state-warning-dark: #D9B45A;  /* Estado de atenção sobre escuro */
+  --color-state-failure-dark: #F08C9B;  /* Estado de falha sobre escuro */
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 12px;
@@ -36,8 +35,8 @@
   --space-cell: 96px;  /* Célula */
   --radius-bar: 999px;  /* Ponta da barra */
   --radius-surface: 4px;  /* Canto de superfície */
-  --fonte-institucional: "Newsreader", Georgia, serif;
   --fonte-sistema: "Space Grotesk", Arial, sans-serif;
+  --fonte-registro: "JetBrains Mono", "Courier New", monospace;
 
   /* papéis em uso: trocam juntos no modo escuro */
   --papel-fundo: var(--color-background);
@@ -49,6 +48,7 @@
   --papel-filete: var(--color-surface);
   --papel-filete-forte: var(--color-rule-strong);
   --papel-simbolo: var(--color-text);
+  --papel-apagada: #CDD2D8;  /* unidade apagada da malha de estado */
 }
 
 .escuro, [data-tema="escuro"] {
@@ -60,7 +60,24 @@
   --papel-filete: var(--color-dark-rule);
   --papel-filete-forte: var(--color-dark-rule-strong);
   --papel-simbolo: var(--color-dark-text);
+  --papel-apagada: #2E3238;
   --color-state-ok: var(--color-state-ok-dark);
   --color-state-warning: var(--color-state-warning-dark);
   --color-state-failure: var(--color-state-failure-dark);
+}
+
+/* volta ao campo claro dentro de uma peça escura */
+.claro, [data-tema="claro"] {
+  --papel-fundo: var(--color-background);
+  --papel-superficie: var(--color-surface);
+  --papel-texto: var(--color-text);
+  --papel-texto-secundario: var(--color-text-secondary);
+  --papel-decisao-texto: var(--color-decision-text);
+  --papel-filete: var(--color-surface);
+  --papel-filete-forte: var(--color-rule-strong);
+  --papel-simbolo: var(--color-text);
+  --papel-apagada: #CDD2D8;
+  --color-state-ok: #2F6B45;
+  --color-state-warning: #7A5A00;
+  --color-state-failure: #B3303C;
 }

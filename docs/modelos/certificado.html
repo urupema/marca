@@ -6,21 +6,22 @@
 <link rel="stylesheet" href="componentes.css">
 <style>
   @page { size: A4 landscape; margin: 0; }
-  body { background: #d9d3c7; }
-  .pagina { width: 297mm; height: 210mm; margin: 0 auto; position: relative; overflow: hidden; background: var(--color-paper); padding: 16mm 18mm 14mm; display: grid; grid-template-columns: 1fr 62mm; grid-template-rows: auto 1fr auto; column-gap: 14mm; font-size: 10pt; }
+  body { background: #D5D9DE; }
+  .pagina { width: 297mm; height: 210mm; margin: 0 auto; position: relative; overflow: hidden; background: var(--color-paper); padding: 16mm 18mm 14mm; display: grid; grid-template-columns: 1fr; grid-template-rows: auto 1fr auto; font-size: 10pt; }
   @media print { body { background: none; } }
   .topo { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: flex-start; }
   .topo img { height: 15mm; margin: -3mm 0 0 -3mm; }
   .conteudo { align-self: center; }
   .conteudo .rotulo { margin-bottom: 6mm; }
-  .nome { font-family: var(--fonte-institucional); font-weight: 400; font-variation-settings: "opsz" 72; font-size: 44pt; line-height: 1; letter-spacing: -0.015em; margin: 0 0 7mm; }
+  .nome { font-family: var(--fonte-sistema); font-weight: 500; font-size: 42pt; line-height: 1; letter-spacing: -0.035em; margin: 0 0 7mm; }
   .conteudo p.corpo { font-size: 12pt; line-height: 1.5; max-width: 150mm; }
   .conteudo p.corpo b { font-weight: 600; }
-  .competencias { margin-top: 8mm; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 6mm; border-top: 1px solid var(--papel-texto); max-width: 170mm; }
+  .malha-estado { max-width: 170mm; margin-top: 8mm; }
+  .malha-estado svg { width: 108mm; }
+  .malha-estado figcaption { font-size: 7pt; margin-top: 2.5mm; }
+  .competencias { margin-top: 7mm; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 6mm; border-top: 1px solid var(--papel-texto); max-width: 170mm; }
   .competencias div { padding-top: 2.5mm; font-size: 9.5pt; line-height: 1.35; }
-  .competencias span { display: block; font-size: 7.5pt; letter-spacing: .09em; text-transform: uppercase; color: var(--papel-texto-secundario); font-weight: 500; margin-bottom: 1mm; }
-  .lateral { grid-row: 2 / 4; grid-column: 2; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 8mm; padding-bottom: 1mm; }
-  .lateral img { width: 44mm; }
+  .competencias span { display: block; font: 500 7.5pt var(--fonte-registro); letter-spacing: .05em; text-transform: uppercase; color: var(--papel-texto-secundario); margin-bottom: 1mm; }
   .assinaturas { display: flex; gap: 12mm; align-items: flex-end; margin-bottom: 8mm; }
   .assinaturas div { border-top: 1px solid var(--papel-texto); padding-top: 2mm; width: 64mm; font-size: 8.5pt; }
   .assinaturas b { display: block; font-size: 9pt; font-weight: 600; }
@@ -38,14 +39,15 @@
     <p class="rotulo">Formação em IA e tecnologia · Trilha de engenharia de dados</p>
     <h1 class="nome">Joana Ferreira dos Santos</h1>
     <p class="corpo">demonstrou competência em engenharia de dados ao entregar, avaliado por banca, o projeto <b>Pipeline de indicadores de mobilidade para um consórcio intermunicipal</b>, com código e documentação públicos no portfólio verificável.</p>
+    <figure class="malha-estado" data-colunas="18" data-unidades="36" data-acesas="36">
+<svg viewBox="0 0 1815 183" role="img" aria-label="360 h concluídas · cada barra são 10 h"><rect class="acesa" x="0" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="329.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="737.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="816" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="941.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1020" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1145.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1224" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1349.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1428" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1553.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1632" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1757.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="23.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="102" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="227.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="306" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="431.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="510" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="635.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="714" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="839.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="918" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1043.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="1122" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1247.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="1326" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1451.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="1530" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1655.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="1734" y="125.5" width="81" height="34" rx="17"></rect></svg>
+      <figcaption>360 h concluídas · cada barra são 10 h</figcaption>
+    </figure>
     <div class="competencias">
       <div><span>Competência 1</span>Modelagem e versionamento de dados</div>
       <div><span>Competência 2</span>Pipelines reprodutíveis e testados</div>
       <div><span>Competência 3</span>Documentação e trilha de origem</div>
     </div>
-  </div>
-  <div class="lateral">
-    <img src="../logo/carimbo.svg" alt="Carimbo institucional do Instituto Urupema">
   </div>
   <div class="base">
     <div class="assinaturas">

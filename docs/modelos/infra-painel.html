@@ -14,20 +14,23 @@
   .barra-topo .marca span { font-size: 12px; color: var(--papel-texto-secundario); }
   .barra-topo nav { display: flex; gap: 24px; color: var(--papel-texto-secundario); font-weight: 500; }
   .barra-topo nav .atual { color: var(--papel-texto); box-shadow: inset 0 -2px 0 var(--papel-texto); padding-bottom: 20px; margin-bottom: -20px; }
-  .resumo { display: grid; grid-template-columns: 1.3fr repeat(4, 1fr); border: 1px solid var(--papel-filete); border-radius: 4px; background: var(--papel-superficie); }
+  .resumo { display: grid; grid-template-columns: 1.15fr 1.5fr repeat(3, .8fr); border: 1px solid var(--papel-filete); border-radius: 4px; background: var(--papel-superficie); }
   .resumo > div { padding: 18px 20px; border-left: 1px solid var(--papel-filete); }
   .resumo > div:first-child { border-left: 0; }
-  .resumo h1 { font: 400 34px/1.05 var(--fonte-institucional); font-variation-settings: "opsz" 48; margin: 6px 0 0; }
-  .resumo .num { font: 500 30px/1 var(--fonte-sistema); font-variant-numeric: tabular-nums; margin: 10px 0 4px; letter-spacing: -0.01em; }
+  .resumo h1 { font: 500 30px/1.06 var(--fonte-sistema); letter-spacing: -0.03em; margin: 8px 0 0; }
+  .resumo .malha-estado { margin-top: 12px; }
+  .resumo .malha-estado figcaption { margin-top: 10px; font-size: 10px; }
+  .resumo .num { font: 500 30px/1 var(--fonte-registro); margin: 10px 0 6px; letter-spacing: -0.04em; }
   .resumo .apoio { font-size: 12.5px; }
   .grade-infra { display: grid; grid-template-columns: 1.6fr 1fr; gap: 22px; align-items: start; }
   .caixa { border: 1px solid var(--papel-filete); border-radius: 4px; background: var(--papel-superficie); }
   .caixa h2 { font: 600 14px/1 var(--fonte-sistema); margin: 0; padding: 16px 20px; border-bottom: 1px solid var(--papel-filete); display: flex; justify-content: space-between; align-items: center; }
   table { width: 100%; border-collapse: collapse; }
-  th { text-align: left; font-size: 10.5px; font-weight: 500; letter-spacing: .09em; text-transform: uppercase; color: var(--papel-texto-secundario); padding: 10px 20px; border-bottom: 1px solid var(--papel-filete); }
+  th { text-align: left; font: 500 10px var(--fonte-registro); letter-spacing: .05em; text-transform: uppercase; color: var(--papel-texto-secundario); padding: 10px 20px; border-bottom: 1px solid var(--papel-filete); }
   td { padding: 11px 20px; border-bottom: 1px solid var(--papel-filete); white-space: nowrap; }
   tr:last-child td { border-bottom: 0; }
-  td.n { text-align: right; font-variant-numeric: tabular-nums; }
+  td.n { text-align: right; font-family: var(--fonte-registro); font-size: .92em; }
+  .assinado { font: 500 10px/1.4 var(--fonte-registro); letter-spacing: .05em; text-transform: uppercase; color: var(--papel-texto-secundario); padding: 12px 20px; border-top: 1px solid var(--papel-filete); margin: 0; }
   .uso { display: inline-block; width: 110px; height: 6px; border-radius: 3px; background: var(--papel-filete); vertical-align: middle; margin-right: 10px; overflow: hidden; }
   .uso i { display: block; height: 100%; background: var(--papel-texto-secundario); border-radius: 3px; }
   .alertas { list-style: none; margin: 0; padding: 0; }
@@ -35,7 +38,7 @@
   .alertas li:last-child { border-bottom: 0; }
   .alertas .estado { grid-column: 1 / -1; }
   .alertas b { font-weight: 500; }
-  .alertas time { font-size: 12.5px; color: var(--papel-texto-secundario); font-variant-numeric: tabular-nums; }
+  .alertas time { font: 400 12px var(--fonte-registro); color: var(--papel-texto-secundario); }
   .alertas .apoio { font-size: 12.5px; grid-column: 1 / -1; }
   .alertas .decidir { grid-column: 1 / -1; display: flex; gap: 12px; margin-top: 8px; }
   .botao { white-space: nowrap; font: 500 13px/1 var(--fonte-sistema); padding: 10px 14px; border-radius: 4px; border: 1px solid var(--papel-filete-forte); background: transparent; color: var(--papel-texto); display: inline-flex; gap: 10px; align-items: center; }
@@ -55,8 +58,9 @@
 
   <section class="resumo">
     <div><p class="rotulo">Agora, 24 set 2026 · 14:32</p><h1>Operação normal, com um nó em atenção</h1></div>
+    <div><p class="rotulo">Aceleradores</p><figure class="malha-estado" data-colunas="16" data-unidades="64" data-acesas="46">
+<svg viewBox="0 0 1611 387" role="img" aria-label="64 aceleradores · 46 em uso · 18 livres"><rect class="acesa" x="0" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="329.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="737.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="816" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="941.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1020" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1145.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1224" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1349.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1428" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1553.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="23.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="102" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="227.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="306" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="431.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="510" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="635.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="714" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="839.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="918" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1043.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="1122" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1247.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="1326" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1451.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="1530" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="0" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="329.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="737.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="816" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="941.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="1020" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1145.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="1224" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1349.5" y="204" width="34" height="81" rx="17"></rect><rect class="apagada" x="1428" y="227.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1553.5" y="204" width="34" height="81" rx="17"></rect><rect class="apagada" x="23.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="102" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="227.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="306" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="431.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="510" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="635.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="714" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="839.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="918" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1043.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="1122" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1247.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="1326" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1451.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="1530" y="329.5" width="81" height="34" rx="17"></rect></svg><figcaption>64 aceleradores · 46 em uso · 18 livres</figcaption></figure></div>
     <div><p class="rotulo">Disponibilidade 30 d</p><p class="num">99,94%</p><p class="apoio">meta 99,9%</p></div>
-    <div><p class="rotulo">GPU em uso</p><p class="num">71%</p><p class="apoio">46 de 64 aceleradores</p></div>
     <div><p class="rotulo">Projetos sociais</p><p class="num">12</p><p class="apoio">18% da capacidade reservada</p></div>
     <div><p class="rotulo">Saída de dados</p><p class="num">0</p><p class="apoio">transferências fora de política</p></div>
   </section>
@@ -75,6 +79,7 @@
           <tr><td class="dado">gpu-b02</td><td>Reserva de formação</td><td><span class="uso"><i style="width:0%"></i></span><span class="dado">0%</span></td><td class="n">—</td><td><span class="estado neutro">Em manutenção</span></td></tr>
         </tbody>
       </table>
+      <p class="assinado">Leitura 14:32:07 BRT · 6 de 6 nós responderam · registro IU-OP-0924</p>
     </section>
 
     <section class="caixa">

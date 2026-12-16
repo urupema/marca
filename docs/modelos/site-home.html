@@ -14,11 +14,11 @@
   .topo nav a { color: var(--papel-texto); text-decoration: none; }
   .topo .menu { display: none; font-weight: 500; }
 
-  .abertura { position: relative; overflow: hidden; padding: 72px var(--margem) 0; min-height: 720px; }
-  .abertura .simbolo-campo { position: absolute; width: 560px; left: calc(100% - 456px); top: 64px; } /* centro inteiro a uma célula da borda; coluna direita recortada */
-  .abertura h1 { position: relative; font-size: clamp(56px, 7.2vw, 104px); line-height: .94; max-width: 9em; }
-  .abertura .apoio-hero { position: relative; font-size: 20px; line-height: 1.5; max-width: 30em; margin: 40px 0 0; }
-  .abertura .acoes { position: relative; display: flex; gap: 36px; align-items: center; margin-top: 44px; }
+  .abertura { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); column-gap: 64px; align-items: end; padding: 88px var(--margem) 96px; }
+  .abertura .malha-estado { max-width: 520px; justify-self: end; width: 100%; } /* a capacidade real, inteira: nunca recortada */
+  .abertura h1 { font-size: clamp(52px, 6vw, 88px); line-height: .96; }
+  .abertura .apoio-hero { font-size: 19px; line-height: 1.5; max-width: 30em; margin: 36px 0 0; color: var(--papel-texto-secundario); }
+  .abertura .acoes { display: flex; gap: 36px; align-items: center; margin-top: 44px; }
 
   .eixos { padding: 120px var(--margem) 96px; }
   .eixos header { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 24px; margin-bottom: 48px; }
@@ -27,8 +27,8 @@
   .quatro { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--papel-texto); }
   .quatro article { padding: 20px 24px 8px 0; border-right: 1px solid var(--papel-filete); margin-right: 24px; }
   .quatro article:last-child { border-right: 0; margin-right: 0; }
-  .quatro .n { font-size: 13px; color: var(--papel-texto-secundario); font-variant-numeric: tabular-nums; }
-  .quatro h3 { font: 500 26px/1.12 var(--fonte-institucional); font-variation-settings: "opsz" 36; margin: 28px 0 14px; }
+  .quatro .n { font: 500 12px var(--fonte-registro); color: var(--papel-texto-secundario); }
+  .quatro h3 { font: 500 24px/1.12 var(--fonte-sistema); letter-spacing: -0.02em; margin: 28px 0 14px; }
   .quatro p { font-size: 15.5px; margin: 0 0 20px; }
   .quatro a { font-size: 15px; }
 
@@ -36,25 +36,28 @@
   .foto img { grid-column: 1 / 13; width: 100%; height: 620px; object-fit: cover; display: block; }
   .foto figcaption { grid-column: 1 / 7; margin-top: 14px; font-size: 14px; color: var(--papel-texto-secundario); }
   .prova { background: var(--papel-superficie); padding: 88px var(--margem); display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 24px; row-gap: 40px; }
-  .prova .citacao { grid-column: 1 / 7; font: 400 40px/1.12 var(--fonte-institucional); font-variation-settings: "opsz" 60; margin: 0; }
+  .prova .citacao { grid-column: 1 / 7; font: 500 38px/1.1 var(--fonte-sistema); letter-spacing: -0.03em; margin: 0; }
   .prova .numeros { grid-column: 8 / 13; display: grid; row-gap: 26px; }
   .prova .numeros div { border-top: 1px solid var(--papel-texto); padding-top: 12px; display: grid; grid-template-columns: 120px 1fr; column-gap: 20px; }
-  .prova .numeros b { font: 500 34px/1 var(--fonte-sistema); font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+  .prova .numeros b { font: 500 34px/1 var(--fonte-registro); letter-spacing: -0.04em; }
   .prova .numeros p { margin: 0; font-size: 15px; }
-  .prova .numeros span { display: block; font-size: 12.5px; color: var(--papel-texto-secundario); margin-top: 4px; }
+  .prova .numeros span { display: block; font: 400 11.5px var(--fonte-registro); color: var(--papel-texto-secundario); margin-top: 4px; }
 
   footer { padding: 72px var(--margem) 40px; display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 24px; row-gap: 40px; }
   footer img { grid-column: 1 / 5; height: 80px; margin: -16px 0 0 -16px; }
   footer p.corpo { grid-column: 5 / 11; font-size: 15px; }
   footer .registro { grid-column: 1 / -1; --colunas: 4; }
 
+  .abertura .so-celular { display: none; }
   @media (max-width: 760px) {
+    .abertura .so-mesa { display: none; }
+    .abertura .so-celular { display: block; }
     .topo nav { display: none; }
     .topo .menu { display: block; }
     .topo img { height: 73px; margin: -14.6px 0 -14.6px -14.6px; }
-    .abertura { padding-top: 40px; min-height: 0; padding-bottom: 300px; }
-    .abertura .simbolo-campo { width: 420px; left: 50%; margin-left: -210px; top: auto; bottom: -150px; }
-    .abertura h1 { font-size: 54px; }
+    .abertura { display: block; padding-top: 40px; padding-bottom: 56px; }
+    .abertura .malha-estado { margin-top: 48px; }
+    .abertura h1 { font-size: 50px; }
     .abertura .apoio-hero { font-size: 17px; margin-top: 24px; }
     .abertura .acoes { flex-direction: column; align-items: flex-start; gap: 18px; margin-top: 28px; }
     .eixos { padding: 72px var(--margem) 56px; }
@@ -73,9 +76,9 @@
   }
 </style>
 </head>
-<body>
+<body class="escuro">
   <header class="topo">
-    <img src="../logo/assinatura-horizontal-mono.svg" alt="Instituto Urupema">
+    <img src="../logo/assinatura-horizontal-negativa.svg" alt="Instituto Urupema">
     <nav>
       <a href="#">Pesquisa</a><a href="#">Infraestrutura</a><a href="#">Formação</a><a href="#">Parcerias</a><a href="#">Sobre</a>
     </nav>
@@ -83,14 +86,24 @@
   </header>
 
   <section class="abertura">
-    <img class="simbolo-campo" src="../logo/simbolo-campo.svg" alt="">
-    <h1 class="monumental">Refinar tecnologia em bem comum.</h1>
-    <p class="apoio-hero">Pesquisa, infraestrutura e formação para que dados, computação e conhecimento circulem com critério, soberania e prova.</p>
-    <div class="acoes">
-      <a class="acao" href="#"><span class="barra-decisao"></span>Propor uma cooperação</a>
-      <a class="acao-secundaria" href="#">Como trabalhamos com dados</a>
+    <div>
+      <h1 class="monumental">Refinar<br>tecnologia<br>em bem comum.</h1>
+      <p class="apoio-hero">Pesquisa, infraestrutura e formação para que dados, computação e conhecimento circulem com critério, soberania e prova.</p>
+      <div class="acoes">
+        <a class="acao cheia" href="#">Propor uma cooperação</a>
+        <a class="acao-secundaria" href="#">Como trabalhamos com dados</a>
+      </div>
     </div>
+    <figure class="malha-estado so-mesa" data-colunas="8" data-unidades="64" data-acesas="46" data-decisao="47">
+<svg viewBox="0 0 795 795" role="img" aria-label="Agora · 64 aceleradores · 46 em uso · 1 reserva aguardando decisão"><rect class="acesa" x="0" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="329.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="737.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="23.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="102" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="227.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="306" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="431.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="510" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="635.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="714" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="0" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="329.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="737.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="23.5" y="306" width="34" height="81" rx="17"></rect><rect class="acesa" x="102" y="329.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="227.5" y="306" width="34" height="81" rx="17"></rect><rect class="acesa" x="306" y="329.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="431.5" y="306" width="34" height="81" rx="17"></rect><rect class="acesa" x="510" y="329.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="635.5" y="306" width="34" height="81" rx="17"></rect><rect class="acesa" x="714" y="329.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="0" y="431.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="408" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="431.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="329.5" y="408" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="431.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="408" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="431.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="737.5" y="408" width="34" height="81" rx="17"></rect><rect class="acesa" x="23.5" y="510" width="34" height="81" rx="17"></rect><rect class="acesa" x="102" y="533.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="227.5" y="510" width="34" height="81" rx="17"></rect><rect class="acesa" x="306" y="533.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="431.5" y="510" width="34" height="81" rx="17"></rect><rect class="acesa" x="510" y="533.5" width="81" height="34" rx="17"></rect><rect class="decisao" x="635.5" y="510" width="34" height="81" rx="17"></rect><rect class="apagada" x="714" y="533.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="0" y="635.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="125.5" y="612" width="34" height="81" rx="17"></rect><rect class="apagada" x="204" y="635.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="329.5" y="612" width="34" height="81" rx="17"></rect><rect class="apagada" x="408" y="635.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="533.5" y="612" width="34" height="81" rx="17"></rect><rect class="apagada" x="612" y="635.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="737.5" y="612" width="34" height="81" rx="17"></rect><rect class="apagada" x="23.5" y="714" width="34" height="81" rx="17"></rect><rect class="apagada" x="102" y="737.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="227.5" y="714" width="34" height="81" rx="17"></rect><rect class="apagada" x="306" y="737.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="431.5" y="714" width="34" height="81" rx="17"></rect><rect class="apagada" x="510" y="737.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="635.5" y="714" width="34" height="81" rx="17"></rect><rect class="apagada" x="714" y="737.5" width="81" height="34" rx="17"></rect></svg>
+      <figcaption>Agora · 64 aceleradores · 46 em uso · 1 reserva aguardando decisão</figcaption>
+    </figure>
+    <figure class="malha-estado so-celular" data-colunas="16" data-unidades="64" data-acesas="46" data-decisao="47">
+<svg viewBox="0 0 1611 387" role="img" aria-label="Agora · 64 aceleradores · 46 em uso · 1 reserva aguardando decisão"><rect class="acesa" x="0" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="329.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="737.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="816" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="941.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1020" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1145.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1224" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1349.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1428" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1553.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="23.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="102" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="227.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="306" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="431.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="510" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="635.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="714" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="839.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="918" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1043.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="1122" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1247.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="1326" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1451.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="1530" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="0" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="329.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="737.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="816" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="941.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="1020" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1145.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="1224" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1349.5" y="204" width="34" height="81" rx="17"></rect><rect class="decisao" x="1428" y="227.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1553.5" y="204" width="34" height="81" rx="17"></rect><rect class="apagada" x="23.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="102" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="227.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="306" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="431.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="510" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="635.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="714" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="839.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="918" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1043.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="1122" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1247.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="1326" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1451.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="1530" y="329.5" width="81" height="34" rx="17"></rect></svg>
+      <figcaption>Agora · 64 aceleradores · 46 em uso · 1 reserva aguardando decisão</figcaption>
+    </figure>
   </section>
+  <div class="claro">
 
   <section class="eixos">
     <header>
@@ -119,6 +132,7 @@
     </div>
   </section>
 
+  </div>
   <footer class="escuro">
     <img src="../logo/assinatura-horizontal-negativa.svg" alt="Instituto Urupema">
     <p class="corpo">O Instituto Urupema é uma instituição brasileira de pesquisa, desenvolvimento e inovação em dados, inteligência artificial e infraestrutura computacional.</p>
