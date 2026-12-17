@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 5,
-    "version": "3.4.0",
+    "version": "3.5.0",
     "brand_name": "Instituto Urupema",
     "tier": "full",
     "touchpoints": [
@@ -610,7 +610,10 @@
     },
     "iconography": {
       "rules": [
-        "Uniform 1.5 px stroke at 24 px, ends and corners rounded in the bar's proportion, without copying the symbol.",
+        "Built from loose bars: only straight segments with round ends, 2 px stroke on a 24 px frame with a 3 px margin (bar axes between 4 and 20); no fill, no curve; where a corner would be, two bars and a gap.",
+        "Bars run horizontal, vertical or at 45 degrees; two to four bars per icon, none shorter than 3 px; bars never cross or touch, with at least 1 px clear between them; no icon repeats the symbol's mesh.",
+        "An icon draws the gesture, not the object (arrow, mark, cut, record line); it is proven at 16 px beside its label on light and dark fields, and a bar is removed when two fuse; a meaning that does not fit four straight bars stays as a text label only.",
+        "Icons take the text colour (currentColor) and are never Urucum.",
         "Permission, origin, revocation and evidence states always carry a text label.",
         "A padlock never represents sovereignty on its own."
       ]

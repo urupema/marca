@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Modelo de interface — Forja, evidência de execução</title>
-<link rel="stylesheet" href="componentes.css?v=3.4.0">
+<link rel="stylesheet" href="componentes.css?v=3.5.0">
 <style>
   body { font-size: 14px; background: var(--papel-fundo); }
   .app { display: grid; grid-template-columns: 248px minmax(0, 1fr); min-height: 100vh; }
@@ -28,31 +28,35 @@
   .botao.primario { background: var(--papel-texto); color: var(--papel-fundo); border-color: var(--papel-texto); }
   .botao.primario .barra-decisao { --b: 7px; }
 
-  .trilha { border: 1px solid var(--papel-filete); border-radius: 4px; padding: 18px 20px 20px; background: var(--color-paper); }
+  .trilha { border-top: 1px solid var(--papel-texto); padding: 14px 0 4px; }
   .trilha .topo { display: flex; justify-content: space-between; margin-bottom: 16px; }
-  .elos { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: 28px; position: relative; }
-  .elo { border-top: 2px solid var(--papel-texto); padding-top: 10px; position: relative; }
-  .elo::after { content: ""; position: absolute; top: -6px; right: -22px; width: 0; height: 0; border-left: 7px solid var(--papel-texto); border-top: 5px solid transparent; border-bottom: 5px solid transparent; }
-  .elo:last-child::after { display: none; }
+  .elos { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: 10px; position: relative; }
+  /* cada elo assinado é uma barra acesa; o que falta assinar fica apagado */
+  .elo { padding: 22px 18px 0 0; position: relative; }
+  .elo::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 8px; border-radius: 4px; background: var(--papel-texto); }
+  .elo.falta::before { background: var(--papel-apagada); }
   .elo .rotulo { font-size: 10.5px; }
   .elo b { display: block; font-weight: 600; font-size: 15px; margin: 4px 0 2px; }
   .elo .apoio { font-size: 12.5px; }
   .elo .dado { font-size: 12px; color: var(--papel-texto-secundario); display: block; margin-top: 8px; }
 
   .colunas { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 24px; align-items: start; }
-  .painel { border: 1px solid var(--papel-filete); border-radius: 4px; background: var(--color-paper); }
-  .painel h2 { font: 600 14px/1 var(--fonte-sistema); margin: 0; padding: 16px 20px; border-bottom: 1px solid var(--papel-filete); display: flex; justify-content: space-between; }
+  .painel { border-top: 1px solid var(--papel-texto); }
+  .painel h2 { font: 600 14px/1 var(--fonte-sistema); margin: 0; padding: 16px 0; border-bottom: 1px solid var(--papel-filete); display: flex; justify-content: space-between; align-items: center; }
+  .painel h2 .conta { display: inline-flex; align-items: center; gap: 12px; font-weight: 400; }
+  .painel h2 .malha-estado { width: 52px; }
   table { width: 100%; border-collapse: collapse; }
-  th { text-align: left; font: 500 10.5px var(--fonte-registro); letter-spacing: .05em; text-transform: uppercase; color: var(--papel-texto-secundario); padding: 10px 20px; border-bottom: 1px solid var(--papel-filete); }
+  th { text-align: left; font: 500 10.5px var(--fonte-registro); letter-spacing: .05em; text-transform: uppercase; color: var(--papel-texto-secundario); padding: 10px 20px 10px 0; border-bottom: 1px solid var(--papel-filete); }
   td:nth-child(3), td:nth-child(4) { white-space: nowrap; }
   td:first-child { white-space: nowrap; }
-  td { padding: 12px 20px; border-bottom: 1px solid var(--papel-filete); vertical-align: middle; }
+  td { padding: 12px 20px 12px 0; border-bottom: 1px solid var(--papel-filete); vertical-align: middle; }
+  td:last-child, th:last-child { padding-right: 0; }
   tr:last-child td { border-bottom: 0; }
   td .apoio { font-size: 12.5px; }
-  .politica { padding: 18px 20px; display: grid; grid-template-columns: auto 1fr; column-gap: 20px; row-gap: 10px; }
+  .politica { padding: 18px 0; display: grid; grid-template-columns: auto 1fr; column-gap: 20px; row-gap: 10px; }
   .politica dt { font: 500 10.5px var(--fonte-registro); letter-spacing: .05em; text-transform: uppercase; color: var(--papel-texto-secundario); padding-top: 2px; }
   .politica dd { margin: 0; }
-  .rodape-evidencia { padding: 16px 20px 18px; border-top: 1px solid var(--papel-filete); }
+  .rodape-evidencia { padding: 16px 0 18px; border-top: 1px solid var(--papel-filete); }
   a.link { color: var(--papel-texto); text-underline-offset: 3px; }
 </style>
 </head>
@@ -90,19 +94,19 @@
     </div>
 
     <section class="trilha" aria-label="Linhagem da execução">
-      <div class="topo"><p class="rotulo">Linhagem</p><span class="estado correto">Trilha completa · 5 de 5 elos assinados</span></div>
+      <div class="topo"><p class="rotulo">Linhagem</p><span class="estado neutro">4 de 5 elos assinados · falta liberar o destino</span></div>
       <div class="elos">
-        <div class="elo"><p class="rotulo">Origem</p><b>Notificações de agravos</b><p class="apoio">3 nós de origem · dado não sai</p><span class="dado">v3.2 · 21 set, 23:00</span></div>
-        <div class="elo"><p class="rotulo">Política</p><b>G-881 Vigilância</b><p class="apoio">Só agregados, n ≥ 20 por célula</p><span class="dado">ativa até 31 dez 2026</span></div>
-        <div class="elo"><p class="rotulo">Execução</p><b>Q-19 na origem</b><p class="apoio">Computação vai até o dado</p><span class="dado">3 × 4 min 12 s</span></div>
-        <div class="elo"><p class="rotulo">Resultado</p><b>52 semanas × 3</b><p class="apoio">156 valores agregados</p><span class="dado">sha256 7f3a…c91e</span></div>
-        <div class="elo"><p class="rotulo">Destino</p><b>Painel comum</b><p class="apoio">Aguarda liberação</p><span class="dado">—</span></div>
+        <div class="elo"><p class="rotulo">1 de 5 · Origem</p><b>Notificações de agravos</b><p class="apoio">3 nós de origem · dado não sai</p><span class="dado">v3.2 · 21 set, 23:00</span></div>
+        <div class="elo"><p class="rotulo">2 de 5 · Política</p><b>G-881 Vigilância</b><p class="apoio">Só agregados, n ≥ 20 por célula</p><span class="dado">ativa até 31 dez 2026</span></div>
+        <div class="elo"><p class="rotulo">3 de 5 · Execução</p><b>Q-19 na origem</b><p class="apoio">Computação vai até o dado</p><span class="dado">3 × 4 min 12 s</span></div>
+        <div class="elo"><p class="rotulo">4 de 5 · Resultado</p><b>52 semanas × 3</b><p class="apoio">156 valores agregados</p><span class="dado">sha256 7f3a…c91e</span></div>
+        <div class="elo falta"><p class="rotulo">5 de 5 · Destino</p><b>Painel comum</b><p class="apoio">Aguarda liberação</p><span class="dado">—</span></div>
       </div>
     </section>
 
     <div class="colunas">
       <section class="painel" aria-label="Autorizações">
-        <h2>Autorizações dos participantes <span class="apoio" style="font-weight:400">3 de 3 concedidas</span></h2>
+        <h2>Autorizações dos participantes <span class="conta apoio"><span class="malha-estado"><svg viewBox="0 0 285 81" role="img" aria-label="3 de 3 autorizações concedidas"><rect class="acesa" x="0" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="23.5" width="81" height="34" rx="17"></rect></svg></span>3 de 3 concedidas</span></h2>
         <table>
           <thead><tr><th>Participante</th><th>Permissão</th><th>Validade</th><th>Estado</th></tr></thead>
           <tbody>

@@ -2,7 +2,7 @@
 
 > Tudo o que um assistente precisa para gerar peça, tela, código ou texto em nome do Instituto Urupema, instituição brasileira de pesquisa, infraestrutura computacional e formação em dados e IA. Em caso de diferença, vale o guia ilustrado em https://urupema.github.io/marca/
 
-Versão 3.4.0 · 16 dez 2026. Peças em português do Brasil.
+Versão 3.5.0 · 17 dez 2026. Peças em português do Brasil.
 
 A marca deve ser lida como instituição de computação e IA, atual e confiável. Não pode parecer editora ou fundação cultural, SaaS ou fintech genérico, nem empresa de cibersegurança. O nome indígena (urupema é a peneira) informa o método, uma malha que decide o que passa, e nunca vira grafismo ou vocabulário pseudoindígena.
 
@@ -185,10 +185,42 @@ Carregue `https://urupema.github.io/marca/cores/tokens.css` (e `https://urupema.
 - Tema em produto: tela de operação (painel, monitoramento) abre em Campo escuro. Documentação e leitura longa oferecem os dois temas e seguem a preferência do sistema. Fluxo curto de decisão (entrada, cadastro, consentimento) fica num campo só do começo ao fim.
 - Tema escuro: classe `escuro` (ou `data-tema="escuro"`) na peça ou seção; `claro` volta ao campo claro dentro dela.
 - Classes de componentes.css, que já aplicam os tamanhos da tabela de tipografia: `monumental`, `exibicao`, `titulo`, `corpo`, `apoio`, `rotulo`, `dado`, `registro`, `selo`, `malha-estado`, `barra-decisao`, `acao`, `acao cheia`, `estado correto|atencao|falha|neutro`.
-- Ícones: traço de 1,5 px no tamanho de 24 px, pontas e cantos arredondados, sem copiar o símbolo; estados sempre com rótulo de texto.
+- Ícones: seis prontos e um método para desenhar outros; ver "Ícones de interface" abaixo.
 - Gráficos: em Campo escuro e tons de Superfície, com uma única série ou valor em Urucum; toda figura com fonte, versão do dado e data no rodapé.
 - Diagramas de dados: trilha entre entidades com nome, com direção e data; nunca rede de pontos sem rótulo.
 - Movimento: barras entram por eixos retos e travam na malha, sem elasticidade; o Urucum entra por último; 160–280 ms em interações. Com movimento reduzido, o estado final aparece de uma vez.
+
+## Ícones de interface
+
+Prontos, em SVG de 24 px com `stroke="currentColor"`: [Origem](https://urupema.github.io/marca/icones/origem.svg), [Permissão](https://urupema.github.io/marca/icones/permissao.svg), [Revogação](https://urupema.github.io/marca/icones/revogacao.svg), [Evidência](https://urupema.github.io/marca/icones/evidencia.svg), [Baixar](https://urupema.github.io/marca/icones/baixar.svg), [Abrir fora](https://urupema.github.io/marca/icones/abrir-fora.svg).
+
+| Ícone | `d` do `path` |
+|---|---|
+| Origem | `M4 7.5v9M8.5 12h7M15.5 7.5l3 3M15.5 16.5l3-3` |
+| Permissão | `M4.5 12.5l3 3M10.5 17.5l9-9` |
+| Revogação | `M5 5l14 14M19 5l-4.5 4.5M5 19l4.5-4.5` |
+| Evidência | `M5 5.5h14M5 11h8M10.5 16l2.5 2.5M16 19.5l4-4` |
+| Baixar | `M12 4v7.5M7 11l3 3M17 11l-3 3M5 20h14` |
+| Abrir fora | `M6 18l9.5-9.5M9.5 5.5h6M18.5 8.5v6` |
+
+Para desenhar um ícone que não está na lista, parta deste molde e mude só o `d`:
+
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v7.5M7 11l3 3M17 11l-3 3M5 20h14"/></svg>
+```
+
+- Quadro de 24 por 24; todas as coordenadas ficam de 4 a 20 nos dois eixos (com o traço, sobra margem de 3 px), em inteiros ou meios. Todas as medidas abaixo valem no quadro de 24.
+- Só barras soltas: cada barra é um subcaminho próprio (`M` seguido de um único `h`, `v` ou `l`; as formas absolutas `H`, `V`, `L` também valem). Barras não se cruzam nem se tocam: nada de X, T ou L fechados. Sem `fill`, sem curva (`c`, `q`, `a`), sem `rect`, `circle` ou `polyline`, sem canto: onde haveria um canto, duas barras e um vão.
+- Três direções: horizontal, vertical ou 45° (em `l`, os dois números têm o mesmo módulo).
+- De duas a quatro barras, nenhuma com menos de 3 px medidos ao longo da barra.
+- Ponta de seta: duas barras a 45°, cada uma com 3 px de projeção por eixo, abertas na ponta e afastadas da haste (como em Origem e Baixar).
+- Vão livre de 1 px ou mais entre barras: os eixos de duas barras ficam a 3 px ou mais um do outro no ponto mais próximo.
+- Desenhe o gesto, não o objeto: seta, marca, corte, linha de registro. Sem folha, caixa ou cadeado; cadeado nunca representa soberania sozinho.
+- Se o sentido não se desenha com até quatro barras retas (o que pede círculo, por exemplo), não force: use só o rótulo de texto.
+- Nenhum ícone repete a malha do símbolo: nove barras em três por três, alternando deitada e em pé.
+- Em outro tamanho, mude só `width` e `height`; o traço acompanha (2/24 do lado). Menor tamanho: 16 px.
+- Confira em 16 px, ao lado do rótulo, em Campo claro e Campo escuro; se duas barras se fundem, tire uma.
+- Cor: a do texto (`currentColor`), nunca Urucum. Permissão, origem, revogação e evidência sempre com rótulo de texto; qualquer ícone sem rótulo visível leva nome acessível (`aria-label`).
 
 ## Imagem
 
