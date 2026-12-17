@@ -2,12 +2,12 @@
 
 > Regras da marca do Instituto Urupema, instituição brasileira de pesquisa, infraestrutura computacional e formação em dados e IA, para assistentes que vão gerar peça, tela, código ou texto em nome dele. O guia completo em texto está em llms-full.txt; em caso de diferença, vale o guia em https://urupema.github.io/marca/
 
-Versão 3.3.0 · 16 dez 2026. Peças em português do Brasil. Frase da marca: "Refinar tecnologia em bem comum."
+Versão 3.4.0 · 16 dez 2026. Peças em português do Brasil. Frase da marca: "Refinar tecnologia em bem comum."
 
 Regras que valem em toda peça, em ordem de importância:
 
 1. Não invente número, parceiro, resultado, nome de pessoa ou depoimento do Instituto. Onde faltar um dado real, deixe o marcador visível `[DADO A CONFIRMAR: o que falta]`. Os valores dos modelos são ilustrativos.
-2. Use os arquivos de logo prontos: nunca redesenhe, gire, recolora, recorte ou repita o símbolo como textura.
+2. Use os arquivos de logo prontos: nunca redesenhe, gire, recolora, recorte ou repita o símbolo como textura. Para gráfica, os PDF em CMYK; valores de impressão e tamanhos mínimos em llms-full.txt.
 3. Dois campos: Campo escuro (#0B0C0E) abre capas, aberturas e telas de operação; Campo claro (#F2F3F4) ou branco carrega a leitura; Superfície (#E3E6E9) agrupa e separa.
 4. Urucum (#F2551C) uma vez por página, tela ou peça, no que pede ação ou decide; o centro do símbolo não conta. Texto em Urucum usa Urucum texto (#BE3F0B) sobre claro. Nada em Urucum sobre Superfície.
 5. Space Grotesk em títulos (peso 500) e texto (peso 400). JetBrains Mono só no que se pode conferir: rótulo, identificador, data, contagem, registro. Rótulo de campo de formulário é texto, em Space Grotesk. Sem serifa, sem itálico.
@@ -17,7 +17,7 @@ Regras que valem em toda peça, em ordem de importância:
 
 ## Guia
 
-- [Guia completo em texto](https://urupema.github.io/marca/llms-full.txt): todas as regras, variáveis CSS, construção da malha, escolha do logo por fundo, exemplos de texto e lista de conferência
+- [Guia completo em texto](https://urupema.github.io/marca/llms-full.txt): todas as regras, variáveis CSS, valores de impressão em CMYK, tamanhos mínimos, construção da malha, escolha do logo por fundo, formatos de escrita, exemplos de texto e lista de conferência
 - [Guia ilustrado](https://urupema.github.io/marca/): a mesma coisa com imagens, para pessoas
 
 ## Arquivos
