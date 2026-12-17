@@ -1,6 +1,6 @@
 /* Instituto Urupema — componentes de marca para modelos em HTML.
    Depende de ../cores/tokens.css. */
-@import url("../cores/tokens.css?v=3.4.0");
+@import url("../cores/tokens.css?v=3.5.0");
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
@@ -116,7 +116,7 @@ body {
 
 /* ---------- estados de operação (produto e infraestrutura) ---------- */
 .estado { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; }
-.estado::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: currentColor; }
+.estado::before { content: ""; flex: none; width: 14px; height: 6px; border-radius: 3px; background: currentColor; }  /* a barra, 2,4 por 1 */
 .estado.correto { color: var(--color-state-ok); }
 .estado.atencao { color: var(--color-state-warning); }
 .estado.falha { color: var(--color-state-failure); }

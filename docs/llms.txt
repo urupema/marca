@@ -2,7 +2,7 @@
 
 > Regras da marca do Instituto Urupema, instituição brasileira de pesquisa, infraestrutura computacional e formação em dados e IA, para assistentes que vão gerar peça, tela, código ou texto em nome dele. O guia completo em texto está em llms-full.txt; em caso de diferença, vale o guia em https://urupema.github.io/marca/
 
-Versão 3.4.0 · 16 dez 2026. Peças em português do Brasil. Frase da marca: "Refinar tecnologia em bem comum."
+Versão 3.5.0 · 17 dez 2026. Peças em português do Brasil. Frase da marca: "Refinar tecnologia em bem comum."
 
 Regras que valem em toda peça, em ordem de importância:
 
@@ -29,6 +29,7 @@ Regras que valem em toda peça, em ordem de importância:
 - [Assinatura horizontal negativa](https://urupema.github.io/marca/logo/assinatura-horizontal-negativa.svg): sobre Campo escuro
 - [Símbolo](https://urupema.github.io/marca/logo/simbolo.svg): sozinho, quando o espaço é pequeno ou o nome já está na peça
 - [Assinatura do IdP](https://urupema.github.io/marca/logo/idp-assinatura.svg), [do Chat](https://urupema.github.io/marca/logo/chat-assinatura.svg) e [da Forja](https://urupema.github.io/marca/logo/forja-assinatura.svg): sistemas usam a própria assinatura e o próprio ícone, nunca o símbolo do Instituto sozinho; tema de produto e arquivos de ícone em llms-full.txt
+- [Ícones de interface](https://urupema.github.io/marca/icones/baixar.svg): seis em SVG ([origem](https://urupema.github.io/marca/icones/origem.svg), [permissão](https://urupema.github.io/marca/icones/permissao.svg), [revogação](https://urupema.github.io/marca/icones/revogacao.svg), [evidência](https://urupema.github.io/marca/icones/evidencia.svg), [abrir fora](https://urupema.github.io/marca/icones/abrir-fora.svg)); o guia completo em texto traz o molde e as regras para desenhar outros
 - [Space Grotesk](https://urupema.github.io/marca/fontes/SpaceGrotesk-Variavel.woff2) e [JetBrains Mono](https://urupema.github.io/marca/fontes/JetBrainsMono-Variavel.woff2): fontes variáveis, licença SIL OFL
 
 ## Optional

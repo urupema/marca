@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Modelo de interface — Painel de infraestrutura · Instituto Urupema</title>
-<link rel="stylesheet" href="componentes.css?v=3.4.0">
+<link rel="stylesheet" href="componentes.css?v=3.5.0">
 <style>
   body { font-size: 14px; }
   .painel-infra { min-height: 100vh; padding: 24px 40px 36px; display: flex; flex-direction: column; gap: 22px; }
@@ -14,27 +14,30 @@
   .barra-topo .marca span { font-size: 12px; color: var(--papel-texto-secundario); }
   .barra-topo nav { display: flex; gap: 24px; color: var(--papel-texto-secundario); font-weight: 500; }
   .barra-topo nav .atual { color: var(--papel-texto); box-shadow: inset 0 -2px 0 var(--papel-texto); padding-bottom: 20px; margin-bottom: -20px; }
-  .resumo { display: grid; grid-template-columns: 1.15fr 1.5fr repeat(3, .8fr); border: 1px solid var(--papel-filete); border-radius: 4px; background: var(--papel-superficie); }
-  .resumo > div { padding: 18px 20px; border-left: 1px solid var(--papel-filete); }
-  .resumo > div:first-child { border-left: 0; }
+  .resumo { display: grid; grid-template-columns: 1.6fr repeat(4, 1fr); column-gap: 24px; }
+  .resumo > div { padding: 14px 0 6px; border-top: 1px solid var(--papel-texto); }
   .resumo h1 { font: 500 30px/1.06 var(--fonte-sistema); letter-spacing: -0.03em; margin: 8px 0 0; }
   .resumo .malha-estado { margin-top: 12px; }
   .resumo .malha-estado figcaption { margin-top: 10px; font-size: 10px; }
   .resumo .num { font: 500 30px/1 var(--fonte-registro); margin: 10px 0 6px; letter-spacing: -0.04em; }
+  .resumo .num .de { color: var(--papel-texto-secundario); }
   .resumo .apoio { font-size: 12.5px; }
   .grade-infra { display: grid; grid-template-columns: 1.6fr 1fr; gap: 22px; align-items: start; }
-  .caixa { border: 1px solid var(--papel-filete); border-radius: 4px; background: var(--papel-superficie); }
-  .caixa h2 { font: 600 14px/1 var(--fonte-sistema); margin: 0; padding: 16px 20px; border-bottom: 1px solid var(--papel-filete); display: flex; justify-content: space-between; align-items: center; }
+  .caixa { border-top: 1px solid var(--papel-texto); }
+  .caixa h2 { font: 600 14px/1 var(--fonte-sistema); margin: 0; padding: 16px 0; border-bottom: 1px solid var(--papel-filete); display: flex; justify-content: space-between; align-items: center; }
   table { width: 100%; border-collapse: collapse; }
-  th { text-align: left; font: 500 10px var(--fonte-registro); letter-spacing: .05em; text-transform: uppercase; color: var(--papel-texto-secundario); padding: 10px 20px; border-bottom: 1px solid var(--papel-filete); }
-  td { padding: 11px 20px; border-bottom: 1px solid var(--papel-filete); white-space: nowrap; }
+  th { text-align: left; font: 500 10px var(--fonte-registro); letter-spacing: .05em; text-transform: uppercase; color: var(--papel-texto-secundario); padding: 10px 20px 10px 0; border-bottom: 1px solid var(--papel-filete); }
+  td { padding: 13px 20px 13px 0; border-bottom: 1px solid var(--papel-filete); white-space: nowrap; vertical-align: middle; }
+  td:last-child, th:last-child { padding-right: 0; }
   tr:last-child td { border-bottom: 0; }
   td.n { text-align: right; font-family: var(--fonte-registro); font-size: .92em; }
-  .assinado { font: 500 10px/1.4 var(--fonte-registro); letter-spacing: .05em; text-transform: uppercase; color: var(--papel-texto-secundario); padding: 12px 20px; border-top: 1px solid var(--papel-filete); margin: 0; }
-  .uso { display: inline-block; width: 110px; height: 6px; border-radius: 3px; background: var(--papel-filete); vertical-align: middle; margin-right: 10px; overflow: hidden; }
-  .uso i { display: block; height: 100%; background: var(--papel-texto-secundario); border-radius: 3px; }
+  .assinado { font: 500 10px/1.4 var(--fonte-registro); letter-spacing: .05em; text-transform: uppercase; color: var(--papel-texto-secundario); padding: 12px 0; border-top: 1px solid var(--papel-filete); margin: 0; }
+  /* uso: uma barra por acelerador do nó; acesa é em uso */
+  .uso { display: inline-flex; align-items: center; gap: 14px; }
+  .uso .malha-estado { width: 286px; }
+  .uso .dado { color: var(--papel-texto-secundario); }
   .alertas { list-style: none; margin: 0; padding: 0; }
-  .alertas li { padding: 14px 20px; border-bottom: 1px solid var(--papel-filete); display: grid; grid-template-columns: 1fr auto; row-gap: 4px; }
+  .alertas li { padding: 14px 0; border-bottom: 1px solid var(--papel-filete); display: grid; grid-template-columns: 1fr auto; row-gap: 4px; }
   .alertas li:last-child { border-bottom: 0; }
   .alertas .estado { grid-column: 1 / -1; }
   .alertas b { font-weight: 500; }
@@ -58,8 +61,7 @@
 
   <section class="resumo">
     <div><p class="rotulo">Agora, 24 set 2026 · 14:32</p><h1>Operação normal, com um nó em&nbsp;atenção</h1></div>
-    <div><p class="rotulo">Aceleradores</p><figure class="malha-estado" data-colunas="16" data-unidades="64" data-acesas="46">
-<svg viewBox="0 0 1611 387" role="img" aria-label="64 aceleradores · 46 em uso · 18 livres"><rect class="acesa" x="0" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="329.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="737.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="816" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="941.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1020" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1145.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1224" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1349.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1428" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1553.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="23.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="102" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="227.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="306" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="431.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="510" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="635.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="714" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="839.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="918" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1043.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="1122" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1247.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="1326" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1451.5" y="102" width="34" height="81" rx="17"></rect><rect class="acesa" x="1530" y="125.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="0" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="329.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="737.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="816" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="941.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="1020" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1145.5" y="204" width="34" height="81" rx="17"></rect><rect class="acesa" x="1224" y="227.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1349.5" y="204" width="34" height="81" rx="17"></rect><rect class="apagada" x="1428" y="227.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1553.5" y="204" width="34" height="81" rx="17"></rect><rect class="apagada" x="23.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="102" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="227.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="306" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="431.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="510" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="635.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="714" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="839.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="918" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1043.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="1122" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1247.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="1326" y="329.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1451.5" y="306" width="34" height="81" rx="17"></rect><rect class="apagada" x="1530" y="329.5" width="81" height="34" rx="17"></rect></svg><figcaption>64 aceleradores · 46 em uso · 18 livres</figcaption></figure></div>
+    <div><p class="rotulo">Aceleradores</p><p class="num">46 <span class="de">de</span> 64</p><p class="apoio">18 livres</p></div>
     <div><p class="rotulo">Disponibilidade 30 d</p><p class="num">99,94%</p><p class="apoio">meta 99,9%</p></div>
     <div><p class="rotulo">Projetos sociais</p><p class="num">12</p><p class="apoio">18% da capacidade reservada</p></div>
     <div><p class="rotulo">Saída de dados</p><p class="num">0</p><p class="apoio">transferências fora de política</p></div>
@@ -67,32 +69,32 @@
 
   <div class="grade-infra">
     <section class="caixa">
-      <h2>Nós <span class="apoio" style="font-weight:400">6 nós · 5 operando</span></h2>
+      <h2>Nós <span class="apoio" style="font-weight:400">6 nós · 6 operando · 1 em atenção</span></h2>
       <table>
-        <thead><tr><th>Nó</th><th>Função</th><th>Uso</th><th>Temp.</th><th>Estado</th></tr></thead>
+        <thead><tr><th>Nó</th><th>Função</th><th>Uso · uma barra por acelerador</th><th>Temp.</th><th>Estado</th></tr></thead>
         <tbody>
-          <tr><td class="dado">gpu-a01</td><td>Treino de modelos</td><td><span class="uso"><i style="width:88%"></i></span><span class="dado">88%</span></td><td class="n">61 °C</td><td><span class="estado correto">Operando</span></td></tr>
-          <tr><td class="dado">gpu-a02</td><td>Treino de modelos</td><td><span class="uso"><i style="width:84%"></i></span><span class="dado">84%</span></td><td class="n">63 °C</td><td><span class="estado correto">Operando</span></td></tr>
-          <tr><td class="dado">gpu-b01</td><td>Projetos sociais</td><td><span class="uso"><i style="width:52%"></i></span><span class="dado">52%</span></td><td class="n">55 °C</td><td><span class="estado correto">Operando</span></td></tr>
-          <tr><td class="dado">cpu-c03</td><td>Nó federado · Forja</td><td><span class="uso"><i style="width:37%"></i></span><span class="dado">37%</span></td><td class="n">48 °C</td><td><span class="estado correto">Operando</span></td></tr>
-          <tr><td class="dado">sto-d01</td><td>Armazenamento</td><td><span class="uso"><i style="width:91%"></i></span><span class="dado">91%</span></td><td class="n">41 °C</td><td><span class="estado atencao">Capacidade alta</span></td></tr>
-          <tr><td class="dado">gpu-b02</td><td>Reserva de formação</td><td><span class="uso"><i style="width:0%"></i></span><span class="dado">0%</span></td><td class="n">—</td><td><span class="estado neutro">Em manutenção</span></td></tr>
+          <tr><td class="dado">gpu-a01</td><td>Treino de modelos</td><td><span class="uso"><span class="malha-estado"><svg viewBox="0 0 1611 81" role="img" aria-label="15 de 16 aceleradores em uso"><rect class="acesa" x="0" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="329.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="737.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="816" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="941.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1020" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1145.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1224" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1349.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1428" y="23.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1553.5" y="0" width="34" height="81" rx="17"></rect></svg></span><span class="dado">15 de 16</span></span></td><td class="n">61 °C</td><td><span class="estado correto">Operando</span></td></tr>
+          <tr><td class="dado">gpu-a02</td><td>Treino de modelos</td><td><span class="uso"><span class="malha-estado"><svg viewBox="0 0 1611 81" role="img" aria-label="14 de 16 aceleradores em uso"><rect class="acesa" x="0" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="329.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="737.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="816" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="941.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1020" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1145.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="1224" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="1349.5" y="0" width="34" height="81" rx="17"></rect><rect class="apagada" x="1428" y="23.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1553.5" y="0" width="34" height="81" rx="17"></rect></svg></span><span class="dado">14 de 16</span></span></td><td class="n">63 °C</td><td><span class="estado correto">Operando</span></td></tr>
+          <tr><td class="dado">gpu-b01</td><td>Projetos sociais</td><td><span class="uso"><span class="malha-estado"><svg viewBox="0 0 1611 81" role="img" aria-label="9 de 16 aceleradores em uso"><rect class="acesa" x="0" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="329.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="737.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="816" y="23.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="941.5" y="0" width="34" height="81" rx="17"></rect><rect class="apagada" x="1020" y="23.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1145.5" y="0" width="34" height="81" rx="17"></rect><rect class="apagada" x="1224" y="23.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1349.5" y="0" width="34" height="81" rx="17"></rect><rect class="apagada" x="1428" y="23.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1553.5" y="0" width="34" height="81" rx="17"></rect></svg></span><span class="dado">9 de 16</span></span></td><td class="n">55 °C</td><td><span class="estado correto">Operando</span></td></tr>
+          <tr><td class="dado">gpu-b02</td><td>Formação</td><td><span class="uso"><span class="malha-estado"><svg viewBox="0 0 1611 81" role="img" aria-label="8 de 16 aceleradores em uso"><rect class="acesa" x="0" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="125.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="204" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="329.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="408" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="533.5" y="0" width="34" height="81" rx="17"></rect><rect class="acesa" x="612" y="23.5" width="81" height="34" rx="17"></rect><rect class="acesa" x="737.5" y="0" width="34" height="81" rx="17"></rect><rect class="apagada" x="816" y="23.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="941.5" y="0" width="34" height="81" rx="17"></rect><rect class="apagada" x="1020" y="23.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1145.5" y="0" width="34" height="81" rx="17"></rect><rect class="apagada" x="1224" y="23.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1349.5" y="0" width="34" height="81" rx="17"></rect><rect class="apagada" x="1428" y="23.5" width="81" height="34" rx="17"></rect><rect class="apagada" x="1553.5" y="0" width="34" height="81" rx="17"></rect></svg></span><span class="dado">8 de 16</span></span></td><td class="n">52 °C</td><td><span class="estado correto">Operando</span></td></tr>
+          <tr><td class="dado">cpu-c03</td><td>Nó federado · Forja</td><td><span class="dado">18 de 48 núcleos</span></td><td class="n">48 °C</td><td><span class="estado correto">Operando</span></td></tr>
+          <tr><td class="dado">sto-d01</td><td>Armazenamento</td><td><span class="dado">400 de 440 TB</span></td><td class="n">41 °C</td><td><span class="estado atencao">Capacidade alta</span></td></tr>
         </tbody>
       </table>
       <p class="assinado">Leitura 14:32:07 BRT · 6 de 6 nós responderam · registro IU-OP-0924</p>
     </section>
 
     <section class="caixa">
-      <h2>Alertas <span class="apoio" style="font-weight:400">2 abertos</span></h2>
+      <h2>Alertas <span class="apoio" style="font-weight:400">1 aberto · 1 resolvido</span></h2>
       <ul class="alertas">
         <li>
           <span class="estado atencao">Atenção · capacidade</span>
-          <b>sto-d01 atinge 95% em cerca de 6 dias</b><time>14:05</time>
+          <b>sto-d01 chega a 418 de 440 TB em cerca de 6 dias</b><time>14:05</time>
           <p class="apoio">Tendência de 7 dias. Liberar 40 TB de dados expirados do projeto P-114 resolve até dezembro.</p>
           <div class="decidir"><button class="botao primario"><span class="barra-decisao"></span>Aprovar liberação de 40 TB</button><button class="botao">Ver dados afetados</button></div>
         </li>
         <li>
-          <span class="estado falha">Falha resolvida · energia</span>
+          <span class="estado neutro">Falha resolvida · energia</span>
           <b>Queda de fase no quadro 2 por 4 min</b><time>03:18</time>
           <p class="apoio">Nobreak assumiu; nenhuma execução perdida. Relatório de incidente IU-IN-2026-031 publicado.</p>
         </li>

@@ -1,10 +1,10 @@
 # Instituto Urupema — relatório da marca
 
-Estado em 16 dez 2026, contrato 3.4.0. Reescrito inteiro a cada sessão.
+Estado em 17 dez 2026, contrato 3.5.0. Reescrito inteiro a cada sessão.
 
 ## Estágio atual
 
-PACKAGE refeito na direção **Malha de estado** (ratificada pelo dono em 16 dez 2026). A direção não mudou nesta sessão: fontes, quatro cores, símbolo e critérios são os mesmos. Mudaram o guia, que foi redesenhado inteiro, e o contrato, que ganhou os dados de produção que faltavam (3.4.0). O ramo `ennio/cool-gauss-0s6ecq` leva a 3.4.0; o site publicado continua na 3.3.0 até um PR ser pedido e mesclado.
+PACKAGE na direção **Malha de estado** (ratificada pelo dono em 16 dez 2026). A direção não mudou: fontes, quatro cores, símbolo e critérios são os mesmos. A 3.4.0 está publicada (urupema/marca#11). Esta sessão fez a 3.5.0: ícones de interface e telas de produto redesenhados a partir da barra, e o método para desenhar ícones novos. O ramo `ennio/cool-gauss-0s6ecq` leva a 3.5.0; o site publicado continua na 3.4.0 até um PR ser pedido e mesclado.
 
 | Estágio | Estado | Observação |
 |---|---|---|
@@ -12,7 +12,7 @@ PACKAGE refeito na direção **Malha de estado** (ratificada pelo dono em 16 dez
 | FRAME | satisfeito | quatro critérios pareados confirmados pelo dono |
 | DIVERGE | satisfeito | três linhagens em prancha ao lado do piso |
 | COMMIT DIRECTION | satisfeito | dono ratificou |
-| BUILD SYSTEM | satisfeito | masters, contrato 3.4.0, arquivos de gráfica em CMYK |
+| BUILD SYSTEM | satisfeito | masters, contrato 3.5.0, arquivos de gráfica em CMYK |
 | TEST IN USE | satisfeito | todas as peças declaradas renderizadas; modelos recapturados |
 | PACKAGE | satisfeito, com as pendências abaixo | guia julgado às cegas ao lado da barra em três rodadas; teste de transferência com quatro leitores |
 
@@ -25,15 +25,13 @@ PACKAGE refeito na direção **Malha de estado** (ratificada pelo dono em 16 dez
 
 Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de desenvolvedor genéricos, de empresa de cibersegurança.
 
-## O que mudou na 3.4.0
+## O que mudou na 3.5.0
 
-- **Guia redesenhado.** Doze seções, cada uma com abertura de página inteira em Campo escuro e uma prancha própria, faixa de seção fixa, blocos numerados e registro no fecho. A malha conta coisas do próprio guia: as 12 seções na capa, as 40 combinações de contraste na abertura de Elementos (28 acesas, conferíveis na tabela 04.5), as oito barras de sistema em Produtos.
-- **Edição impressa.** A3 deitado, 53 páginas, com cabeça e número de página, aberturas sangradas, um modelo por prancha de página inteira e a lista de arquivos com o caminho de cada um.
-- **Dados de gráfica.** CMYK por papel (couché e offset, perfis FOGRA51 e FOGRA52), oito PDF vetoriais em CMYK e em preto, tamanhos mínimos por assinatura e por processo, respiro separado da célula de página.
-- **Para quem programa.** As variáveis de papel (`--papel-*`), que trocam com o tema, passam a ser as documentadas; os valores fixos (`--color-*`) ficam como referência. Trecho de `head` com os arquivos do próprio sistema; foco de teclado nos componentes.
-- **Formatos de escrita.** Nome, títulos, datas, números, identificadores, legenda de malha e o marcador de dado que falta.
-- **Parceiros.** As três situações em leiaute vivo, cada regra ao lado da demonstração.
-- `llms.txt` e `llms-full.txt` acompanham tudo isso; `ferramentas/checar_llms.py` confere.
+- **Ícones de interface.** A família de contorno genérica saiu. Os seis ícones agora são feitos de barras soltas: segmentos retos de ponta redonda, traço de 2 px no quadro de 24, três direções, de duas a quatro barras, sem que uma encoste em outra. Estão em `docs/icones/` como SVG na cor do texto.
+- **Método para ícone novo.** O guia (07.2) mostra a construção sobre o quadro, a prova em 24 e 16 px e sete regras; `llms-full.txt` traz o molde em SVG, os seis caminhos e as mesmas regras em forma verificável; o contrato guarda a regra. Quando o sentido não cabe em quatro barras retas, fica só o rótulo.
+- **Painel de infraestrutura.** Cartões com borda viraram faixas com filete; cada nó de aceleração mostra uma barra por acelerador (15, 14, 9 e 8 de 16, que somam os 46 de 64 do resumo); alerta resolvido deixa de contar como aberto.
+- **Forja, evidência.** A linhagem é uma fileira de cinco barras numeradas, acesas quando o elo está assinado; o destino fica apagado até a liberação, que é a decisão em Urucum da tela. Autorizações contadas em três barras.
+- **Marcador de estado** dos componentes passou de quadrado a barra (2,4 por 1).
 
 ## Quem julgou
 
@@ -42,6 +40,8 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
   - Segundo (duas leituras independentes da versão corrigida): as duas deram "sim, depois da lista de correções", com listas quase iguais. Ao lado da barra: acima do GitHub como documento próprio e igual em utilidade; abaixo da IBM em profundidade e obra real, igual em disciplina; acima do Nubank em ofício e utilidade, abaixo em calor. O que acharam de fato impressionante: a malha é dado conferível, do logo ao cronograma da proposta, à capacidade e à arquitetura de produtos.
   - Terceiro (versão atual): ver "Último julgamento".
 - **Teste de transferência em contexto isolado**, com quatro leitores (gráfica, programador, designer, redator) trabalhando só com o guia. Redator: sim. Gráfica e designer: sim, com suposições. Programador: não. As lacunas apontadas foram fechadas na 3.4.0 (variáveis de papel, ícone por uso, tinta e papel, escala tipográfica única, ordem da malha). O teste não foi repetido depois das correções.
+- **3.5.0, julgamento cego em contexto isolado**: ícones e as duas telas, versão nova e anterior lado a lado sem identificação. Preferiu as três novas ("pertencem à marca sem o logo"; as anteriores "qualquer SaaS"), cada uma "pronta depois da lista". Da lista, aplicado: Revogação, Evidência e Abrir fora redesenhados; quinto elo da Forja apagado; alerta resolvido neutro e fora da conta de abertos; "de" mais leve no resumo.
+- **3.5.0, teste de transferência do método**: um leitor isolado, só com o trecho do `llms-full.txt`, desenhou cinco ícones novos (buscar, filtrar, copiar, recolher, histórico). Saíram na família; filtrar e recolher leem bem, buscar lê mal porque pede círculo. As folgas que ele apontou foram fechadas (os próprios ícones cumprem agora o vão e a meia unidade; barras não se cruzam; ponta de seta; o que fazer quando o sentido não cabe). A versão final dos ícones e do método foi inspecionada só pelo autor.
 - Nada disso é evidência de público.
 
 ## Apontado e mantido, para decisão do dono
@@ -55,6 +55,8 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
 - **Aberturas só tipográficas** (Ideia, Tipografia, Texto, Arquivos): sugeriram uma malha contada por seção. Não foi feito porque não há ali um dado real para contar; malha sem dado é proibida pela própria marca.
 - **Listas de regras** repetem o mesmo componente em doze seções; a monotonia foi apontada como terceira fraqueza.
 
+- **Do julgamento da 3.5.0, não aplicado.** No painel: nó de armazenamento e de CPU sem barra (uma barra ali contaria outra unidade); barra apagada pouco visível no escuro (é token); a barra em Urucum do símbolo soma um segundo laranja ao botão de decisão. Na Forja: "Revogar autorização" tem o mesmo peso de "Ver código" e fica ao lado do botão principal; as barras da linhagem são mais longas que 2,4 por 1; a direção da trilha depende só da numeração. Nos ícones: Origem pode ler "recuo" ou "sair" sem o rótulo.
+
 ## Maturidade por ponto de contato
 
 | Ponto de contato | Maturidade | Nota |
@@ -64,8 +66,9 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
 | Carimbo e relevo seco | master final em SVG | relevo físico não testado |
 | Site institucional (mesa e celular) | protótipo testado | números da malha são de exemplo |
 | Proposta, relatório, apresentação, certificado | protótipo testado | conteúdo ilustrativo |
-| Forja, evidência de execução | protótipo testado | |
-| Infraestrutura, painel | protótipo testado | números de exemplo |
+| Forja, evidência de execução | protótipo testado | refeita na 3.5.0 |
+| Ícones de interface | master final em SVG | seis ícones; método testado por um leitor isolado |
+| Infraestrutura, painel | protótipo testado | refeito na 3.5.0; números de exemplo |
 | Formação no celular | protótipo testado | foto provisória |
 | Parceria, coassinatura | protótipo testado | marcas de parceiros são substitutas neutras |
 | Selo de verificação | protótipo testado | |
@@ -81,7 +84,8 @@ Verdades e autoridade que só o dono tem:
 - **Fotografia real.** As duas fotos do guia são provisórias e estão declaradas como tal.
 - **Responsável pela marca**: nome e contato, que o guia cita sem identificar.
 - **Apresentação institucional em inglês.**
-- **Publicar a 3.4.0**: pede PR do ramo para a `main`.
+- **Publicar a 3.5.0**: pede PR do ramo para a `main`.
+- **Levar os ícones e o marcador de estado aos produtos reais** (IdP, Forja, Chat): quem mantém cada sistema troca; este repositório não edita.
 
 Dependências de realidade e de capacidade:
 
@@ -91,10 +95,6 @@ Dependências de realidade e de capacidade:
 - O gerador do guia vive só no rascunho da sessão. O artefato é `docs/index.html` com `docs/livro.css`; a próxima edição parte desses dois arquivos.
 - Quem mantém o site e os produtos reais troca tokens e fontes por conta própria; este repositório não edita esses sistemas.
 
-## Último julgamento
+## Último julgamento do guia inteiro
 
-Terceiro avaliador isolado, sobre a versão corrigida, em mesa, celular e todas as páginas impressas: **"sim, depois da lista de correções"**. Ao lado da barra: acima do GitHub como documento e igual em utilidade; abaixo da IBM em profundidade, igual em tipografia; acima do Nubank em rigor e utilidade, abaixo em calor. De fato impressionante, nas palavras dele: o guia obedece à própria regra do dado (a malha da abertura de Elementos codifica a tabela de contraste, contada linha a linha; a capa são as doze seções; os ícones de sistema ocupam barras reais do símbolo) e a lista de arquivos impressa traz o caminho de cada um.
-
-A lista dele foi aplicada: títulos grandes sem palavra sozinha na última linha (capa, aberturas, painel), miolo dos modelos A4 em branco, paridade de parceiros no celular, e a paginação impressa (de 59 para 53 páginas, sem bloco solto). Essas últimas correções foram inspecionadas só pelo autor; nenhum avaliador isolado viu a versão final.
-
-Mantido do terceiro julgamento, além do que já está em "Apontado e mantido": as telas de Forja e do painel, sem a malha, leem como painel administrativo qualquer; os seis ícones de interface são genéricos (sugestão: redesenhar a partir da barra); apresentação, card e assinatura de e-mail ocupam pouco da prancha impressa.
+Foi sobre a 3.4.0: terceiro avaliador isolado, em mesa, celular e impressão, "sim, depois da lista de correções", lista aplicada. Das fraquezas que ele manteve, a 3.5.0 respondeu a duas (telas de produto sem a malha; ícones genéricos). Segue aberta: apresentação, card e assinatura de e-mail ocupam pouco da prancha impressa. A edição impressa passou a 55 páginas; o guia inteiro não foi rejulgado na 3.5.0.
