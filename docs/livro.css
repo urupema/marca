@@ -80,7 +80,7 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 .malha-estado .acesa { fill: var(--texto); }
 .malha-estado .apagada { fill: var(--apagada); }
 .malha-estado .decisao { fill: var(--urucum); }
-.malha-estado figcaption, .prancha > figcaption, .prancha figure > figcaption { font: 500 12px/1.5 var(--reg); letter-spacing: .06em; text-transform: uppercase; color: var(--sec); margin-top: 20px; max-width: 76ch; }
+.malha-estado figcaption, .prancha > figcaption, .prancha figure > figcaption { font: 500 12px/1.5 var(--reg); letter-spacing: .06em; text-transform: uppercase; color: var(--sec); margin-top: 20px; max-width: 76ch; text-wrap: balance; }
 .malha-estado a:hover rect + rect, .malha-estado a:focus rect + rect { opacity: .6; }
 
 /* ------------------------------------------------------------ capa */
@@ -123,8 +123,7 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 .abre .lede { grid-column: 9 / -1; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.4; margin: 0 0 .35em; }
 .abre.curta { min-height: 0; }
 .abre.curta .abre-cab { padding: clamp(32px, 3.6vw, 52px) 0 clamp(28px, 3.2vw, 44px); }
-.abre.curta h2 { font-size: clamp(38px, 5vw, 80px); }
-.abre.curta .prancha { margin-top: 0; padding-top: clamp(28px, 3.2vw, 44px); border-top: 1px solid var(--filete); }
+.abre.curta .prancha { margin-top: 0; padding-top: clamp(40px, 6vw, 96px); border-top: 1px solid var(--filete); }
 .prancha { margin-top: auto; }
 .frase-prancha { font: 500 clamp(46px, 10.2vw, 164px)/.92 var(--sis); letter-spacing: -.045em; margin: 0 0 0 -.045em; max-width: none; text-wrap: balance; }
 
@@ -244,6 +243,7 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 .regras li:last-child:nth-child(odd) { grid-column: 1 / -1; padding-right: calc(50% + 36px); }
 .bloco.cheio .b-corpo > .regras, .bloco.cheio .b-corpo > .nota, .bloco.cheio .b-corpo > .casos { margin-left: calc(25% + 6px); }
 .bloco.cheio .b-corpo > .duas + .nota, .bloco.cheio .b-corpo > table + .nota { margin-left: 0; }
+.bloco.cheio .b-corpo > .duas + .nota { max-width: min(72ch, calc(50% - 16px)); }
 
 /* certo e errado: o rótulo fica fora do exemplo */
 .casos { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: var(--g); row-gap: 48px; }
@@ -504,6 +504,7 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .tl-cab span:first-child { display: none; }
   .tl-nome { grid-column: 1 / -1; }
   .bloco.cheio .b-corpo > .regras, .bloco.cheio .b-corpo > .nota, .bloco.cheio .b-corpo > .casos { margin-left: 0; }
+  .bloco.cheio .b-corpo > .duas + .nota { max-width: none; }
   .prancha.m40 svg { width: 76%; }
   .tl-nome { margin-bottom: 16px; }
   .tl-linha .mini { height: 150px; }
@@ -575,6 +576,7 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   #s09-2 .grade-3 { grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: 12px; }
   #s09-2 .grade-3 figure:nth-child(-n+3) { grid-column: 1 / -1; }
   #s09-2 .grade-3 figcaption a { margin-right: 0; display: block; width: max-content; }
+  #s09-2 .grade-3 figure:nth-child(n+4) figcaption b { min-height: 2.6em; }
   .reais { grid-template-columns: 1fr; padding: 0 20px; }
   .reais figure { padding-top: 28px; }
   .hierarquia > div { display: block; }
