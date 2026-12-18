@@ -2,7 +2,7 @@
 
 > Tudo o que um assistente precisa para gerar peça, tela, código ou texto em nome do Instituto Urupema, instituição brasileira de pesquisa, infraestrutura computacional e formação em dados e IA. Em caso de diferença, vale o guia ilustrado em https://urupema.github.io/marca/
 
-Versão 3.5.1 · 18 dez 2026. Peças em português do Brasil.
+Versão 3.6.0 · 18 dez 2026. Peças em português do Brasil.
 
 A marca deve ser lida como instituição de computação e IA, atual e confiável. Não pode parecer editora ou fundação cultural, SaaS ou fintech genérico, nem empresa de cibersegurança. O nome indígena (urupema é a peneira) informa o método, uma malha que decide o que passa, e nunca vira grafismo ou vocabulário pseudoindígena.
 
@@ -315,6 +315,20 @@ Abra, troque o texto e imprima ou salve em PDF; os números são ilustrativos.
 - [Crachá](https://urupema.github.io/marca/modelos/cracha.html)
 - [Assinatura de e-mail](https://urupema.github.io/marca/modelos/assinatura-email.html)
 - [Coassinatura com parceiros](https://urupema.github.io/marca/modelos/coassinatura.html)
+
+## Vestuário e objetos
+
+Uniforme técnico, camiseta, camisa, blusa, garrafa, caneca, caderno, sacola. O guia mostra dezoito aplicações em 11.4; são imagens geradas, nenhuma peça foi produzida.
+
+- Um logo por peça, pequeno, na margem: peito esquerdo, alto das costas ou canto inferior. Nunca repetido como estampa.
+- Bordado e gravação: versão em uma cor, com o símbolo em 12 mm ou mais.
+- Estampa em duas tintas: versão em cor. Sobre preto ou cinza-carvão, a versão para fundo escuro; sobre cru ou branco, a versão padrão. Em tecido de outra cor, a versão em uma cor.
+- Onde a assinatura não cabe (etiqueta, zíper, tampa), só o símbolo.
+- A frase da marca pode entrar grande nas costas da camiseta ou na capa do caderno: em Space Grotesk, na cor do texto, inteira e com o ponto. O logo continua pequeno.
+- Urucum uma vez por peça, além do centro do símbolo, no que marca: no caderno, a fita marcadora. Elástico, costura e borda em preto ou cru.
+- Caderno: a capa pode levar o registro como campos de preencher (Projeto, Início, Caderno nº, Responsável), com a assinatura no canto inferior; o miolo, linha de registro no alto e pontos.
+- Sem malha de estado: brinde e roupa não têm dado para contar.
+- Ao gerar imagem de uma peça, dê o arquivo do logo como referência e confira o desenho ampliado: nove barras, só a do centro em Urucum, INSTITUTO e urupema legíveis. Se o desenho sair diferente, a imagem não serve.
 
 ## Conferência antes de entregar
 

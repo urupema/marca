@@ -1,6 +1,6 @@
 # Instituto Urupema — relatório da marca
 
-Estado em 18 dez 2026, contrato 3.5.1. Reescrito inteiro a cada sessão.
+Estado em 18 dez 2026, contrato 3.6.0. Reescrito inteiro a cada sessão.
 
 ## Estágio atual
 
@@ -12,7 +12,7 @@ PACKAGE na direção **Malha de estado** (ratificada pelo dono em 16 dez 2026). 
 | FRAME | satisfeito | quatro critérios pareados confirmados pelo dono |
 | DIVERGE | satisfeito | três linhagens em prancha ao lado do piso |
 | COMMIT DIRECTION | satisfeito | dono ratificou |
-| BUILD SYSTEM | satisfeito | masters, contrato 3.5.1, arquivos de gráfica em CMYK |
+| BUILD SYSTEM | satisfeito | masters, contrato 3.6.0, arquivos de gráfica em CMYK |
 | TEST IN USE | satisfeito | todas as peças declaradas renderizadas; modelos recapturados |
 | PACKAGE | provisório: a auditoria de publicação de 18 dez 2026 não libera como final | guia julgado às cegas ao lado da barra; a 3.5.1 comparada às cegas com a 3.5.0 em duas rodadas; teste de transferência com quatro leitores |
 
@@ -79,6 +79,7 @@ Só o documento. Fontes, cores, símbolo, critérios e regras são os mesmos.
 | Parceria, coassinatura | protótipo testado | marcas de parceiros são substitutas neutras |
 | Selo de verificação | protótipo testado | |
 | Card, crachá, assinatura de e-mail, favicon, avatar | protótipo testado | crachá não produzido como objeto; telefone da assinatura é de enchimento |
+| Vestuário e objetos (uniforme técnico, calça, quatro camisetas, três camisas, três blusas, três vistas de caderno, garrafa, caneca, sacola) | conceito | imagens geradas no FLUX com o arquivo do logo como referência; nenhuma peça produzida; inspecionado só pelo autor |
 | IdP (login, e-mail, documentação) | aplicado em produção | urupema/idp#63 mesclado; e2e e axe passaram |
 
 ## Pendências
@@ -99,6 +100,26 @@ Dependências de realidade e de capacidade:
 - Nenhuma aplicação em objeto físico foi produzida ou fotografada.
 - O gerador do guia vive só no rascunho da sessão. O artefato é `docs/index.html` com `docs/livro.css`; a próxima edição parte desses dois arquivos.
 - Quem mantém o site e os produtos reais troca tokens e fontes por conta própria; este repositório não edita esses sistemas.
+
+## O que mudou na 3.6.0
+
+- **Vestuário e objetos (11.4).** Dezoito aplicações geradas no FLUX 3.1, sem colagem: o gerador recebe como referência o PNG do logo ou a arte da peça (capa, página, frase) composta com as fontes e os arquivos-mestre, e cada imagem é conferida ampliada contra o mestre (nove barras num quadrado, só a do centro em Urucum, INSTITUTO e urupema legíveis, texto sem letra trocada). Recusadas e refeitas: calça (texto falso numa ferramenta), sacola e camisa técnica (letra deformada), camisa preta (símbolo achatado em três tentativas; ficou a de símbolo fiel, maior do que o pedido).
+- **Vestuário em doze peças**: uniforme, calça, camisa técnica, blusa de zíper; camiseta preta, crua, com a frase nas costas, de manga longa só com o símbolo; polo, camisa, moletom preto e cru.
+- **Caderno refeito a pedido do dono ("mais criativo")** com os dispositivos da própria marca: a capa leva o registro como campos de preencher (Projeto, Início, Caderno nº, Responsável); a outra capa leva a frase da marca grande; o miolo tem linha de registro e pontos; a fita marcadora é o único Urucum da peça. O campo preenchido à mão diz "Forja", sistema real, para não inventar projeto. A primeira leva tinha elástico e borda em Urucum e foi recusada: dois elementos em Urucum, e filete longo nunca é Urucum.
+- **Seis regras em 11.4**, derivadas das que já existiam: um logo por peça; uma cor no bordado, duas na estampa; só o símbolo onde a assinatura não cabe; a frase entra grande e o logo continua pequeno; Urucum uma vez, no que marca; sem malha de estado. Esperam ratificação do dono, por serem extensão do estúdio: "tecido de outra cor leva a versão em uma cor", a frase da marca como estampa grande, e a fita marcadora como lugar do Urucum no caderno.
+- Não julgado por avaliador isolado. Na impressão, as grades de imagem ocupam meia largura.
+- Para refazer ou ampliar o conjunto: as referências e os resultados estão na biblioteca do FLUX Studio do dono, no quadro criado nesta sessão.
+
+## Revisão de diagramação e responsividade (3.6.0)
+
+- Medido em 320, 360, 375, 390, 768, 800, 1024, 1120, 1280 e 1440 px e na impressão em A3, pelo estúdio: transbordamento horizontal, recorte, viúvas, texto abaixo de 11 px, deformação de imagem e capturas da página inteira lidas uma a uma.
+- Celular: a frase da marca quebra em "Refinar / tecnologia / em bem comum." e cabe de 320 a 1440 px; o título da faixa corta com reticência; o rótulo da tabela de contraste quebra em vez de colidir com o número; a segunda tabela de tokens não mostra mais um cabeçalho solto; o logo do rodapé não é mais espremido.
+- Tablet (até 1100 px): as tabelas de cores de apoio e de contraste empilham; a lista de sistemas põe o papel embaixo do nome.
+- Todas as larguras: os parágrafos de abertura das seções equilibram as linhas, sem viúva; a assinatura em 03.4 não é mais encaixotada; o código dentro de rótulos herda o corpo.
+- Impressão: as tabelas de apoio e de contraste ficam lado a lado, e a nota de contraste deixa de ocupar sozinha uma página.
+- Segunda rodada, a partir da leitura de um revisor isolado (sem contexto da sessão) sobre as capturas em 1440, 1024, 768 e 390: selo de 10 em duas colunas no tablet, sem colisão; tabelas de tokens empilhadas e bloco de código sem corte em 12.2; aberturas de seção sem vão morto no tablet; 08.2 com o princípio em cima e Não escreva | Escreva lado a lado; tabelas de nomes e mínimos empilhadas até 900 px; registro do rodapé em duas colunas até 900 px; link "Abrir o modelo" sempre em linha própria até 900 px; frase de links de download em linha própria; parceiros do Modo 1 empilhados depois de "em parceria com"; cartões de exemplo com títulos alinhados; linhas das tabelas de contraste alinhadas no computador; separador "·" nunca começa linha; botões da barra de decisão empilhados no celular.
+- Não aplicado do revisor: duas colunas para os cartões de 03.5 no celular (o símbolo fica pequeno demais para julgar o erro) e trocar ÍNDICE por ícone na faixa (a reticência no título basta).
+- O que fica, de propósito: o recorte do exemplo de uso errado em 03.5, o favicon em tamanho real em 03.3 e o alvo de toque dos links dentro do texto.
 
 ## Auditoria de publicação (18 dez 2026)
 
