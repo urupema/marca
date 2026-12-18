@@ -2,7 +2,7 @@
 
 > Tudo o que um assistente precisa para gerar peça, tela, código ou texto em nome do Instituto Urupema, instituição brasileira de pesquisa, infraestrutura computacional e formação em dados e IA. Em caso de diferença, vale o guia ilustrado em https://urupema.github.io/marca/
 
-Versão 3.5.0 · 17 dez 2026. Peças em português do Brasil.
+Versão 3.5.1 · 18 dez 2026. Peças em português do Brasil.
 
 A marca deve ser lida como instituição de computação e IA, atual e confiável. Não pode parecer editora ou fundação cultural, SaaS ou fintech genérico, nem empresa de cibersegurança. O nome indígena (urupema é a peneira) informa o método, uma malha que decide o que passa, e nunca vira grafismo ou vocabulário pseudoindígena.
 

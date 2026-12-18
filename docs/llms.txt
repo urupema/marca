@@ -2,7 +2,7 @@
 
 > Regras da marca do Instituto Urupema, instituição brasileira de pesquisa, infraestrutura computacional e formação em dados e IA, para assistentes que vão gerar peça, tela, código ou texto em nome dele. O guia completo em texto está em llms-full.txt; em caso de diferença, vale o guia em https://urupema.github.io/marca/
 
-Versão 3.5.0 · 17 dez 2026. Peças em português do Brasil. Frase da marca: "Refinar tecnologia em bem comum."
+Versão 3.5.1 · 18 dez 2026. Peças em português do Brasil. Frase da marca: "Refinar tecnologia em bem comum."
 
 Regras que valem em toda peça, em ordem de importância:
 
