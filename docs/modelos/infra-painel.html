@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Modelo de interface — Painel de infraestrutura · Instituto Urupema</title>
-<link rel="stylesheet" href="componentes.css?v=3.5.0">
+<link rel="stylesheet" href="componentes.css?v=3.5.1">
 <style>
   body { font-size: 14px; }
   .painel-infra { min-height: 100vh; padding: 24px 40px 36px; display: flex; flex-direction: column; gap: 22px; }
@@ -18,7 +18,7 @@
   .resumo > div { padding: 14px 0 6px; border-top: 1px solid var(--papel-texto); }
   .resumo h1 { font: 500 30px/1.06 var(--fonte-sistema); letter-spacing: -0.03em; margin: 8px 0 0; }
   .resumo .malha-estado { margin-top: 12px; }
-  .resumo .malha-estado figcaption { margin-top: 10px; font-size: 10px; }
+  .resumo .malha-estado figcaption { margin-top: 10px; font-size: 12px; }
   .resumo .num { font: 500 30px/1 var(--fonte-registro); margin: 10px 0 6px; letter-spacing: -0.04em; }
   .resumo .num .de { color: var(--papel-texto-secundario); }
   .resumo .apoio { font-size: 12.5px; }
@@ -26,12 +26,12 @@
   .caixa { border-top: 1px solid var(--papel-texto); }
   .caixa h2 { font: 600 14px/1 var(--fonte-sistema); margin: 0; padding: 16px 0; border-bottom: 1px solid var(--papel-filete); display: flex; justify-content: space-between; align-items: center; }
   table { width: 100%; border-collapse: collapse; }
-  th { text-align: left; font: 500 10px var(--fonte-registro); letter-spacing: .05em; text-transform: uppercase; color: var(--papel-texto-secundario); padding: 10px 20px 10px 0; border-bottom: 1px solid var(--papel-filete); }
+  th { text-align: left; font: 500 12px var(--fonte-registro); letter-spacing: .05em; text-transform: uppercase; color: var(--papel-texto-secundario); padding: 10px 20px 10px 0; border-bottom: 1px solid var(--papel-filete); }
   td { padding: 13px 20px 13px 0; border-bottom: 1px solid var(--papel-filete); white-space: nowrap; vertical-align: middle; }
   td:last-child, th:last-child { padding-right: 0; }
   tr:last-child td { border-bottom: 0; }
   td.n { text-align: right; font-family: var(--fonte-registro); font-size: .92em; }
-  .assinado { font: 500 10px/1.4 var(--fonte-registro); letter-spacing: .05em; text-transform: uppercase; color: var(--papel-texto-secundario); padding: 12px 0; border-top: 1px solid var(--papel-filete); margin: 0; }
+  .assinado { font: 500 12px/1.4 var(--fonte-registro); letter-spacing: .05em; text-transform: uppercase; color: var(--papel-texto-secundario); padding: 12px 0; border-top: 1px solid var(--papel-filete); margin: 0; }
   /* uso: uma barra por acelerador do nó; acesa é em uso */
   .uso { display: inline-flex; align-items: center; gap: 14px; }
   .uso .malha-estado { width: 286px; }
@@ -69,7 +69,7 @@
 
   <div class="grade-infra">
     <section class="caixa">
-      <h2>Nós <span class="apoio" style="font-weight:400">6 nós · 6 operando · 1 em atenção</span></h2>
+      <h2>Nós <span class="apoio" style="font-weight:400">6 nós · 5 operando · 1 em atenção</span></h2>
       <table>
         <thead><tr><th>Nó</th><th>Função</th><th>Uso · uma barra por acelerador</th><th>Temp.</th><th>Estado</th></tr></thead>
         <tbody>

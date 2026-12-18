@@ -71,14 +71,16 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 .registro dd { margin: 3px 0 0; font: 400 14px/1.4 var(--reg); overflow-wrap: anywhere; }
 .registro a { text-decoration: none; }
 .registro a:hover { text-decoration: underline; }
-.fecho { margin-top: 96px; }
+.segue { display: flex; justify-content: space-between; gap: 24px; margin: 96px 0 0; padding: 14px 0 0; border-top: 1px solid var(--campo-escuro); max-width: none; font: 500 12px/1.4 var(--reg); letter-spacing: .06em; text-transform: uppercase; color: var(--reduzida); }
+.segue a { color: var(--campo-escuro); text-decoration: none; padding: 10px 0; margin: -10px 0; white-space: nowrap; }
+.segue a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 /* ------------------------------------------------------------ malha de estado */
 .malha-estado svg { width: 100%; height: auto; }
 .malha-estado .acesa { fill: var(--texto); }
 .malha-estado .apagada { fill: var(--apagada); }
 .malha-estado .decisao { fill: var(--urucum); }
-.malha-estado figcaption, .prancha > figcaption, .prancha figure > figcaption { font: 500 12px/1.5 var(--reg); letter-spacing: .06em; text-transform: uppercase; color: var(--sec); margin-top: 20px; max-width: none; }
+.malha-estado figcaption, .prancha > figcaption, .prancha figure > figcaption { font: 500 12px/1.5 var(--reg); letter-spacing: .06em; text-transform: uppercase; color: var(--sec); margin-top: 20px; max-width: 76ch; text-wrap: balance; }
 .malha-estado a:hover rect + rect, .malha-estado a:focus rect + rect { opacity: .6; }
 
 /* ------------------------------------------------------------ capa */
@@ -94,16 +96,16 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 .indice { padding: 72px var(--m) 104px; }
 .indice h2 { font: 500 12px/1.4 var(--reg); letter-spacing: .06em; text-transform: uppercase; color: var(--reduzida); margin-bottom: 20px; }
 .indice ol { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); column-gap: var(--g); border-top: 1px solid var(--campo-escuro); }
-.indice a { display: block; height: 100%; padding: 16px 16px 32px 0; border-bottom: 1px solid var(--superficie); text-decoration: none; }
+.indice a { display: block; height: 100%; padding: 16px 12px 32px 0; border-bottom: 1px solid var(--superficie); text-decoration: none; }
 .indice a:hover b { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .indice i { display: block; font: 500 12px/1.4 var(--reg); letter-spacing: .06em; color: var(--reduzida); font-style: normal; }
-.indice b { display: block; font: 500 24px/1.15 var(--sis); letter-spacing: -.02em; margin: 8px 0 6px; }
+.indice b { display: block; font: 500 22px/1.15 var(--sis); letter-spacing: -.025em; margin: 8px 0 6px; }
 .indice span { display: block; font-size: 15px; line-height: 1.4; color: var(--reduzida); max-width: 26ch; }
 
 /* ------------------------------------------------------------ faixa de seção */
 .faixa { position: sticky; top: 0; z-index: 30; height: var(--topo); padding: 0 var(--m); display: flex; align-items: center; gap: 28px; background: var(--campo-claro); border-bottom: 1px solid var(--superficie); }
 .fx-onde { display: flex; align-items: center; gap: 12px; font: 500 15px/1 var(--sis); text-decoration: none; white-space: nowrap; }
-.fx-onde .malha-estado { width: 30px; flex: none; }
+.fx-onde .malha-estado { width: 36px; flex: none; }
 .fx-onde b { font: 500 12px/1 var(--reg); letter-spacing: .06em; color: var(--reduzida); }
 .faixa ol { display: flex; flex-wrap: wrap; gap: 20px 22px; min-width: 0; height: 32px; overflow: hidden; padding: 6px 0; }  /* o item que não cabe desce inteiro e some */
 .faixa li a { display: block; font-size: 14px; line-height: 1.4; color: var(--reduzida); text-decoration: none; white-space: nowrap; }
@@ -119,6 +121,9 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 .abre-cab { display: grid; grid-template-columns: repeat(12, minmax(0,1fr)); column-gap: var(--g); align-items: end; padding: clamp(40px, 5vw, 72px) 0 clamp(40px, 5vw, 72px); }
 .abre h2 { grid-column: 1 / span 8; font-size: clamp(42px, 6.3vw, 100px); line-height: .95; letter-spacing: -.04em; margin-left: -.04em; }
 .abre .lede { grid-column: 9 / -1; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.4; margin: 0 0 .35em; }
+.abre.curta { min-height: 0; }
+.abre.curta .abre-cab { padding: clamp(32px, 3.6vw, 52px) 0 clamp(28px, 3.2vw, 44px); }
+.abre.curta .prancha { margin-top: 0; padding-top: clamp(40px, 6vw, 96px); border-top: 1px solid var(--filete); }
 .prancha { margin-top: auto; }
 .frase-prancha { font: 500 clamp(46px, 10.2vw, 164px)/.92 var(--sis); letter-spacing: -.045em; margin: 0 0 0 -.045em; max-width: none; text-wrap: balance; }
 
@@ -174,6 +179,9 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 
 /* 07 imagem */
 .foto img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; object-position: 50% 30%; }
+.ic-prancha ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); column-gap: var(--g); }
+.ic-prancha li { font: 500 clamp(15px, 1.4vw, 20px)/1.2 var(--sis); letter-spacing: -.01em; }
+.ic-prancha svg { width: clamp(56px, 8.4vw, 128px); height: auto; margin: 0 0 clamp(16px, 2vw, 28px) calc(clamp(56px, 8.4vw, 128px) * -.14); }
 .foto.segunda img { aspect-ratio: 16 / 9; object-position: 50% 40%; }
 
 /* 08 texto */
@@ -234,6 +242,8 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 .regras li code, .regras li a { color: var(--texto); }
 .regras li:last-child:nth-child(odd) { grid-column: 1 / -1; padding-right: calc(50% + 36px); }
 .bloco.cheio .b-corpo > .regras, .bloco.cheio .b-corpo > .nota, .bloco.cheio .b-corpo > .casos { margin-left: calc(25% + 6px); }
+.bloco.cheio .b-corpo > .duas + .nota, .bloco.cheio .b-corpo > table + .nota { margin-left: 0; }
+.bloco.cheio .b-corpo > .duas + .nota { max-width: min(72ch, calc(50% - 16px)); }
 
 /* certo e errado: o rótulo fica fora do exemplo */
 .casos { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: var(--g); row-gap: 48px; }
@@ -246,6 +256,7 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 .barra { display: inline-block; width: 57px; height: 24px; border-radius: 99px; background: var(--urucum); }
 .baixar-linha { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; margin: 0; padding-top: 14px; border-top: 1px solid var(--superficie); max-width: none; }
 .baixar-linha span { font-size: 15.5px; color: var(--reduzida); margin-right: 16px; }
+.baixar-linha:has(a:nth-of-type(5)) span { flex-basis: 100%; margin: 0 0 4px; }
 
 /* ------------------------------------------------------------ 02 a ideia */
 .grande-texto p { font-size: clamp(19px, 1.7vw, 24px); line-height: 1.4; letter-spacing: -.005em; max-width: 36em; margin-bottom: .8em; }
@@ -305,11 +316,12 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 .estados-t td { vertical-align: middle; }
 .contraste { table-layout: fixed; }
 .contraste th:first-child { width: 40%; }
-.contraste th.num { white-space: normal; }
+.contraste th.num { white-space: nowrap; padding-left: 8px; }
+.contraste th.num .chip { margin-right: 6px; }
 .contraste th[scope="row"] { font: 400 15.5px/1.4 var(--sis); letter-spacing: 0; text-transform: none; color: var(--campo-escuro); border-bottom: 1px solid var(--superficie); padding: 11px 16px 11px 0; }
 .contraste td { padding: 11px 0 11px 16px; }
 .contraste td sup { position: absolute; }
-.contraste .vazio { color: var(--filete-forte); font-size: 14px; }
+.contraste .vazio { color: var(--reduzida); font-size: 14px; }
 
 /* ------------------------------------------------------------ 05 tipografia */
 .familia .amostra { font-size: clamp(72px, 12vw, 190px); line-height: .9; margin: 0 0 28px -.04em; max-width: none; white-space: nowrap; }
@@ -436,7 +448,7 @@ figure.mesa img { width: 100%; }
 .modo:last-child { border-bottom: 0; }
 .modo h4 { font-size: 26px; line-height: 1.12; letter-spacing: -.02em; margin: 10px 0 10px; }
 .modo .m-txt p:not(.rotulo) { font-size: 16px; line-height: 1.5; color: var(--reduzida); max-width: 36ch; margin: 0; }
-.m-reg { display: flex; align-items: center; gap: 16px 22px; min-height: 96px; }
+.m-reg { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px; min-height: 96px; }
 .m-inst { height: 100px; width: auto; margin: -20px -20px -20px -22px; flex: none; }
 .m-com { font-size: 15px; color: var(--reduzida); white-space: nowrap; }
 .parc { display: inline-flex; align-items: center; gap: 12px; font: 600 16px/1.1 var(--sis); letter-spacing: -.01em; color: var(--reduzida); }
@@ -457,7 +469,6 @@ figure.mesa img { width: 100%; }
 .regras.uma li { padding-left: 0; padding-right: 50%; } .regras.uma li::before { content: none; }
 .baixar-linha.em-duas span { flex-basis: 100%; margin: 0 0 4px; }
 .tokens .cod-r { margin: 36px 0 12px; } .tokens .codigo + .nota { margin-top: 14px; }
-.fecho dd { white-space: nowrap; }
 .todos td:first-child { width: calc(25% + 6px); font-weight: 500; }
 .todos td { padding-top: 10px; padding-bottom: 12px; }
 .tokens table { font-size: 14.5px; }
@@ -475,6 +486,8 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
 /* ------------------------------------------------------------ telas menores */
 @media (max-width: 1100px) {
   .faixa ol { display: none; }
+  .contraste th.num { white-space: normal; }
+  .fx-onde { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
   .b-cab, .bloco.cheio .b-cab { grid-column: 1 / -1; position: static; display: block; padding-bottom: 32px; }
   .b-cab p:not(.n), .bloco.cheio .b-cab p:not(.n) { margin-top: 14px; max-width: 46ch; }
   .b-corpo { grid-column: 1 / -1; }
@@ -493,6 +506,7 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .tl-cab span:first-child { display: none; }
   .tl-nome { grid-column: 1 / -1; }
   .bloco.cheio .b-corpo > .regras, .bloco.cheio .b-corpo > .nota, .bloco.cheio .b-corpo > .casos { margin-left: 0; }
+  .bloco.cheio .b-corpo > .duas + .nota { max-width: none; }
   .prancha.m40 svg { width: 76%; }
   .tl-nome { margin-bottom: 16px; }
   .tl-linha .mini { height: 150px; }
@@ -508,6 +522,11 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .indice { padding: 48px var(--m) 64px; }
   .indice ol { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .indice b { font-size: 20px; }
+  .fx-ir a { padding: 16px 8px; }
+  .fx-ir { flex: none; }
+  .segue a { white-space: normal; }
+  .ic-prancha ul { grid-template-columns: repeat(3, minmax(0,1fr)); row-gap: 32px; }
+  .ic-prancha svg { width: 72px; margin-left: -10px; }
   .abre { min-height: 0; }
   .abre h2 { font-size: clamp(34px, 9.4vw, 64px); }
   .capa h1 { font-size: clamp(60px, 19vw, 96px); }
@@ -522,7 +541,7 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .b-corpo > * + * { margin-top: 36px; }
   .regras li { padding-left: 36px; padding-right: 0; }
   .contexto div { padding-bottom: 20px; }
-  .fecho { margin-top: 64px; }
+  .segue { margin-top: 64px; flex-wrap: wrap; row-gap: 6px; }
   .prancha-logo, .sistemas, .selo-grande, .vitrine { display: block; }
   .prancha-logo .assinatura-grande { margin-top: 40px; }
   .construcao text { font-size: 15px; }
@@ -558,6 +577,10 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .tl-linha figure:nth-of-type(4) figcaption::before { content: "Uma cor, fundo escuro"; }
   .tl-linha figcaption::before { display: block; font-size: 14px; color: var(--reduzida); }
   .grade-4, .grade-3 { grid-template-columns: 1fr 1fr; column-gap: 16px; }
+  #s09-2 .grade-3 { grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: 12px; }
+  #s09-2 .grade-3 figure:nth-child(-n+3) { grid-column: 1 / -1; }
+  #s09-2 .grade-3 figcaption a { margin-right: 0; display: block; width: max-content; }
+  #s09-2 .grade-3 figure:nth-child(n+4) figcaption b { min-height: 2.6em; }
   .reais { grid-template-columns: 1fr; padding: 0 20px; }
   .reais figure { padding-top: 28px; }
   .hierarquia > div { display: block; }
@@ -578,7 +601,6 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .peca.cracha .mesa img { width: 60%; }
   .tokens td:first-child { white-space: normal; }
   .codigo { padding: 16px 20px; font-size: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
-  .fecho dd { white-space: normal; }
   .grafico svg text { font-size: 25px; }
   .m-inst { height: 92px; margin: -19px -19px -19px -20px; }
   .m-exec { border-left: 0; padding-left: 0; } .m-filete { margin: 0 14px; }
@@ -599,7 +621,8 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .apoios td:nth-child(3) { grid-column: 1 / -1; color: var(--reduzida); padding: 4px 0 0 34px; font-size: 15px; }
   .contraste th:first-child { width: 46%; }
   .contraste th.num { white-space: normal; font-size: 10.5px; letter-spacing: .02em; padding-left: 8px; width: 18%; }
-  .contraste th.num .chip { display: block; margin-left: auto; margin-right: 0; margin-bottom: 4px; }
+  .contraste th.num .chip { display: none; }
+  .contraste th[scope="row"] { padding-right: 4px; white-space: nowrap; }
   .todos td { display: block; width: auto !important; }
   .todos td:first-child { border: 0; padding-bottom: 0; }
   .todos thead { display: none; }
@@ -610,7 +633,7 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
    página inteira em Campo escuro; o resto corre em páginas com margem,
    cabeça e número. Os links de arquivo somem: no papel vale o endereço. */
 @page { size: 420mm 297mm; margin: 20mm 25mm 20mm;
-  @bottom-left { content: "Instituto Urupema · Guia da marca · Edição 3.5 · 17 dez 2026"; font: 500 8pt "JetBrains Mono", monospace; letter-spacing: .06em; text-transform: uppercase; color: #5A616A; }
+  @bottom-left { content: "Instituto Urupema · Guia da marca · Edição 3.5.1 · 18 dez 2026"; font: 500 8pt "JetBrains Mono", monospace; letter-spacing: .06em; text-transform: uppercase; color: #5A616A; }
   @bottom-right { content: counter(page); font: 500 8pt "JetBrains Mono", monospace; color: #0B0C0E; } }
 @page escuro { size: 420mm 297mm; margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
 @media print {
@@ -618,7 +641,7 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   html { scroll-behavior: auto; }
   body { background: #fff; }
-  .faixa, .fecho, a[download], a.abrir, .baixar-linha, .tl-linha figcaption, .grade-4 figcaption a, .familia .baixe { display: none; }
+  .faixa, .segue, a[download], a.abrir, .baixar-linha, .tl-linha figcaption, .grade-4 figcaption a, .familia .baixe { display: none; }
   a { text-decoration: none; }
   .capa, .abre, footer.fim { page: escuro; break-before: page; break-after: page; height: 296.5mm; min-height: 0; overflow: hidden; }
   .capa { break-before: auto; padding-bottom: 16mm; }
@@ -679,6 +702,7 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   /* a impressão usa o leiaute largo, qualquer que seja o papel padrão */
   .abre h2 { grid-column: 1 / span 8; font-size: 92px; }
   .abre .lede { grid-column: 9 / -1; margin: 0 0 .35em; max-width: none; }
+  .abre.curta .prancha { margin-top: auto; border-top: 0; }
   .capa h1 { grid-column: 1 / span 6; font-size: 148px; }
   .capa .sub { grid-column: 1 / span 5; margin-top: 48px; max-width: none; }
   .capa .malha-estado { grid-column: 7 / -1; grid-row: 1 / span 2; margin-top: 0; }
@@ -702,3 +726,5 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .demo-ui, .demo-reg { padding: 18px 28px; } .demo-ui { min-height: 0; } .demo-ui .demo-l { margin: 12px 0 16px; } .demo-reg .demo-tit { margin-bottom: 24px; font-size: 32px; }
   .bloco.cheio .b-corpo > .regras, .bloco.cheio .b-corpo > .nota, .bloco.cheio .b-corpo > .casos { margin-left: calc(25% + 6px); }
 }
+
+@media (max-width: 350px) { .m3 .m-reg { flex-wrap: wrap; gap: 12px; } .familia .amostra { font-size: 20vw; } }

@@ -3,13 +3,15 @@
 <head>
 <meta charset="utf-8">
 <title>Modelo — Crachá · Instituto Urupema</title>
-<link rel="stylesheet" href="componentes.css?v=3.5.0">
+<link rel="stylesheet" href="componentes.css?v=3.5.1">
 <style>
   @page { size: 54mm 86mm; margin: 0; }
   body { background: #D5D9DE; padding: 10mm; }
+  @media print { body { background: none; padding: 0; } body .cracha { border-radius: 0; } }
   .cracha { width: 54mm; height: var(--altura, 86mm); position: relative; overflow: hidden; border-radius: 3mm; padding: 6mm 5mm 5mm; display: flex; flex-direction: column; }
   .cracha .furo { position: absolute; top: 3mm; left: 50%; width: 11mm; height: 2.4mm; margin-left: -5.5mm; border-radius: 2mm; background: #D5D9DE; }
   .cracha .malha-estado { margin-top: auto; width: 30mm; }
+  .cracha .malha-estado svg { overflow: visible; }
   .cracha .malha-estado figcaption { font-size: 5.6pt; margin-top: 1.6mm; }
   .cracha img.marca { height: 14.5mm; margin: -0.9mm 0 -2.9mm -2.9mm; align-self: flex-start; }
   .cracha .nome { font: 500 15pt/1.02 var(--fonte-sistema); letter-spacing: -0.03em; margin: 4mm 0 1.5mm; }

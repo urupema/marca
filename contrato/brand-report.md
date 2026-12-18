@@ -1,10 +1,10 @@
 # Instituto Urupema — relatório da marca
 
-Estado em 17 dez 2026, contrato 3.5.0. Reescrito inteiro a cada sessão.
+Estado em 18 dez 2026, contrato 3.5.1. Reescrito inteiro a cada sessão.
 
 ## Estágio atual
 
-PACKAGE na direção **Malha de estado** (ratificada pelo dono em 16 dez 2026). A direção não mudou: fontes, quatro cores, símbolo e critérios são os mesmos. A 3.4.0 está publicada (urupema/marca#11). Esta sessão fez a 3.5.0: ícones de interface e telas de produto redesenhados a partir da barra, e o método para desenhar ícones novos. O ramo `ennio/cool-gauss-0s6ecq` leva a 3.5.0; o site publicado continua na 3.4.0 até um PR ser pedido e mesclado.
+PACKAGE na direção **Malha de estado** (ratificada pelo dono em 16 dez 2026). A direção não mudou: fontes, quatro cores, símbolo e critérios são os mesmos. A 3.5.0 está publicada (urupema/marca#12). Esta sessão auditou o guia inteiro e aplicou os ajustes de acabamento como edição 3.5.1; nenhuma regra da marca mudou.
 
 | Estágio | Estado | Observação |
 |---|---|---|
@@ -12,9 +12,9 @@ PACKAGE na direção **Malha de estado** (ratificada pelo dono em 16 dez 2026). 
 | FRAME | satisfeito | quatro critérios pareados confirmados pelo dono |
 | DIVERGE | satisfeito | três linhagens em prancha ao lado do piso |
 | COMMIT DIRECTION | satisfeito | dono ratificou |
-| BUILD SYSTEM | satisfeito | masters, contrato 3.5.0, arquivos de gráfica em CMYK |
+| BUILD SYSTEM | satisfeito | masters, contrato 3.5.1, arquivos de gráfica em CMYK |
 | TEST IN USE | satisfeito | todas as peças declaradas renderizadas; modelos recapturados |
-| PACKAGE | satisfeito, com as pendências abaixo | guia julgado às cegas ao lado da barra em três rodadas; teste de transferência com quatro leitores |
+| PACKAGE | provisório: a auditoria de publicação de 18 dez 2026 não libera como final | guia julgado às cegas ao lado da barra; a 3.5.1 comparada às cegas com a 3.5.0 em duas rodadas; teste de transferência com quatro leitores |
 
 ## Critérios de direção em vigor
 
@@ -25,13 +25,15 @@ PACKAGE na direção **Malha de estado** (ratificada pelo dono em 16 dez 2026). 
 
 Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de desenvolvedor genéricos, de empresa de cibersegurança.
 
-## O que mudou na 3.5.0
+## O que mudou na 3.5.1
 
-- **Ícones de interface.** A família de contorno genérica saiu. Os seis ícones agora são feitos de barras soltas: segmentos retos de ponta redonda, traço de 2 px no quadro de 24, três direções, de duas a quatro barras, sem que uma encoste em outra. Estão em `docs/icones/` como SVG na cor do texto.
-- **Método para ícone novo.** O guia (07.2) mostra a construção sobre o quadro, a prova em 24 e 16 px e sete regras; `llms-full.txt` traz o molde em SVG, os seis caminhos e as mesmas regras em forma verificável; o contrato guarda a regra. Quando o sentido não cabe em quatro barras retas, fica só o rótulo.
-- **Painel de infraestrutura.** Cartões com borda viraram faixas com filete; cada nó de aceleração mostra uma barra por acelerador (15, 14, 9 e 8 de 16, que somam os 46 de 64 do resumo); alerta resolvido deixa de contar como aberto.
-- **Forja, evidência.** A linhagem é uma fileira de cinco barras numeradas, acesas quando o elo está assinado; o destino fica apagado até a liberação, que é a decisão em Urucum da tela. Autorizações contadas em três barras.
-- **Marcador de estado** dos componentes passou de quadrado a barra (2,4 por 1).
+Só o documento. Fontes, cores, símbolo, critérios e regras são os mesmos.
+
+- **Fotografia.** A foto do escritório saiu do guia; a do rack ficou em 07.1, declarada como direção e não como registro. A abertura da seção 07 passou a mostrar os seis ícones. O arquivo `fotografia/provisoria-formacao.jpg` continua, porque dois modelos ainda o usam.
+- **Legendas.** Encurtadas e limitadas a cerca de 76 caracteres por linha; as longas quebram em duas linhas escolhidas.
+- **Aberturas.** As doze continuam em Campo escuro, como manda a regra 2 da cor. Sete delas (Ideia, Tipografia, Imagem, Texto, Produtos, Carimbo, Arquivos) ficaram sem altura mínima; o título tem o mesmo corpo em todas.
+- **Fim de seção.** O registro de quatro colunas (seção, edição, data, segue) virou uma linha: "Seção NN de 12 · Nome" e "Segue · NN Nome". Edição e data ficam na capa e no fecho.
+- **Acabamento.** Cabeçalho da tabela de contraste em uma linha e nota presa à tabela; rótulo dos downloads em linha própria quando há cinco arquivos; título do índice em uma linha; malha de progresso da faixa maior; alvos de toque maiores no celular; assinaturas dos sistemas em largura inteira no celular e ícones em fileira de três; microtexto do painel de infraestrutura em 12 px, com a captura refeita.
 
 ## Quem julgou
 
@@ -42,6 +44,9 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
 - **Teste de transferência em contexto isolado**, com quatro leitores (gráfica, programador, designer, redator) trabalhando só com o guia. Redator: sim. Gráfica e designer: sim, com suposições. Programador: não. As lacunas apontadas foram fechadas na 3.4.0 (variáveis de papel, ícone por uso, tinta e papel, escala tipográfica única, ordem da malha). O teste não foi repetido depois das correções.
 - **3.5.0, julgamento cego em contexto isolado**: ícones e as duas telas, versão nova e anterior lado a lado sem identificação. Preferiu as três novas ("pertencem à marca sem o logo"; as anteriores "qualquer SaaS"), cada uma "pronta depois da lista". Da lista, aplicado: Revogação, Evidência e Abrir fora redesenhados; quinto elo da Forja apagado; alerta resolvido neutro e fora da conta de abertos; "de" mais leve no resumo.
 - **3.5.0, teste de transferência do método**: um leitor isolado, só com o trecho do `llms-full.txt`, desenhou cinco ícones novos (buscar, filtrar, copiar, recolher, histórico). Saíram na família; filtrar e recolher leem bem, buscar lê mal porque pede círculo. As folgas que ele apontou foram fechadas (os próprios ícones cumprem agora o vão e a meia unidade; barras não se cruzam; ponta de seta; o que fazer quando o sentido não cabe). A versão final dos ícones e do método foi inspecionada só pelo autor.
+- **3.5.1, duas comparações cegas com a 3.5.0**, cada uma por dois avaliadores isolados que viram as versões em ordens trocadas, ao lado da barra. Nas duas a preferência geral seguiu a ordem de leitura, então não há veredito de "qual é melhor"; valeu só o que os dois disseram igual.
+  - Primeira (tentativa com sete aberturas claras): os dois apontaram as mesmas regressões. A abertura clara contraria a regra 2 da cor e lê editorial; o texto de apoio empilhado deixa a direita vazia; o índice em subgrade abre um buraco; o diagrama de respiro perde a placa branca; o "Segue" grande repete o nome da seção. Tudo isso foi desfeito.
+  - Segunda (edição atual): os dois aprovaram a linha única no fim de seção, os downloads, o índice, a retirada da foto do escritório e os sistemas no celular. Os dois apontaram como piora o título menor das aberturas compactas, a viúva na legenda da malha e a frase da marca espremida sob o título; os três foram corrigidos depois, e a correção foi inspecionada só pelo autor. Veredito dos dois sobre a versão preferida: "sim, depois da lista".
 - Nada disso é evidência de público.
 
 ## Apontado e mantido, para decisão do dono
@@ -52,8 +57,9 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
 - **Carimbo circular** lê cartorial e leva a frase da marca em volta. É ativo aprovado e só vale no papel.
 - **Ícone do IdP** lê como rosto para um dos avaliadores. Redesenho é opção, não defeito.
 - **Nomes das variáveis** misturam inglês e português (`--color-*`, `--papel-*`).
-- **Aberturas só tipográficas** (Ideia, Tipografia, Texto, Arquivos): sugeriram uma malha contada por seção. Não foi feito porque não há ali um dado real para contar; malha sem dado é proibida pela própria marca.
-- **Listas de regras** repetem o mesmo componente em doze seções; a monotonia foi apontada como terceira fraqueza.
+- **Listas de regras** repetem o mesmo componente em doze seções; os dois avaliadores da 3.5.1 puseram isso em primeiro lugar entre os defeitos que sobram: a lista numerada em duas colunas carrega telas inteiras e é o que mais aproxima de documentação de desenvolvedor. O remédio pedido (uma peça grande entre os blocos, ou uma figura por bloco de regras) é redesenho de seção, não acabamento.
+- **Par tipográfico de época** e **gramática de subseção**: a unificação das duas formas de subseção foi tentada e desfeita, porque piorava a página. As duas formas ficam: título à esquerda quando o conteúdo é texto, título em largura total quando é tabela ou prancha.
+- **Apontado por um avaliador só na 3.5.1, não aplicado**: "Ninguém muda a cor de ninguém" solto em 09.3; "Segue" no fim da seção logo acima da faixa da seção seguinte; amostras de cor fora do cabeçalho da tabela de contraste no celular; vão entre o título e a apresentação na capa.
 
 - **Do julgamento da 3.5.0, não aplicado.** No painel: nó de armazenamento e de CPU sem barra (uma barra ali contaria outra unidade); barra apagada pouco visível no escuro (é token); a barra em Urucum do símbolo soma um segundo laranja ao botão de decisão. Na Forja: "Revogar autorização" tem o mesmo peso de "Ver código" e fica ao lado do botão principal; as barras da linhagem são mais longas que 2,4 por 1; a direção da trilha depende só da numeração. Nos ícones: Origem pode ler "recuo" ou "sair" sem o rótulo.
 
@@ -61,7 +67,7 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
 
 | Ponto de contato | Maturidade | Nota |
 |---|---|---|
-| Guia da marca (tela, celular, impressão) | final | julgado às cegas ao lado da barra |
+| Guia da marca (tela, celular, impressão) | protótipo testado | auditoria de publicação: não é final enquanto durarem os bloqueios abaixo |
 | Símbolo e assinaturas | master final em SVG e em PDF CMYK | PDF só para couché, sem perfil de saída embutido; INSTITUTO em K70 |
 | Carimbo e relevo seco | master final em SVG | relevo físico não testado |
 | Site institucional (mesa e celular) | protótipo testado | números da malha são de exemplo |
@@ -72,7 +78,7 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
 | Formação no celular | protótipo testado | foto provisória |
 | Parceria, coassinatura | protótipo testado | marcas de parceiros são substitutas neutras |
 | Selo de verificação | protótipo testado | |
-| Card, crachá, assinatura de e-mail, favicon, avatar | protótipo testado | crachá não produzido como objeto |
+| Card, crachá, assinatura de e-mail, favicon, avatar | protótipo testado | crachá não produzido como objeto; telefone da assinatura é de enchimento |
 | IdP (login, e-mail, documentação) | aplicado em produção | urupema/idp#63 mesclado; e2e e axe passaram |
 
 ## Pendências
@@ -81,10 +87,9 @@ Verdades e autoridade que só o dono tem:
 
 - **Tinta especial do Urucum.** Em papel offset o Urucum sai da gama do CMYK. A referência (Pantone ou equivalente) se escolhe com leque físico na mão; nenhuma está em vigor e nenhuma foi inventada.
 - **Números públicos reais** (aceleradores, nós, parceiros, execuções, horas). Até lá, malha com número de exemplo não vai para peça pública.
-- **Fotografia real.** As duas fotos do guia são provisórias e estão declaradas como tal.
+- **Fotografia real.** A única foto do guia é provisória e está declarada como tal; a seção 07.1 fica com uma imagem só até haver registro de projeto.
 - **Responsável pela marca**: nome e contato, que o guia cita sem identificar.
 - **Apresentação institucional em inglês.**
-- **Publicar a 3.5.0**: pede PR do ramo para a `main`.
 - **Levar os ícones e o marcador de estado aos produtos reais** (IdP, Forja, Chat): quem mantém cada sistema troca; este repositório não edita.
 
 Dependências de realidade e de capacidade:
@@ -95,6 +100,48 @@ Dependências de realidade e de capacidade:
 - O gerador do guia vive só no rascunho da sessão. O artefato é `docs/index.html` com `docs/livro.css`; a próxima edição parte desses dois arquivos.
 - Quem mantém o site e os produtos reais troca tokens e fontes por conta própria; este repositório não edita esses sistemas.
 
+## Auditoria de publicação (18 dez 2026)
+
+Pergunta do dono: o guia está pronto para o mercado e o público, no nível de um estúdio internacional? Veredito: **ainda não; publicar depois da lista**. O sistema (símbolo, malha de estado, cor, registro) passa. O documento e as verdades que ele publica não passam.
+
+Quem leu, cada um em contexto isolado e sem ver o processo: um avaliador cego com o guia inteiro (42 capturas em mesa, 12 em celular, 55 páginas impressas, 16 peças) ao lado de IBM, GitHub e Nubank; um programador, uma gráfica e um designer de parceiro executando tarefas só com o guia; um revisor de texto; uma conferência exata de arquivos, cores, contraste, acessibilidade e metadados. Não é evidência de público.
+
+### Bloqueia a publicação e depende do dono
+
+1. **Fotografia.** A única foto do guia e a do modelo de formação não são registro do Instituto; a seção 07.1 exige registro real e "Prove o que disser". Trocar por registro real ou publicar 07.1 só com as regras.
+2. **Natureza jurídica.** A nota de 08.6 e o `llms-full.txt` publicam que a qualificação "ICT privada sem fins lucrativos" depende de confirmação no estatuto. Confirmar e retirar a ressalva, ou tirar a expressão do guia.
+3. **Afirmações institucionais prontas para copiar** (08.3, 02.1, 05.3): infraestrutura própria, plataformas, transferência de conhecimento, formação com encaminhamento a trabalho. Cada uma precisa ser verdadeira hoje.
+4. **Responsável pela marca** sem nome nem canal, citado em 04.1, 09.2 e 12.3 como saída para toda dúvida.
+5. **Tinta especial do Urucum** declarada pendente em 04.1. Definir com leque físico, ou reescrever como procedimento sem confessar a falta.
+6. **Endereço.** O registro do guia diz urupema.github.io/marca; as peças usam institutourupema.org. Decidir o domínio.
+7. **Dados de enchimento**: telefone "+55 11 0000-0000" na assinatura de e-mail; "Trilha de engenharia de dados" e "registro de execuções da Forja" aparecem como se fossem reais.
+
+### Bloqueia e é correção de guia (proposta, não aplicada: pede escolha entre duas regras)
+
+- **Regras que se contradizem**: seis regras no guia e oito no `llms.txt`; "Numerais" nunca em Urucum contra "valor que importa"; estado em Urucum (04.3 contra 04.4); Urucum uma vez por página, por peça ou por composição; logo em cor ou em uma cor quando a malha já usa Urucum (os próprios modelos divergem); produto endossado "sem símbolo" contra o ícone da Forja; sistema novo sem ícone não tem o que pôr na aba nem no cabeçalho.
+- **Tabela 04.5**: doze pares marcados "não" passam no contraste (por exemplo Campo claro sobre Superfície escura, 16,3 : 1). O "não" é regra de marca e precisa dizer isso; hoje proíbe texto principal sobre Superfície escura, contra 12.2.
+- **Largura mínima** (164 px, 32 mm) é da tinta, e o arquivo traz respiro: quem escala o arquivo para o mínimo fica abaixo dele. Os arquivos do símbolo não trazem o respiro que 03.1 promete. Diâmetro do carimbo: do arquivo ou do anel.
+- **Gráfica**: não há PDF com os valores de papel offset que 04.1 manda copiar; "INSTITUTO" sai em K70 sem estar documentado; fontes só em WOFF2; nenhum arquivo de carimbo para gráfica.
+- **Registro**: o guia exige responsável e identificador; a capa, o exemplo de 06.4 e o molde do `llms-full.txt` não trazem.
+- **Regras só no `llms-full.txt`** (margens do card, "peça com marcador não se publica", estado neutro, lista de proibições); "tema troca sozinho" não é o que `tokens.css` faz; classes `.monumental` e `.exibicao` fora da tabela de tamanhos; modelos com peso 600 e corpos abaixo das faixas; malhas sem legenda em dois modelos.
+- **Exemplos sem rótulo de exemplo** em 05, 06.3, 06.4 e 08.2.
+- **"Todos os arquivos"** não lista 26 arquivos servidos.
+- **Prévia de link**: sem imagem nem etiquetas de compartilhamento, sem página 404.
+- **Impressão do guia**: tabelas partidas sem cabeçalho e dez páginas com metade vazia.
+- **Texto**: decalques do inglês ("o claro lê", "carrega a leitura", "quer decidido", "informa o método"), "papel" e "registro" com três e quatro sentidos, e a lista de reescritas do revisor.
+
+### Corrigido nesta sessão (defeito com uma resposta só)
+
+Rótulo da Forja trocado em 09 e 09.2 (erro da rodada anterior); crachá imprimia cortado e em duas páginas, e as barras da malha saíam cortadas; rolagem lateral em celulares estreitos, em 768 e em 1120, e no modelo de site; células "não" da tabela de contraste abaixo de 4,5 : 1; nomes das duas cores "sobre escuro" na tabela 04.5; "28 passam no contraste" virou "28 permitidas"; versão 3.5.0 em treze referências dos modelos; "6 operando" no painel com cinco; cinco erros de regência, concordância e maiúscula; "recolora" nos dois arquivos de IA; frase falsa sobre a lista de arquivos.
+
+### Sistema, para decisão do dono
+
+Par tipográfico de prateleira (principal porta para "SaaS genérico", dito pelos cinco avaliadores do dia); ícones de sistema com barras truncadas, o do IdP lê rosto, e a regra de oito barras limita a casa a oito sistemas; a frase "Refinar tecnologia em bem comum" usa regência que não é do português.
+
 ## Último julgamento do guia inteiro
 
-Foi sobre a 3.4.0: terceiro avaliador isolado, em mesa, celular e impressão, "sim, depois da lista de correções", lista aplicada. Das fraquezas que ele manteve, a 3.5.0 respondeu a duas (telas de produto sem a malha; ícones genéricos). Segue aberta: apresentação, card e assinatura de e-mail ocupam pouco da prancha impressa. A edição impressa passou a 55 páginas; o guia inteiro não foi rejulgado na 3.5.0.
+Auditoria da 3.5.0 em 18 dez 2026: um avaliador isolado, 14 capturas em mesa e 6 em celular, ao lado de IBM, GitHub e Nubank. Veredito: **aprovado com ressalvas**; nível de estúdio internacional depois de ajustes na própria peça. Ao lado da barra, a prova como estado do sistema supera as três referências; o que falta até o topo é de sistema (par tipográfico) e de ritmo (trechos só de texto).
+
+Dos seis ajustes, cinco entraram na 3.5.1 (fotografia, legendas, aberturas, fim de seção, acabamento). O quinto da lista, uma forma só de subseção, foi tentado e desfeito. O ritmo de zebra das aberturas foi tratado pela altura, não pela cor.
+
+Achados conferidos e descartados: o espaçamento dos títulos grandes já está apertado (de -0,04 a -0,045 em); o "símbolo cinza" da faixa é a malha de progresso das doze seções.
