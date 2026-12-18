@@ -321,7 +321,7 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 .contraste th[scope="row"] { font: 400 15.5px/1.4 var(--sis); letter-spacing: 0; text-transform: none; color: var(--campo-escuro); border-bottom: 1px solid var(--superficie); padding: 11px 16px 11px 0; }
 .contraste td { padding: 11px 0 11px 16px; }
 .contraste td sup { position: absolute; }
-.contraste .vazio { color: var(--filete-forte); font-size: 14px; }
+.contraste .vazio { color: var(--reduzida); font-size: 14px; }
 
 /* ------------------------------------------------------------ 05 tipografia */
 .familia .amostra { font-size: clamp(72px, 12vw, 190px); line-height: .9; margin: 0 0 28px -.04em; max-width: none; white-space: nowrap; }
@@ -448,7 +448,7 @@ figure.mesa img { width: 100%; }
 .modo:last-child { border-bottom: 0; }
 .modo h4 { font-size: 26px; line-height: 1.12; letter-spacing: -.02em; margin: 10px 0 10px; }
 .modo .m-txt p:not(.rotulo) { font-size: 16px; line-height: 1.5; color: var(--reduzida); max-width: 36ch; margin: 0; }
-.m-reg { display: flex; align-items: center; gap: 16px 22px; min-height: 96px; }
+.m-reg { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px; min-height: 96px; }
 .m-inst { height: 100px; width: auto; margin: -20px -20px -20px -22px; flex: none; }
 .m-com { font-size: 15px; color: var(--reduzida); white-space: nowrap; }
 .parc { display: inline-flex; align-items: center; gap: 12px; font: 600 16px/1.1 var(--sis); letter-spacing: -.01em; color: var(--reduzida); }
@@ -486,6 +486,8 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
 /* ------------------------------------------------------------ telas menores */
 @media (max-width: 1100px) {
   .faixa ol { display: none; }
+  .contraste th.num { white-space: normal; }
+  .fx-onde { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
   .b-cab, .bloco.cheio .b-cab { grid-column: 1 / -1; position: static; display: block; padding-bottom: 32px; }
   .b-cab p:not(.n), .bloco.cheio .b-cab p:not(.n) { margin-top: 14px; max-width: 46ch; }
   .b-corpo { grid-column: 1 / -1; }
@@ -521,6 +523,8 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .indice ol { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .indice b { font-size: 20px; }
   .fx-ir a { padding: 16px 8px; }
+  .fx-ir { flex: none; }
+  .segue a { white-space: normal; }
   .ic-prancha ul { grid-template-columns: repeat(3, minmax(0,1fr)); row-gap: 32px; }
   .ic-prancha svg { width: 72px; margin-left: -10px; }
   .abre { min-height: 0; }
@@ -722,3 +726,5 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .demo-ui, .demo-reg { padding: 18px 28px; } .demo-ui { min-height: 0; } .demo-ui .demo-l { margin: 12px 0 16px; } .demo-reg .demo-tit { margin-bottom: 24px; font-size: 32px; }
   .bloco.cheio .b-corpo > .regras, .bloco.cheio .b-corpo > .nota, .bloco.cheio .b-corpo > .casos { margin-left: calc(25% + 6px); }
 }
+
+@media (max-width: 350px) { .m3 .m-reg { flex-wrap: wrap; gap: 12px; } .familia .amostra { font-size: 20vw; } }

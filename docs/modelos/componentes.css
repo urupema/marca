@@ -1,6 +1,6 @@
 /* Instituto Urupema — componentes de marca para modelos em HTML.
    Depende de ../cores/tokens.css. */
-@import url("../cores/tokens.css?v=3.5.0");
+@import url("../cores/tokens.css?v=3.5.1");
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }

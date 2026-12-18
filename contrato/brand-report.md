@@ -14,7 +14,7 @@ PACKAGE na direção **Malha de estado** (ratificada pelo dono em 16 dez 2026). 
 | COMMIT DIRECTION | satisfeito | dono ratificou |
 | BUILD SYSTEM | satisfeito | masters, contrato 3.5.1, arquivos de gráfica em CMYK |
 | TEST IN USE | satisfeito | todas as peças declaradas renderizadas; modelos recapturados |
-| PACKAGE | satisfeito, com as pendências abaixo | guia julgado às cegas ao lado da barra; a 3.5.1 comparada às cegas com a 3.5.0 em duas rodadas; teste de transferência com quatro leitores |
+| PACKAGE | provisório: a auditoria de publicação de 18 dez 2026 não libera como final | guia julgado às cegas ao lado da barra; a 3.5.1 comparada às cegas com a 3.5.0 em duas rodadas; teste de transferência com quatro leitores |
 
 ## Critérios de direção em vigor
 
@@ -67,7 +67,7 @@ Só o documento. Fontes, cores, símbolo, critérios e regras são os mesmos.
 
 | Ponto de contato | Maturidade | Nota |
 |---|---|---|
-| Guia da marca (tela, celular, impressão) | final | julgado às cegas ao lado da barra |
+| Guia da marca (tela, celular, impressão) | protótipo testado | auditoria de publicação: não é final enquanto durarem os bloqueios abaixo |
 | Símbolo e assinaturas | master final em SVG e em PDF CMYK | PDF só para couché, sem perfil de saída embutido; INSTITUTO em K70 |
 | Carimbo e relevo seco | master final em SVG | relevo físico não testado |
 | Site institucional (mesa e celular) | protótipo testado | números da malha são de exemplo |
@@ -78,7 +78,7 @@ Só o documento. Fontes, cores, símbolo, critérios e regras são os mesmos.
 | Formação no celular | protótipo testado | foto provisória |
 | Parceria, coassinatura | protótipo testado | marcas de parceiros são substitutas neutras |
 | Selo de verificação | protótipo testado | |
-| Card, crachá, assinatura de e-mail, favicon, avatar | protótipo testado | crachá não produzido como objeto |
+| Card, crachá, assinatura de e-mail, favicon, avatar | protótipo testado | crachá não produzido como objeto; telefone da assinatura é de enchimento |
 | IdP (login, e-mail, documentação) | aplicado em produção | urupema/idp#63 mesclado; e2e e axe passaram |
 
 ## Pendências
@@ -99,6 +99,44 @@ Dependências de realidade e de capacidade:
 - Nenhuma aplicação em objeto físico foi produzida ou fotografada.
 - O gerador do guia vive só no rascunho da sessão. O artefato é `docs/index.html` com `docs/livro.css`; a próxima edição parte desses dois arquivos.
 - Quem mantém o site e os produtos reais troca tokens e fontes por conta própria; este repositório não edita esses sistemas.
+
+## Auditoria de publicação (18 dez 2026)
+
+Pergunta do dono: o guia está pronto para o mercado e o público, no nível de um estúdio internacional? Veredito: **ainda não; publicar depois da lista**. O sistema (símbolo, malha de estado, cor, registro) passa. O documento e as verdades que ele publica não passam.
+
+Quem leu, cada um em contexto isolado e sem ver o processo: um avaliador cego com o guia inteiro (42 capturas em mesa, 12 em celular, 55 páginas impressas, 16 peças) ao lado de IBM, GitHub e Nubank; um programador, uma gráfica e um designer de parceiro executando tarefas só com o guia; um revisor de texto; uma conferência exata de arquivos, cores, contraste, acessibilidade e metadados. Não é evidência de público.
+
+### Bloqueia a publicação e depende do dono
+
+1. **Fotografia.** A única foto do guia e a do modelo de formação não são registro do Instituto; a seção 07.1 exige registro real e "Prove o que disser". Trocar por registro real ou publicar 07.1 só com as regras.
+2. **Natureza jurídica.** A nota de 08.6 e o `llms-full.txt` publicam que a qualificação "ICT privada sem fins lucrativos" depende de confirmação no estatuto. Confirmar e retirar a ressalva, ou tirar a expressão do guia.
+3. **Afirmações institucionais prontas para copiar** (08.3, 02.1, 05.3): infraestrutura própria, plataformas, transferência de conhecimento, formação com encaminhamento a trabalho. Cada uma precisa ser verdadeira hoje.
+4. **Responsável pela marca** sem nome nem canal, citado em 04.1, 09.2 e 12.3 como saída para toda dúvida.
+5. **Tinta especial do Urucum** declarada pendente em 04.1. Definir com leque físico, ou reescrever como procedimento sem confessar a falta.
+6. **Endereço.** O registro do guia diz urupema.github.io/marca; as peças usam institutourupema.org. Decidir o domínio.
+7. **Dados de enchimento**: telefone "+55 11 0000-0000" na assinatura de e-mail; "Trilha de engenharia de dados" e "registro de execuções da Forja" aparecem como se fossem reais.
+
+### Bloqueia e é correção de guia (proposta, não aplicada: pede escolha entre duas regras)
+
+- **Regras que se contradizem**: seis regras no guia e oito no `llms.txt`; "Numerais" nunca em Urucum contra "valor que importa"; estado em Urucum (04.3 contra 04.4); Urucum uma vez por página, por peça ou por composição; logo em cor ou em uma cor quando a malha já usa Urucum (os próprios modelos divergem); produto endossado "sem símbolo" contra o ícone da Forja; sistema novo sem ícone não tem o que pôr na aba nem no cabeçalho.
+- **Tabela 04.5**: doze pares marcados "não" passam no contraste (por exemplo Campo claro sobre Superfície escura, 16,3 : 1). O "não" é regra de marca e precisa dizer isso; hoje proíbe texto principal sobre Superfície escura, contra 12.2.
+- **Largura mínima** (164 px, 32 mm) é da tinta, e o arquivo traz respiro: quem escala o arquivo para o mínimo fica abaixo dele. Os arquivos do símbolo não trazem o respiro que 03.1 promete. Diâmetro do carimbo: do arquivo ou do anel.
+- **Gráfica**: não há PDF com os valores de papel offset que 04.1 manda copiar; "INSTITUTO" sai em K70 sem estar documentado; fontes só em WOFF2; nenhum arquivo de carimbo para gráfica.
+- **Registro**: o guia exige responsável e identificador; a capa, o exemplo de 06.4 e o molde do `llms-full.txt` não trazem.
+- **Regras só no `llms-full.txt`** (margens do card, "peça com marcador não se publica", estado neutro, lista de proibições); "tema troca sozinho" não é o que `tokens.css` faz; classes `.monumental` e `.exibicao` fora da tabela de tamanhos; modelos com peso 600 e corpos abaixo das faixas; malhas sem legenda em dois modelos.
+- **Exemplos sem rótulo de exemplo** em 05, 06.3, 06.4 e 08.2.
+- **"Todos os arquivos"** não lista 26 arquivos servidos.
+- **Prévia de link**: sem imagem nem etiquetas de compartilhamento, sem página 404.
+- **Impressão do guia**: tabelas partidas sem cabeçalho e dez páginas com metade vazia.
+- **Texto**: decalques do inglês ("o claro lê", "carrega a leitura", "quer decidido", "informa o método"), "papel" e "registro" com três e quatro sentidos, e a lista de reescritas do revisor.
+
+### Corrigido nesta sessão (defeito com uma resposta só)
+
+Rótulo da Forja trocado em 09 e 09.2 (erro da rodada anterior); crachá imprimia cortado e em duas páginas, e as barras da malha saíam cortadas; rolagem lateral em celulares estreitos, em 768 e em 1120, e no modelo de site; células "não" da tabela de contraste abaixo de 4,5 : 1; nomes das duas cores "sobre escuro" na tabela 04.5; "28 passam no contraste" virou "28 permitidas"; versão 3.5.0 em treze referências dos modelos; "6 operando" no painel com cinco; cinco erros de regência, concordância e maiúscula; "recolora" nos dois arquivos de IA; frase falsa sobre a lista de arquivos.
+
+### Sistema, para decisão do dono
+
+Par tipográfico de prateleira (principal porta para "SaaS genérico", dito pelos cinco avaliadores do dia); ícones de sistema com barras truncadas, o do IdP lê rosto, e a regra de oito barras limita a casa a oito sistemas; a frase "Refinar tecnologia em bem comum" usa regência que não é do português.
 
 ## Último julgamento do guia inteiro
 
