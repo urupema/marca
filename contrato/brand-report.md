@@ -79,7 +79,7 @@ Só o documento. Fontes, cores, símbolo, critérios e regras são os mesmos.
 | Parceria, coassinatura | protótipo testado | marcas de parceiros são substitutas neutras |
 | Selo de verificação | protótipo testado | |
 | Card, crachá, assinatura de e-mail, favicon, avatar | protótipo testado | crachá não produzido como objeto; telefone da assinatura é de enchimento |
-| Vestuário e objetos (uniforme técnico, calça, camiseta, moletom, garrafa, caneca, caderno, sacola) | conceito | imagens geradas no FLUX com o arquivo do logo como referência; nenhuma peça produzida; inspecionado só pelo autor |
+| Vestuário e objetos (uniforme técnico, calça, quatro camisetas, três camisas, três blusas, três vistas de caderno, garrafa, caneca, sacola) | conceito | imagens geradas no FLUX com o arquivo do logo como referência; nenhuma peça produzida; inspecionado só pelo autor |
 | IdP (login, e-mail, documentação) | aplicado em produção | urupema/idp#63 mesclado; e2e e axe passaram |
 
 ## Pendências
@@ -103,9 +103,11 @@ Dependências de realidade e de capacidade:
 
 ## O que mudou na 3.6.0
 
-- **Vestuário e objetos (11.4).** Oito aplicações geradas no FLUX 3.1 a partir dos arquivos-mestre do logo, sem colagem: o gerador recebeu o PNG do logo como referência e cada imagem foi conferida ampliada contra o mestre (nove barras, só a do centro em Urucum, INSTITUTO e urupema legíveis). Duas foram refeitas: a calça (o gerador escreveu texto falso numa ferramenta) e a sacola (a palavra INSTITUTO saiu com uma letra deformada). O guia declara que são imagens geradas e que nenhuma peça foi produzida.
-- **Cinco regras novas, derivadas das que já existiam**: um logo por peça; bordado e gravação em uma cor; estampa em cor conforme o fundo; só o símbolo onde a assinatura não cabe; sem malha de estado em brinde. A extensão "tecido de outra cor leva a versão em uma cor" é do estúdio, por analogia com papel colorido, e espera ratificação do dono.
-- Não julgado por avaliador isolado. Na impressão, a grade de oito imagens ocupa meia largura em duas páginas.
+- **Vestuário e objetos (11.4).** Dezoito aplicações geradas no FLUX 3.1, sem colagem: o gerador recebe como referência o PNG do logo ou a arte da peça (capa, página, frase) composta com as fontes e os arquivos-mestre, e cada imagem é conferida ampliada contra o mestre (nove barras num quadrado, só a do centro em Urucum, INSTITUTO e urupema legíveis, texto sem letra trocada). Recusadas e refeitas: calça (texto falso numa ferramenta), sacola e camisa técnica (letra deformada), camisa preta (símbolo achatado em três tentativas; ficou a de símbolo fiel, maior do que o pedido).
+- **Vestuário em doze peças**: uniforme, calça, camisa técnica, blusa de zíper; camiseta preta, crua, com a frase nas costas, de manga longa só com o símbolo; polo, camisa, moletom preto e cru.
+- **Caderno refeito a pedido do dono ("mais criativo")** com os dispositivos da própria marca: a capa leva o registro como campos de preencher (Projeto, Início, Caderno nº, Responsável); a outra capa leva a frase da marca grande; o miolo tem linha de registro e pontos; a fita marcadora é o único Urucum da peça. O campo preenchido à mão diz "Forja", sistema real, para não inventar projeto. A primeira leva tinha elástico e borda em Urucum e foi recusada: dois elementos em Urucum, e filete longo nunca é Urucum.
+- **Seis regras em 11.4**, derivadas das que já existiam: um logo por peça; uma cor no bordado, duas na estampa; só o símbolo onde a assinatura não cabe; a frase entra grande e o logo continua pequeno; Urucum uma vez, no que marca; sem malha de estado. Esperam ratificação do dono, por serem extensão do estúdio: "tecido de outra cor leva a versão em uma cor", a frase da marca como estampa grande, e a fita marcadora como lugar do Urucum no caderno.
+- Não julgado por avaliador isolado. Na impressão, as grades de imagem ocupam meia largura.
 - Para refazer ou ampliar o conjunto: as referências e os resultados estão na biblioteca do FLUX Studio do dono, no quadro criado nesta sessão.
 
 ## Auditoria de publicação (18 dez 2026)
