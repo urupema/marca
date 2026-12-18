@@ -110,6 +110,15 @@ Dependências de realidade e de capacidade:
 - Não julgado por avaliador isolado. Na impressão, as grades de imagem ocupam meia largura.
 - Para refazer ou ampliar o conjunto: as referências e os resultados estão na biblioteca do FLUX Studio do dono, no quadro criado nesta sessão.
 
+## Revisão de diagramação e responsividade (3.6.0)
+
+- Medido em 320, 360, 375, 390, 768, 800, 1024, 1120, 1280 e 1440 px e na impressão em A3, pelo estúdio: transbordamento horizontal, recorte, viúvas, texto abaixo de 11 px, deformação de imagem e capturas da página inteira lidas uma a uma.
+- Celular: a frase da marca quebra em "Refinar / tecnologia / em bem comum." e cabe de 320 a 1440 px; o título da faixa corta com reticência; o rótulo da tabela de contraste quebra em vez de colidir com o número; a segunda tabela de tokens não mostra mais um cabeçalho solto; o logo do rodapé não é mais espremido.
+- Tablet (até 1100 px): as tabelas de cores de apoio e de contraste empilham; a lista de sistemas põe o papel embaixo do nome.
+- Todas as larguras: os parágrafos de abertura das seções equilibram as linhas, sem viúva; a assinatura em 03.4 não é mais encaixotada; o código dentro de rótulos herda o corpo.
+- Impressão: as tabelas de apoio e de contraste ficam lado a lado, e a nota de contraste deixa de ocupar sozinha uma página.
+- O que fica, de propósito: o recorte do exemplo de uso errado em 03.5, o favicon em tamanho real em 03.3 e o alvo de toque dos links dentro do texto.
+
 ## Auditoria de publicação (18 dez 2026)
 
 Pergunta do dono: o guia está pronto para o mercado e o público, no nível de um estúdio internacional? Veredito: **ainda não; publicar depois da lista**. O sistema (símbolo, malha de estado, cor, registro) passa. O documento e as verdades que ele publica não passam.
