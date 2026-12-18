@@ -1,6 +1,6 @@
 # Instituto Urupema — relatório da marca
 
-Estado em 18 dez 2026, contrato 3.5.1. Reescrito inteiro a cada sessão.
+Estado em 18 dez 2026, contrato 3.6.0. Reescrito inteiro a cada sessão.
 
 ## Estágio atual
 
@@ -12,7 +12,7 @@ PACKAGE na direção **Malha de estado** (ratificada pelo dono em 16 dez 2026). 
 | FRAME | satisfeito | quatro critérios pareados confirmados pelo dono |
 | DIVERGE | satisfeito | três linhagens em prancha ao lado do piso |
 | COMMIT DIRECTION | satisfeito | dono ratificou |
-| BUILD SYSTEM | satisfeito | masters, contrato 3.5.1, arquivos de gráfica em CMYK |
+| BUILD SYSTEM | satisfeito | masters, contrato 3.6.0, arquivos de gráfica em CMYK |
 | TEST IN USE | satisfeito | todas as peças declaradas renderizadas; modelos recapturados |
 | PACKAGE | provisório: a auditoria de publicação de 18 dez 2026 não libera como final | guia julgado às cegas ao lado da barra; a 3.5.1 comparada às cegas com a 3.5.0 em duas rodadas; teste de transferência com quatro leitores |
 
@@ -79,6 +79,7 @@ Só o documento. Fontes, cores, símbolo, critérios e regras são os mesmos.
 | Parceria, coassinatura | protótipo testado | marcas de parceiros são substitutas neutras |
 | Selo de verificação | protótipo testado | |
 | Card, crachá, assinatura de e-mail, favicon, avatar | protótipo testado | crachá não produzido como objeto; telefone da assinatura é de enchimento |
+| Vestuário e objetos (uniforme técnico, calça, camiseta, moletom, garrafa, caneca, caderno, sacola) | conceito | imagens geradas no FLUX com o arquivo do logo como referência; nenhuma peça produzida; inspecionado só pelo autor |
 | IdP (login, e-mail, documentação) | aplicado em produção | urupema/idp#63 mesclado; e2e e axe passaram |
 
 ## Pendências
@@ -99,6 +100,13 @@ Dependências de realidade e de capacidade:
 - Nenhuma aplicação em objeto físico foi produzida ou fotografada.
 - O gerador do guia vive só no rascunho da sessão. O artefato é `docs/index.html` com `docs/livro.css`; a próxima edição parte desses dois arquivos.
 - Quem mantém o site e os produtos reais troca tokens e fontes por conta própria; este repositório não edita esses sistemas.
+
+## O que mudou na 3.6.0
+
+- **Vestuário e objetos (11.4).** Oito aplicações geradas no FLUX 3.1 a partir dos arquivos-mestre do logo, sem colagem: o gerador recebeu o PNG do logo como referência e cada imagem foi conferida ampliada contra o mestre (nove barras, só a do centro em Urucum, INSTITUTO e urupema legíveis). Duas foram refeitas: a calça (o gerador escreveu texto falso numa ferramenta) e a sacola (a palavra INSTITUTO saiu com uma letra deformada). O guia declara que são imagens geradas e que nenhuma peça foi produzida.
+- **Cinco regras novas, derivadas das que já existiam**: um logo por peça; bordado e gravação em uma cor; estampa em cor conforme o fundo; só o símbolo onde a assinatura não cabe; sem malha de estado em brinde. A extensão "tecido de outra cor leva a versão em uma cor" é do estúdio, por analogia com papel colorido, e espera ratificação do dono.
+- Não julgado por avaliador isolado. Na impressão, a grade de oito imagens ocupa meia largura em duas páginas.
+- Para refazer ou ampliar o conjunto: as referências e os resultados estão na biblioteca do FLUX Studio do dono, no quadro criado nesta sessão.
 
 ## Auditoria de publicação (18 dez 2026)
 

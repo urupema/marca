@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 5,
-    "version": "3.5.1",
+    "version": "3.6.0",
     "brand_name": "Instituto Urupema",
     "tier": "full",
     "touchpoints": [
@@ -15,7 +15,8 @@
       "verification seal: digital and print versions",
       "institutional stamp and blind embossing: paper only",
       "institutional presentation",
-      "micro-applications: favicon, avatar, email signature, social card, badge, dark background"
+      "micro-applications: favicon, avatar, email signature, social card, badge, dark background",
+      "apparel and objects: technical uniform, t-shirt, sweatshirt, bottle, mug, notebook, tote bag"
     ]
   },
   "strategy": {
