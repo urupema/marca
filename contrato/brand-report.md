@@ -1,10 +1,10 @@
 # Instituto Urupema — relatório da marca
 
-Estado em 17 dez 2026, contrato 3.5.0. Reescrito inteiro a cada sessão.
+Estado em 18 dez 2026, contrato 3.5.0. Reescrito inteiro a cada sessão.
 
 ## Estágio atual
 
-PACKAGE na direção **Malha de estado** (ratificada pelo dono em 16 dez 2026). A direção não mudou: fontes, quatro cores, símbolo e critérios são os mesmos. A 3.4.0 está publicada (urupema/marca#11). Esta sessão fez a 3.5.0: ícones de interface e telas de produto redesenhados a partir da barra, e o método para desenhar ícones novos. O ramo `ennio/cool-gauss-0s6ecq` leva a 3.5.0; o site publicado continua na 3.4.0 até um PR ser pedido e mesclado.
+PACKAGE na direção **Malha de estado** (ratificada pelo dono em 16 dez 2026). A direção não mudou: fontes, quatro cores, símbolo e critérios são os mesmos. A 3.5.0 está publicada (urupema/marca#12). Esta sessão foi uma auditoria do guia inteiro (veredito abaixo); nenhum arquivo do guia mudou.
 
 | Estágio | Estado | Observação |
 |---|---|---|
@@ -84,7 +84,6 @@ Verdades e autoridade que só o dono tem:
 - **Fotografia real.** As duas fotos do guia são provisórias e estão declaradas como tal.
 - **Responsável pela marca**: nome e contato, que o guia cita sem identificar.
 - **Apresentação institucional em inglês.**
-- **Publicar a 3.5.0**: pede PR do ramo para a `main`.
 - **Levar os ícones e o marcador de estado aos produtos reais** (IdP, Forja, Chat): quem mantém cada sistema troca; este repositório não edita.
 
 Dependências de realidade e de capacidade:
@@ -97,4 +96,17 @@ Dependências de realidade e de capacidade:
 
 ## Último julgamento do guia inteiro
 
-Foi sobre a 3.4.0: terceiro avaliador isolado, em mesa, celular e impressão, "sim, depois da lista de correções", lista aplicada. Das fraquezas que ele manteve, a 3.5.0 respondeu a duas (telas de produto sem a malha; ícones genéricos). Segue aberta: apresentação, card e assinatura de e-mail ocupam pouco da prancha impressa. A edição impressa passou a 55 páginas; o guia inteiro não foi rejulgado na 3.5.0.
+Auditoria da 3.5.0 em 18 dez 2026. Um avaliador isolado viu 14 capturas em mesa e 6 em celular, ao lado de IBM, GitHub e Nubank. Veredito: **aprovado com ressalvas**. O documento está no nível de estúdio internacional depois de ajustes na própria peça. Ao lado da barra, a prova como estado do sistema supera as três referências. A distância que sobra até o topo é de sistema: o par tipográfico, que é direção ratificada.
+
+Ajustes na peça e no guia, não aplicados e à espera do dono:
+
+1. Fotografia: as duas fotos provisórias pesam contra a marca (escritório genérico; rack lê cibersegurança). Tirar a do escritório até haver registro real.
+2. Legendas em mono caixa-alta: longas demais (até cerca de 150 caracteres numa linha) e de baixo contraste. Limitar a cerca de 70 caracteres e subir para Texto reduzido.
+3. Aberturas: todas as doze em faixa escura geram ritmo de zebra. Escuro só nos capítulos centrais (Logo, Cor, Elementos gráficos, Modelos).
+4. Régua DOCUMENTO/EDIÇÃO/DATA no fim de cada seção: lê cartório. Fica na capa, na contracapa e nos modelos.
+5. Duas gramáticas de subseção (título à esquerda; título em largura total). Ficar com uma.
+6. Detalhes: cabeçalho e asteriscos da tabela de contraste; links que quebram sozinhos; índice com título em duas linhas; placa branca no diagrama de respiro; símbolo cinza na faixa de navegação, que lê como imagem quebrada; setas pequenas no celular; altura dos cartões de sistema no celular; microtexto do painel abaixo de 12 px.
+
+Achado do avaliador conferido no código e descartado: o espaçamento dos títulos grandes já está apertado (de -0,04 a -0,045 em).
+
+Questões de sistema repetidas pelos quatro avaliadores: par tipográfico de época; ícones de sistema que leem como rosto. Estão em "Apontado e mantido".
