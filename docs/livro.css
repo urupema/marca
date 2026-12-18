@@ -254,6 +254,8 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 .caso .rotulo i { width: 22px; height: 9px; border-radius: 9px; background: var(--campo-escuro); }
 .caso.nao .rotulo i { background: none; box-shadow: inset 0 0 0 1.5px var(--campo-escuro); }
 .caso h4 { font-size: 18px; line-height: 1.25; margin-bottom: 4px; }
+@media screen and (min-width: 721px) { .caso { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; align-content: start; } }
+@media (min-width: 1101px) { .contraste th[scope="row"] { white-space: nowrap; } }
 .caso p:last-child { font-size: 15px; line-height: 1.45; color: var(--reduzida); margin: 0; }
 .barra { display: inline-block; width: 57px; height: 24px; border-radius: 99px; background: var(--urucum); }
 .baixar-linha { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; margin: 0; padding-top: 14px; border-top: 1px solid var(--superficie); max-width: none; }
@@ -371,6 +373,7 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 .demo-ui .demo-l li { display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid var(--superficie); padding: 10px 0; }
 .demo-ui .demo-l li span:last-child { color: var(--reduzida); }
 .demo-ui .demo-b { margin-top: auto; display: flex; gap: 12px; justify-content: flex-end; flex-wrap: wrap; }
+@media (max-width: 420px) { .demo-ui .demo-b { flex-direction: column; } .demo-ui .demo-b span { justify-content: center; } }
 .demo-ui .demo-b span { font: 500 15px/1 var(--sis); padding: 14px 18px; border-radius: 4px; display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; }
 .demo-ui .b2 { box-shadow: inset 0 0 0 1px var(--filete-forte); }
 .demo-ui .b1 { background: var(--campo-escuro); color: var(--campo-claro); }
@@ -458,6 +461,7 @@ figure.mesa img { width: 100%; }
 .parc { display: inline-flex; align-items: center; gap: 12px; font: 600 16px/1.1 var(--sis); letter-spacing: -.01em; color: var(--reduzida); }
 .parc i { flex: none; width: 34px; height: 34px; background: var(--forte); }
 .parc.p-circulo i { border-radius: 50%; }
+.m-parcs { display: flex; flex-direction: column; gap: 12px; }
 .parc.p-hex i { clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
 .parc.p-anel i { background: none; box-shadow: inset 0 0 0 5px var(--forte); border-radius: 50%; }
 .parc.p-barra i { width: 44px; height: 18px; border-radius: 9px; }
@@ -520,6 +524,28 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .duas:has(> div > .apoios), .duas:has(> div > .contraste) { grid-template-columns: 1fr; }
   .sistemas li { flex-direction: column; align-items: flex-start; gap: 6px; }
   .sistemas li span { text-align: left; }
+  .abre { min-height: 0; }
+  .selo-grande dl { grid-template-columns: repeat(2, minmax(0,1fr)); row-gap: 12px; }
+  .selo-grande dd { white-space: normal; overflow-wrap: anywhere; }
+  .duas.tokens { grid-template-columns: 1fr; }
+  .tokens td:has(> .chip) { white-space: nowrap; }
+  .codigo { white-space: pre-wrap; overflow-wrap: break-word; }
+  .respiro > .palco { max-width: 640px; } .carimbo-par .papel { max-width: 480px; }
+  .baixar-linha span { flex-basis: 100%; margin: 0 0 4px; }
+  .antes-depois > div > :nth-child(1) { grid-column: 1 / -1; margin-bottom: 16px; }
+  .antes-depois > div > :nth-child(2) { grid-column: 1 / span 5; }
+  .antes-depois > div > :nth-child(3) { grid-column: 6 / -1; }
+  .antes-depois .ad-cab > :first-child { display: none; }
+  .ad-p p { max-width: 60ch; }
+}
+@media screen and (max-width: 900px) {
+  .proporcao .p-superficie span { display: none; }
+  .registro { grid-template-columns: repeat(2, minmax(0,1fr)); row-gap: 14px; }
+  .peca figcaption a { margin-left: 0; flex-basis: 100%; }
+  table.empilha thead { display: none; }
+  table.empilha tr { display: block; padding: 14px 0; border-bottom: 1px solid var(--filete); }
+  table.empilha td { display: block; border: 0; padding: 2px 0; width: auto !important; }
+  table.empilha td[data-r]::before { content: attr(data-r); display: block; font: 500 12px/1.4 var(--reg); letter-spacing: .06em; text-transform: uppercase; color: var(--sec); margin-top: 10px; }
 }
 @media (max-width: 720px) {
   body { font-size: 16px; }
@@ -569,7 +595,7 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .prancha.m40 svg { width: 100%; }
   .regras li:last-child:nth-child(odd) { padding-right: 0; }
   .registro dd i { display: none; } .registro dd span { display: block; }
-  footer.fim .registro div:last-child { grid-column: 1 / -1; }
+  footer.fim .registro div:nth-child(3) { grid-column: 1 / -1; }
   .selo-grande .selo-t { white-space: normal; font-size: 26px; } .selo-grande .selo-t i { display: none; } .selo-grande .selo-t span { display: block; }
   .peca.par .mesa { grid-template-columns: 1fr; row-gap: 12px; }
   .familia .alfabeto { font-size: 18px; } .familia .alfabeto.reg { font-size: 15px; }
@@ -587,7 +613,7 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   #s09-2 .grade-3 { grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: 12px; }
   #s09-2 .grade-3 figure:nth-child(-n+3) { grid-column: 1 / -1; }
   #s09-2 .grade-3 figcaption a { margin-right: 0; display: block; width: max-content; }
-  #s09-2 .grade-3 figure:nth-child(n+4) figcaption b { min-height: 2.6em; }
+  #s09-2 .grade-3 figcaption b { min-height: 2.6em; }
   .reais { grid-template-columns: 1fr; padding: 0 20px; }
   .reais figure { padding-top: 28px; }
   .hierarquia > div { display: block; }
@@ -604,10 +630,9 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .demo-malha { row-gap: 28px; }
   .demo-ui .demo-l li { flex-direction: column; gap: 0; }
   .peca .mesa { column-gap: 12px; }
-  .peca figcaption a { margin-left: 0; flex-basis: 100%; }
   .peca.cracha .mesa img { width: 60%; }
   .tokens td:first-child { white-space: normal; }
-  .codigo { padding: 16px 20px; font-size: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .codigo { padding: 16px 20px; font-size: 12px; white-space: pre-wrap; overflow-wrap: break-word; }
   .grafico svg text { font-size: 25px; }
   .m-inst { height: 92px; margin: -19px -19px -19px -20px; }
   .m-exec { border-left: 0; padding-left: 0; } .m-filete { margin: 0 14px; }
@@ -618,10 +643,6 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .tokens td, .tokens th { border: 0; padding: 0; } .tokens th:first-child { display: none; }
   .tokens td:first-child, .tokens td:last-child:nth-child(2) { grid-column: 1 / -1; width: auto; }
   .tokens td:first-child { padding-bottom: 4px; }
-  table.empilha thead { display: none; }
-  table.empilha tr { display: block; padding: 14px 0; border-bottom: 1px solid var(--filete); }
-  table.empilha td { display: block; border: 0; padding: 2px 0; width: auto !important; }
-  table.empilha td[data-r]::before { content: attr(data-r); display: block; font: 500 12px/1.4 var(--reg); letter-spacing: .06em; text-transform: uppercase; color: var(--sec); margin-top: 10px; }
   .apoios thead { display: none; }
   .apoios tr { display: grid; grid-template-columns: 1fr auto; border-bottom: 1px solid var(--filete); padding: 10px 0 12px; }
   .apoios td { border: 0; padding: 0; width: auto !important; }
@@ -682,6 +703,9 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .nota, .tabela-logo + *, figcaption { break-before: avoid; }
   .regras, .casos, .tabela-logo, .modos, .duas > div { break-inside: avoid; }
   .duas:has(> div > .apoios), .duas:has(> div > .contraste) { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .duas.tokens, .selo-grande dl { grid-template-columns: repeat(2, minmax(0,1fr)); } .selo-grande dl { grid-template-columns: repeat(4, minmax(0,1fr)); } .selo-grande dd { white-space: nowrap; }
+  .antes-depois > div > :nth-child(1) { grid-column: 1 / span 3; margin-bottom: 0; } .antes-depois > div > :nth-child(2) { grid-column: 4 / span 4; } .antes-depois > div > :nth-child(3) { grid-column: 8 / span 5; } .antes-depois .ad-cab > :first-child { display: block; }
+  .respiro > .palco, .carimbo-par .papel { max-width: none; }
   tbody tr:nth-last-child(-n+2) { break-before: avoid; } tbody tr:first-child { break-after: avoid; }
   li, tr, figure, .caso, .ficha, .tl-linha, .registro, .contexto div, .hierarquia > div, .antes-depois > div, .boilers > div, .familia, .quadro, .demo-ui, .demo-reg, .demo-malha, .grafico, .icones, .reais, .respiro, .carimbo-par, .mini, .tokens table, pre { break-inside: avoid; }
   /* o papel é branco: o cartão branco ganha um filete */

@@ -117,6 +117,8 @@ Dependências de realidade e de capacidade:
 - Tablet (até 1100 px): as tabelas de cores de apoio e de contraste empilham; a lista de sistemas põe o papel embaixo do nome.
 - Todas as larguras: os parágrafos de abertura das seções equilibram as linhas, sem viúva; a assinatura em 03.4 não é mais encaixotada; o código dentro de rótulos herda o corpo.
 - Impressão: as tabelas de apoio e de contraste ficam lado a lado, e a nota de contraste deixa de ocupar sozinha uma página.
+- Segunda rodada, a partir da leitura de um revisor isolado (sem contexto da sessão) sobre as capturas em 1440, 1024, 768 e 390: selo de 10 em duas colunas no tablet, sem colisão; tabelas de tokens empilhadas e bloco de código sem corte em 12.2; aberturas de seção sem vão morto no tablet; 08.2 com o princípio em cima e Não escreva | Escreva lado a lado; tabelas de nomes e mínimos empilhadas até 900 px; registro do rodapé em duas colunas até 900 px; link "Abrir o modelo" sempre em linha própria até 900 px; frase de links de download em linha própria; parceiros do Modo 1 empilhados depois de "em parceria com"; cartões de exemplo com títulos alinhados; linhas das tabelas de contraste alinhadas no computador; separador "·" nunca começa linha; botões da barra de decisão empilhados no celular.
+- Não aplicado do revisor: duas colunas para os cartões de 03.5 no celular (o símbolo fica pequeno demais para julgar o erro) e trocar ÍNDICE por ícone na faixa (a reticência no título basta).
 - O que fica, de propósito: o recorte do exemplo de uso errado em 03.5, o favicon em tamanho real em 03.3 e o alvo de toque dos links dentro do texto.
 
 ## Auditoria de publicação (18 dez 2026)
