@@ -2,18 +2,28 @@
 
 > Regras da marca do Instituto Urupema, instituição brasileira de pesquisa, infraestrutura computacional e formação em dados e IA, para assistentes que vão gerar peça, tela, código ou texto em nome dele. O guia completo em texto está em llms-full.txt; em caso de diferença, vale o guia em https://urupema.github.io/marca/
 
-Versão 3.6.0 · 18 dez 2026. Peças em português do Brasil. Frase da marca: "Refinar tecnologia em bem comum."
+Versão 3.7.0 · 19 dez 2026. Peças em português do Brasil. Frase da marca: "Refinar tecnologia em bem comum."
 
-Regras que valem em toda peça, em ordem de importância:
+As seis regras do guia, que valem em toda peça:
 
-1. Não invente número, parceiro, resultado, nome de pessoa ou depoimento do Instituto. Onde faltar um dado real, deixe o marcador visível `[DADO A CONFIRMAR: o que falta]`. Os valores dos modelos são ilustrativos.
-2. Use os arquivos de logo prontos: nunca redesenhe, gire, troque as cores, recorte ou repita o símbolo como textura. Para gráfica, os PDF em CMYK; valores de impressão e tamanhos mínimos em llms-full.txt.
-3. Dois campos: Campo escuro (#0B0C0E) abre capas, aberturas e telas de operação; Campo claro (#F2F3F4) ou branco carrega a leitura; Superfície (#E3E6E9) agrupa e separa.
-4. Urucum (#F2551C) uma vez por página, tela ou peça, no que pede ação ou decide; o centro do símbolo não conta. Texto em Urucum usa Urucum texto (#BE3F0B) sobre claro. Nada em Urucum sobre Superfície.
+1. Use os arquivos de logo prontos: nunca redesenhe, gire, troque as cores, recorte ou repita o símbolo como textura. Na tela e no papel comum, o logo fica em cor. Para gráfica, os PDF em CMYK; valores de impressão e tamanhos mínimos em llms-full.txt.
+2. Dois campos: Campo escuro (#0B0C0E) abre capas, aberturas e telas de operação; Campo claro (#F2F3F4) ou branco no miolo e no texto longo; Superfície (#E3E6E9) agrupa e separa.
+3. Urucum (#F2551C) em um elemento só por página, tela ou objeto: o que pede ação ou decide; o centro do símbolo não conta. O valor que importa ganha a barra em Urucum; o algarismo fica na cor do texto. Texto em Urucum usa Urucum texto (#BE3F0B) sobre claro. Nada em Urucum sobre Superfície.
+4. Malha de estado só com dado real: cada barra é uma unidade contável e a legenda diz quantas são. Sem dado, só o símbolo.
 5. Space Grotesk em títulos (peso 500) e texto (peso 400). JetBrains Mono só no que se pode conferir: rótulo, identificador, data, contagem, registro. Rótulo de campo de formulário é texto, em Space Grotesk. Sem serifa, sem itálico.
-6. Malha de estado só com dado real: cada barra é uma unidade contável e a legenda diz quantas são. Sem dado, só o símbolo.
-7. Documento, certificado, relatório e tela de evidência terminam em registro: o que é, versão, data, responsável, identificador.
-8. Prova antes de superlativo: fonte, número, versão ou responsável no lugar de adjetivo.
+6. Prove o que disser: fonte, número, versão ou responsável no lugar de superlativo. Não invente número, parceiro, resultado, nome de pessoa ou depoimento; onde faltar um dado real, deixe o marcador visível `[DADO A CONFIRMAR: o que falta]`, e os valores dos modelos são ilustrativos. Documento, certificado, relatório e tela de evidência terminam em registro: o que é, versão, data, responsável, identificador.
+
+### Valores para gerar sem abrir o guia
+
+- Variáveis CSS (tokens.css), use sempre pelo nome: `--papel-fundo`, `--papel-superficie`, `--papel-texto`, `--papel-texto-secundario`, `--papel-decisao` (a forma em Urucum), `--papel-decisao-texto`, `--papel-filete`, `--papel-filete-forte`, `--fonte-sistema`, `--fonte-registro`, `--color-state-ok`, `--color-state-warning`, `--color-state-failure`. Trocam sozinhas no tema escuro com a classe `escuro`. Claro / escuro: fundo #F2F3F4 / #0B0C0E; superfície #E3E6E9 / #14161A; texto #0B0C0E / #F2F3F4; filete #E3E6E9 / #262A30. `--fonte-sistema`: "Space Grotesk", Arial; `--fonte-registro`: "JetBrains Mono", "Courier New". Cantos de 4 px em botão, campo e superfície; barra com ponta redonda.
+- Apoio sobre claro: Texto reduzido #5A616A, Filete forte #7E858E (borda de campo e botão). Sobre escuro: Texto reduzido #9AA0A8, Filete forte #6B727B, Urucum texto #FF7A45 (só a partir de 16 px e peso 500).
+- Estados, só em produto e sempre com rótulo de texto, nunca em Urucum: correto #2F6B45, atenção #7A5A00, falha #B3303C sobre claro; #7FCB98, #D9B45A, #F08C9B sobre escuro.
+- Botão principal: fundo `--papel-texto`, texto `--papel-fundo`. Em Urucum só se nada mais na tela estiver em Urucum; o texto sobre Urucum é Campo escuro (#0B0C0E, 5,68 : 1) nos dois temas. Link secundário não conta.
+- Tema de tela: painel e monitoramento em Campo escuro; entrada, cadastro e consentimento num campo só, claro por padrão. Card e post: claro ou escuro.
+- Tamanhos: corpo 16–19 px, título 28–40 px, título de card e capa (exibição) 48–80 px, rótulo JetBrains Mono 11–13 px em caixa alta; título grande com pelo menos três vezes o corpo.
+- Logo na tela: o símbolo, dentro da assinatura, com 44 px de altura no mínimo; o arquivo já traz o respiro. Sobre Campo escuro, a versão negativa: `assinatura-horizontal-negativa.svg`. Sistemas (IdP, Chat, Forja): `idp-assinatura.svg` e `idp-assinatura-negativa.svg`, e o mesmo padrão para `chat-` e `forja-`.
+- Datas: por extenso no texto (20 de fevereiro de 2027); abreviadas, sem ponto, em registro, legenda de figura e tabela (20 fev 2027).
+- Card, convite, post e tela de entrada não levam registro. Rodapé de tela de entrada: nome do Instituto e links de privacidade e ajuda.
 
 ## Guia
 
@@ -24,7 +34,7 @@ Regras que valem em toda peça, em ordem de importância:
 
 - [Variáveis CSS](https://urupema.github.io/marca/cores/tokens.css): cores, fontes e papéis para tema claro e escuro
 - [Cores em JSON](https://urupema.github.io/marca/cores/tokens.json): formato de design tokens
-- [Estilo dos componentes](https://urupema.github.io/marca/modelos/componentes.css): tipografia por papel, registro, selo, malha de estado, barra de decisão, botões, estados
+- [Estilo dos componentes](https://urupema.github.io/marca/modelos/componentes.css): tipografia por função, registro, selo, malha de estado, barra de decisão, botões, estados
 - [Assinatura horizontal](https://urupema.github.io/marca/logo/assinatura-horizontal.svg): a padrão, sobre fundo claro
 - [Assinatura horizontal negativa](https://urupema.github.io/marca/logo/assinatura-horizontal-negativa.svg): sobre Campo escuro
 - [Símbolo](https://urupema.github.io/marca/logo/simbolo.svg): sozinho, quando o espaço é pequeno ou o nome já está na peça
@@ -32,7 +42,7 @@ Regras que valem em toda peça, em ordem de importância:
 - [Ícones de interface](https://urupema.github.io/marca/icones/baixar.svg): seis em SVG ([origem](https://urupema.github.io/marca/icones/origem.svg), [permissão](https://urupema.github.io/marca/icones/permissao.svg), [revogação](https://urupema.github.io/marca/icones/revogacao.svg), [evidência](https://urupema.github.io/marca/icones/evidencia.svg), [abrir fora](https://urupema.github.io/marca/icones/abrir-fora.svg)); o guia completo em texto traz o molde e as regras para desenhar outros
 - [Space Grotesk](https://urupema.github.io/marca/fontes/SpaceGrotesk-Variavel.woff2) e [JetBrains Mono](https://urupema.github.io/marca/fontes/JetBrainsMono-Variavel.woff2): fontes variáveis, licença SIL OFL
 
-## Optional
+## Modelos prontos
 
 - [Site institucional](https://urupema.github.io/marca/modelos/site-home.html): modelo em HTML
 - [Relatório técnico](https://urupema.github.io/marca/modelos/relatorio.html): modelo A4 em HTML

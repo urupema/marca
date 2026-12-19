@@ -2,9 +2,9 @@
 
 > Tudo o que um assistente precisa para gerar peça, tela, código ou texto em nome do Instituto Urupema, instituição brasileira de pesquisa, infraestrutura computacional e formação em dados e IA. Em caso de diferença, vale o guia ilustrado em https://urupema.github.io/marca/
 
-Versão 3.6.0 · 18 dez 2026. Peças em português do Brasil.
+Versão 3.7.0 · 19 dez 2026. Peças em português do Brasil.
 
-A marca deve ser lida como instituição de computação e IA, atual e confiável. Não pode parecer editora ou fundação cultural, SaaS ou fintech genérico, nem empresa de cibersegurança. O nome indígena (urupema é a peneira) informa o método, uma malha que decide o que passa, e nunca vira grafismo ou vocabulário pseudoindígena.
+A marca deve ser lida como instituição de computação e IA, atual e confiável. Não pode parecer editora ou fundação cultural, SaaS ou fintech genérico, nem empresa de cibersegurança. O nome indígena (urupema é a peneira) explica o método, uma malha que decide o que passa, e nunca vira grafismo ou vocabulário pseudoindígena.
 
 ## Antes de gerar
 
@@ -20,16 +20,16 @@ Responda nesta ordem:
 
 Quatro cores de marca:
 
-| Cor | Hex | Papel |
+| Cor | Hex | Função |
 |---|---|---|
 | Campo claro | #F2F3F4 | fundo de leitura em telas |
 | Superfície | #E3E6E9 | agrupa e separa; filetes |
 | Campo escuro | #0B0C0E | capas, aberturas, telas de operação; texto e símbolo sobre claro |
-| Urucum | #F2551C | a decisão, uma vez por peça |
+| Urucum | #F2551C | a decisão, uma vez por página, tela ou objeto |
 
 Cores de apoio:
 
-| Cor | Hex | Papel |
+| Cor | Hex | Função |
 |---|---|---|
 | Texto reduzido | #5A616A | texto secundário sobre Campo claro, Superfície e branco |
 | Urucum texto | #BE3F0B | texto em Urucum, só sobre Campo claro ou branco |
@@ -38,14 +38,14 @@ Cores de apoio:
 | Superfície escura | #14161A | superfície sobre Campo escuro |
 | Filete escuro | #262A30 | filetes sobre Campo escuro |
 | Texto reduzido sobre escuro | #9AA0A8 | texto secundário sobre Campo escuro |
-| Urucum texto sobre escuro | #FF7A45 | chamada ou estado sobre Campo escuro, só a partir de 16 px e peso 500 |
+| Urucum texto sobre escuro | #FF7A45 | chamada sobre Campo escuro, só a partir de 16 px e peso 500; estado usa as cores de estado |
 | Filete forte escuro | #6B727B | bordas de controles sobre Campo escuro |
 | Barra apagada | #CDD2D8 | unidade apagada da malha sobre claro |
 | Barra apagada sobre escuro | #2E3238 | unidade apagada da malha sobre escuro |
 
 Cores de estado, só em produto e operação e sempre com rótulo de texto; nunca em comunicação institucional:
 
-| Cor | Hex | Papel |
+| Cor | Hex | Função |
 |---|---|---|
 | Estado correto | #2F6B45 | sobre Campo claro e branco |
 | Estado de atenção | #7A5A00 | sobre Campo claro e branco |
@@ -56,8 +56,8 @@ Cores de estado, só em produto e operação e sempre com rótulo de texto; nunc
 
 Regras:
 
-- Urucum aparece uma vez por página, tela ou peça, além do centro do símbolo, num destes: chamada principal, botão, etapa atual, valor que importa, barra de decisão ou barra da malha. Título nunca é a decisão. Numerais, listas, títulos, fundos, ícones, links e séries secundárias de gráficos nunca são Urucum. Nunca Urucum como campo grande.
-- Nada em Urucum sobre Superfície (contraste insuficiente). Sobre Superfície, o texto é Campo escuro ou Texto reduzido.
+- Urucum em um elemento só por página impressa, tela ou objeto, além do centro do símbolo, num destes: chamada principal, botão, etapa atual, valor que importa, barra de decisão ou barra da malha. Título nunca é a decisão. Algarismos, listas, títulos, fundos, ícones, links e séries secundárias de gráficos nunca são Urucum: o valor que importa ganha a barra de decisão ou a barra do gráfico em Urucum, e o algarismo fica na cor do texto. Estado nunca é Urucum. Nunca Urucum como campo grande.
+- Nada em Urucum sobre Superfície, nem Urucum texto: é regra da marca, não só de contraste. Sobre Superfície, o texto é Campo escuro ou Texto reduzido, e as cores de estado valem; o Filete forte sobre Superfície fica abaixo de 3 : 1. Sobre Superfície escura valem Campo claro, Texto reduzido sobre escuro, Urucum texto sobre escuro, Filete forte escuro (bordas) e as cores de estado sobre escuro; Urucum não. O guia mostra a razão de contraste de cada par em 04.5.
 - Campo escuro vale para a peça ou a seção inteira, nunca para um cartão escuro solto.
 - No impresso, o miolo sai em papel branco; Campo claro é o fundo das telas.
 - Os neutros são frios; o único calor da marca é o Urucum.
@@ -79,12 +79,12 @@ Impressão, em CMYK (convertido do sRGB para PSO Coated v3, FOGRA51, e PSO Uncoa
 - Space Grotesk: títulos (peso 500) e texto corrido (peso 400), interface e o nome na assinatura.
 - JetBrains Mono: o que se pode conferir — rótulo, identificador, versão, data, hora, contagem, número de tabela, legenda de malha, registro. Nunca em título nem em texto corrido.
 - Sem serifa e sem itálico em nenhuma peça.
-- Onde as fontes da marca podem não carregar, como arquivos que terceiros editam e e-mails, declare Arial depois da Space Grotesk e Courier New depois da JetBrains Mono, com os mesmos papéis.
+- Onde as fontes da marca podem não carregar, como arquivos que terceiros editam e e-mails, declare Arial depois da Space Grotesk e Courier New depois da JetBrains Mono, com as mesmas funções.
 - Em telas de produto, o rótulo de um campo de formulário é texto que se lê para agir: Space Grotesk, caixa normal. A JetBrains Mono fica no metadado da tela: estado, identificador, registro, código.
 - Um salto de escala por peça: o título grande tem pelo menos três vezes o tamanho do texto; o resto em dois ou três tamanhos.
 - Títulos grandes com quebra de linha pelo sentido, sem palavra sozinha na última linha, alinhados à esquerda. Nada centralizado por hábito.
 
-| Papel | Especificação |
+| Função | Especificação |
 |---|---|
 | Monumental | Space Grotesk, 96–200 px ou 60–120 pt, peso 500, entrelinha 0,92, espaçamento −0,04 em; uma por peça, em capas e aberturas |
 | Exibição | Space Grotesk, 48–80 px, peso 500, entrelinha 1,0, espaçamento −0,03 em |
@@ -109,18 +109,18 @@ Escolha o arquivo pelo fundo:
 
 Ícones: [favicon](https://urupema.github.io/marca/logo/favicon.svg), [favicon 32](https://urupema.github.io/marca/logo/favicon-32.svg), [favicon 16](https://urupema.github.io/marca/logo/favicon-16.svg), [ícone de aplicativo](https://urupema.github.io/marca/logo/instituto-icone.svg), [avatar](https://urupema.github.io/marca/logo/avatar.svg).
 
-- Sobre Superfície, prefira a versão em uma cor.
-- Tamanho mínimo na tela: assinatura horizontal com o símbolo em 44 px de altura (164 px de largura); assinatura vertical com o símbolo em 44 px (108 px de largura); símbolo sozinho em 20 px, e de 16 a 20 px só com os arquivos de favicon. No papel: símbolo com 8,5 mm dentro da assinatura (horizontal com 32 mm de largura, vertical com 21 mm); símbolo sozinho em 6 mm; em relevo seco, serigrafia ou bordado, símbolo com 12 mm. Abaixo do mínimo da assinatura, use só o símbolo.
-- Respiro: um terço do lado do símbolo, em toda a volta; a borda do arquivo já é esse limite. Pode crescer em capas e fachadas, nunca diminuir. O respiro é a medida do logo e não se confunde com a célula da grade da página.
+- Sobre Superfície, prefira a versão em uma cor. Na tela e no papel comum, o logo fica em cor mesmo quando a peça já tem sua decisão em Urucum: o centro do símbolo não conta.
+- Tamanho mínimo na tela: assinatura horizontal com o símbolo em 44 px de altura (desenho com 164 px de largura; o arquivo, que traz o respiro, com 194 px); assinatura vertical com o símbolo em 44 px (desenho com 108 px; arquivo com 137 px); símbolo sozinho em 20 px, e de 16 a 20 px só com os arquivos de favicon. No papel: símbolo com 8,5 mm dentro da assinatura (horizontal: desenho com 32 mm, arquivo com 38 mm; vertical: desenho com 21 mm, arquivo com 27 mm); símbolo sozinho em 6 mm; em relevo seco, serigrafia ou bordado, símbolo com 12 mm. Abaixo do mínimo da assinatura, use só o símbolo.
+- Respiro: um terço do lado do símbolo, em toda a volta; a borda do arquivo da assinatura já é esse limite, e o arquivo do símbolo sozinho não o traz: deixe um terço do lado livre em volta. Pode crescer em capas e fachadas, nunca diminuir. O respiro é a medida do logo e não se confunde com a célula da grade da página.
 - Não acrescente frase, setor ou área à assinatura. Descritor, quando a peça pedir, vai como texto fora dela: "Pesquisa, infraestrutura e formação em dados, IA e computação."
-- Nunca redesenhe, gire, espelhe, espace, reordene ou recorte as barras, nem troque as cores delas; não ponha letras dentro do símbolo; não repita o símbolo como textura nem o amplie como fundo. O único recorte da malha é o ícone de sistema, que vem pronto no arquivo.
+- Nunca redesenhe, gire, espelhe, espace, reordene ou recorte as barras, nem troque as cores delas; não ponha letras dentro do símbolo; não repita o símbolo como textura nem o amplie como fundo. O único recorte da malha é o ícone de sistema, que vem pronto no arquivo. Sistema sem barra atribuída aparece só com o nome em texto, sem ícone, até o responsável pela marca atribuir a barra.
 - Para gráfica, use os PDF vetoriais em CMYK: [assinatura horizontal](https://urupema.github.io/marca/logo/impressao/assinatura-horizontal-cmyk.pdf), [horizontal negativa](https://urupema.github.io/marca/logo/impressao/assinatura-horizontal-negativa-cmyk.pdf), [vertical](https://urupema.github.io/marca/logo/impressao/assinatura-vertical-cmyk.pdf), [vertical negativa](https://urupema.github.io/marca/logo/impressao/assinatura-vertical-negativa-cmyk.pdf), [símbolo](https://urupema.github.io/marca/logo/impressao/simbolo-cmyk.pdf), [símbolo negativo](https://urupema.github.io/marca/logo/impressao/simbolo-negativa-cmyk.pdf), [horizontal em preto](https://urupema.github.io/marca/logo/impressao/assinatura-horizontal-preto.pdf) e [símbolo em preto](https://urupema.github.io/marca/logo/impressao/simbolo-preto.pdf). Neles o Campo escuro sai em preto puro (K100).
 
 ## Malha de estado
 
-O elemento que torna uma superfície do Instituto sem precisar do logo. É a malha do símbolo continuada: cada barra é uma unidade real (um acelerador, um nó, uma execução, uma semana, dez horas de formação).
+Identifica uma superfície do Instituto sem o logo. É a malha do símbolo estendida a dados: cada barra é uma unidade real (um acelerador, um nó, uma execução, uma semana, dez horas de formação).
 
-- Sem dado real, sem malha. Nunca enfeite, fundo ou textura.
+- Sem dado real, sem malha.
 - Sempre inteira: nunca cortada pela borda, inclinada, sobreposta por texto ou repetida para preencher espaço.
 - Sempre com legenda logo abaixo, em JetBrains Mono caixa alta: o que é uma barra, quantas são e quantas estão acesas. Quem lê confere contando.
 - Três estados: acesa, na cor do texto do campo; apagada, em Barra apagada; decisão, em Urucum, no máximo uma — e então nada mais na peça usa Urucum.
@@ -149,7 +149,7 @@ Exemplo, 2 × 2, três acesas e uma em decisão, para usar com componentes.css:
 
 - Grade e célula: a largura útil se divide em 3, 6 ou 12 colunas; margem mínima de uma célula da página: um quinze avos da largura em tela e slide (96 px em 1440, 128 px em 1920) e 18 mm no A4; em card e crachá, pelo menos meia célula. A célula é a unidade da grade; o respiro do logo é outra medida. O título fica na coluna da esquerda ou no terço de cima.
 - Formatos fixos têm margem própria: card para redes 1200 × 630 com margem de 64 px em cima, 72 px dos lados e 56 px embaixo; slide 16:9 e crachá seguem os modelos prontos. A frase da marca é opcional em card e slide.
-- Barra de decisão: a barra do centro do símbolo levada para a página (proporção 2,4 : 1, pontas redondas), em Urucum, marcando a única decisão: chamada principal, etapa atual, valor que importa. Filetes longos são Campo escuro ou Superfície, nunca Urucum.
+- Barra de decisão: a barra do centro do símbolo usada na página (proporção 2,4 : 1, pontas redondas), em Urucum, marcando a única decisão: chamada principal, etapa atual, valor que importa. Filetes longos são Campo escuro ou Superfície, nunca Urucum.
 - Registro: toda peça oficial termina com o que é, versão, data, responsável e identificador, sobre um filete; rótulos e valores em JetBrains Mono. Registro sem dado real não se imprime. Peça de divulgação, como card e convite, não leva registro.
 - Selo de verificação: diz o que foi verificado. Só aparece com quem verificou, quando, em qual versão, sob qual regra e com qual evidência; no impresso leva o identificador consultável, na tela leva ao registro da evidência. Nunca acompanhado de logotipos comerciais.
 - Carimbo institucional: só no papel, carimbado ou em relevo seco sobre documento assinado à mão, em uma cor, com diâmetro mínimo de 40 mm. Nunca em PDF, tela ou certificado digital.
@@ -188,7 +188,7 @@ Carregue `https://urupema.github.io/marca/cores/tokens.css` (e `https://urupema.
 - Ícones: seis prontos e um método para desenhar outros; ver "Ícones de interface" abaixo.
 - Gráficos: em Campo escuro e tons de Superfície, com uma única série ou valor em Urucum; toda figura com fonte, versão do dado e data no rodapé.
 - Diagramas de dados: trilha entre entidades com nome, com direção e data; nunca rede de pontos sem rótulo.
-- Movimento: barras entram por eixos retos e travam na malha, sem elasticidade; o Urucum entra por último; 160–280 ms em interações. Com movimento reduzido, o estado final aparece de uma vez.
+- Movimento: barras entram em linha reta e param na posição da malha, sem elasticidade; o Urucum entra por último; 160–280 ms em interações. Com movimento reduzido, o estado final aparece de uma vez.
 
 ## Ícones de interface
 
@@ -225,13 +225,13 @@ Para desenhar um ícone que não está na lista, parta deste molde e mude só o 
 ## Imagem
 
 - Fotografia de trabalho real: laboratório, sala de máquinas, campo, pesquisa e sala de aula; mãos, ferramentas e telas antes de retrato posado.
-- Pessoas pesquisando, construindo, estudando e trabalhando, sem olhar para a câmera; ninguém retratado como beneficiário.
+- Pessoas pesquisando, construindo, estudando e trabalhando, sem olhar para a câmera.
 - Cor natural e luz do lugar, sem filtro nem duotom de marca.
-- Relatório de resultado, prestação de contas e imprensa usam só registro real do projeto, da pessoa ou do lugar de que falam. Não gere imagem que se passe por registro real do Instituto.
+- Relatório de resultado, prestação de contas e imprensa usam só foto do próprio projeto, da pessoa ou do lugar de que falam. Não gere imagem que se passe por registro real do Instituto.
 
 ## Texto
 
-Voz sóbria, precisa e pública: diz quem decide, o que circula, onde roda, sob quais condições e que prova fica.
+Diga quem decide, o que circula, onde roda, sob quais condições e que prova fica.
 
 - Frase da marca, em qualquer peça institucional: "Refinar tecnologia em bem comum." Não entra no desenho da assinatura.
 - Frase de prova, só onde a peça mostra governança, evidência, origem ou verificação reais: "O que passa, passa com prova."
@@ -242,7 +242,7 @@ Cinco princípios, com exemplo:
 |---|---|---|
 | Prova antes de superlativo: se dá para mostrar fonte, versão, número, responsável ou condição, mostre; senão, reduza | Somos referência em soluções de IA de ponta. | Três secretarias analisaram dados de saúde juntas por doze semanas; nenhuma linha saiu de casa. |
 | Concreto antes de abstração: o que circula, onde roda, quem decide e o que muda | Impulsionamos a transformação digital do setor público. | Instalamos um nó em cada secretaria; a consulta vai até o dado e só o agregado autorizado volta. |
-| Brasileiro sem folclore: português claro e contemporâneo | Inspirados na sabedoria ancestral da peneira indígena. | Urupema é a peneira: uma malha que decide o que passa. É o nosso método. |
+| Brasileiro sem folclore: português corrente | Inspirados na sabedoria ancestral da peneira indígena. | Urupema é a peneira: uma malha que decide o que passa. É o nosso método. |
 | Acesso sem paternalismo: capacidade, trabalho, autonomia e parceria | Democratizamos a tecnologia para os menos favorecidos. | Formação de dez meses com projeto real e entrevistas marcadas, com prioridade para quem está fora do mercado. |
 | Promessa com mecanismo: soberano, verificado, auditável e seguro só com o mecanismo nomeado na mesma peça | Plataforma 100% segura e soberana. | Cada autorização é explícita, tem validade e pode ser revogada; toda execução deixa registro assinado. |
 
@@ -275,7 +275,7 @@ Como se escreve o que se repete:
 - Cores e elementos: inicial maiúscula no nome da cor (Campo escuro, Urucum); elementos em minúsculas no meio da frase (a malha de estado, o registro).
 - Datas: por extenso no texto (30 de setembro de 2026); abreviadas e sem ponto em registro, legenda e tabela (30 set 2026).
 - Números: vírgula decimal e ponto de milhar (99,94%; 1.240). Contagem como parte de um todo (46 de 64).
-- Identificadores: na fonte de registro, como o sistema os emite, sem traduzir nem abreviar (IU-RT-2026-007; ev.forja/FJ-2048).
+- Identificadores: em JetBrains Mono, como o sistema os emite, sem traduzir nem abreviar (IU-RT-2026-007; ev.forja/FJ-2048).
 - Legenda de malha: total e unidade · quantas acesas · o que é a barra em Urucum (64 aceleradores · 46 em uso · 1 reserva aguardando decisão).
 
 ## Produtos e parceiros
@@ -284,7 +284,7 @@ Como se escreve o que se repete:
 |---|---|---|
 | Instituto | Instituto Urupema | a assinatura do Instituto; o símbolo é só dele |
 | Serviço da casa | nome descritivo + Urupema (IdP Urupema, Chat Urupema) | assinatura horizontal do Instituto, filete e nome do serviço |
-| Produto endossado | nome próprio (Forja) | nome sobre a linha "um produto do Instituto Urupema", em texto, sem símbolo |
+| Produto endossado | nome próprio (Forja) | nome sobre a linha "um produto do Instituto Urupema", em texto, sem o símbolo do Instituto; o produto usa o próprio ícone |
 | Programa (de pesquisa, educação ou impacto; ex.: Trilha de engenharia de dados do Instituto Urupema) | nome descritivo + "do Instituto Urupema" | sem assinatura própria; nome próprio só com público externo recorrente e horizonte de vários anos |
 | Componente técnico | sem nome público; descrito pela função | — |
 
@@ -325,7 +325,7 @@ Uniforme técnico, camiseta, camisa, blusa, garrafa, caneca, caderno, sacola. O 
 - Estampa em duas tintas: versão em cor. Sobre preto ou cinza-carvão, a versão para fundo escuro; sobre cru ou branco, a versão padrão. Em tecido de outra cor, a versão em uma cor.
 - Onde a assinatura não cabe (etiqueta, zíper, tampa), só o símbolo.
 - A frase da marca pode entrar grande nas costas da camiseta ou na capa do caderno: em Space Grotesk, na cor do texto, inteira e com o ponto. O logo continua pequeno.
-- Urucum uma vez por peça, além do centro do símbolo, no que marca: no caderno, a fita marcadora. Elástico, costura e borda em preto ou cru.
+- Urucum uma vez por objeto, além do centro do símbolo, no que marca: no caderno, a fita marcadora. Elástico, costura e borda em preto ou cru.
 - Caderno: a capa pode levar o registro como campos de preencher (Projeto, Início, Caderno nº, Responsável), com a assinatura no canto inferior; o miolo, linha de registro no alto e pontos.
 - Sem malha de estado: brinde e roupa não têm dado para contar.
 - Ao gerar imagem de uma peça, dê o arquivo do logo como referência e confira o desenho ampliado: nove barras, só a do centro em Urucum, INSTITUTO e urupema legíveis. Se o desenho sair diferente, a imagem não serve.
