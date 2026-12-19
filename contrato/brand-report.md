@@ -62,7 +62,7 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
 | Parceria, coassinatura | protótipo testado | marcas de parceiros são substitutas neutras |
 | Selo de verificação | protótipo testado | |
 | Card, crachá, assinatura de e-mail, favicon, avatar | protótipo testado | crachá não produzido como objeto; telefone da assinatura é de enchimento |
-| Vestuário e objetos (doze peças de vestuário, três vistas de caderno, garrafa, caneca, sacola) | conceito | imagens geradas no FLUX com o arquivo do logo como referência; nenhuma peça produzida |
+| Vestuário e objetos (doze peças de vestuário, três vistas de caderno, garrafa, caneca, sacola) | conceito | imagens geradas no FLUX com o arquivo do logo como referência; nenhuma peça produzida; as seis regras de 11.4 ratificadas pelo dono em 18 dez 2026 |
 | IdP (login, e-mail, documentação) | aplicado em produção | urupema/idp#63 mesclado; e2e e axe passaram |
 
 ## Pendências
@@ -79,7 +79,6 @@ Bloqueiam a publicação como final; só o dono resolve:
 
 Decisões do dono que não bloqueiam:
 
-- **Ratificar três regras de 11.4** que são extensão do estúdio: tecido de outra cor leva a versão em uma cor; a frase da marca como estampa grande; a fita marcadora como o lugar do Urucum no caderno.
 - **Escolher entre regras que se contradizem** (proposta pronta, não aplicada porque cada uma pede escolha): seis regras de cor no guia e oito no `llms.txt`; numeral nunca em Urucum contra "valor que importa"; estado em Urucum (04.3 contra 04.4); Urucum uma vez por página, por peça ou por composição; logo em cor ou em uma cor quando a malha já usa Urucum; produto endossado "sem símbolo" contra o ícone da Forja; o "não" da tabela 04.5 é regra de marca, e hoje proíbe pares que passam no contraste; largura mínima medida na tinta ou no arquivo com respiro.
 - **Números públicos reais** (aceleradores, nós, parceiros, execuções). Até lá, malha com número de exemplo não vai para peça pública.
 - **Apresentação institucional em inglês.**
