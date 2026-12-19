@@ -59,6 +59,7 @@ Regras:
 - Urucum em um elemento só por página impressa, tela ou objeto, além do centro do símbolo (num documento, cada página conta sozinha, mesmo aberta em página dupla), num destes: chamada principal, botão, etapa atual, valor que importa, barra de decisão ou barra da malha. Título nunca é a decisão. Algarismos, listas, títulos, fundos, ícones, links e séries secundárias de gráficos nunca são Urucum: o valor que importa ganha a barra de decisão ou a barra do gráfico em Urucum, e o algarismo fica na cor do texto. Estado nunca é Urucum. Nunca Urucum como campo grande.
 - Nada em Urucum sobre Superfície, nem Urucum texto: é regra da marca, não só de contraste. Sobre Superfície, o texto é Campo escuro ou Texto reduzido, e as cores de estado valem; o Filete forte sobre Superfície fica abaixo de 3 : 1. Sobre Superfície escura valem Campo claro, Texto reduzido sobre escuro, Urucum texto sobre escuro, Filete forte escuro (bordas) e as cores de estado sobre escuro; Urucum não. O guia mostra a razão de contraste de cada par em 04.5.
 - Campo escuro vale para a peça ou a seção inteira, nunca para um cartão escuro solto.
+- Proporção de referência no conjunto das peças: Campo escuro 37%, Campo claro 46%, Superfície 14%, Urucum 3%.
 - No impresso, o miolo sai em papel branco; Campo claro é o fundo das telas.
 - Os neutros são frios; o único calor da marca é o Urucum.
 
@@ -151,7 +152,7 @@ Exemplo, 2 × 2, três acesas e uma em decisão, para usar com componentes.css:
 - Formatos fixos têm margem própria: card para redes 1200 × 630 com margem de 64 px em cima, 72 px dos lados e 56 px embaixo; slide 16:9 e crachá seguem os modelos prontos. A frase da marca é opcional em card e slide.
 - Barra de decisão: a barra do centro do símbolo usada na página (proporção 81 por 34, pontas redondas), em Urucum, marcando a única decisão: chamada principal, etapa atual, valor que importa. Filetes longos são Campo escuro ou Superfície, nunca Urucum.
 - Registro: toda peça oficial termina com o que é, versão, data, responsável e identificador, sobre um filete; rótulos e valores em JetBrains Mono. Registro só com dado real: campo sem dado leva o marcador `[DADO A CONFIRMAR: ...]`, e a peça só sai como oficial sem marcador. Peça de divulgação, como card e convite, não leva registro.
-- Selo de verificação: diz o que foi verificado. Só aparece com quem verificou, quando, em qual versão, sob qual regra e com qual evidência; no impresso leva o identificador consultável, na tela leva ao registro da evidência. Nunca acompanhado de logotipos comerciais.
+- Selo de verificação: diz o que foi verificado. Só aparece com quem verificou, quando, sob qual regra e em qual versão dela, e com qual evidência; no impresso leva o identificador consultável, na tela leva ao registro da evidência. Nunca acompanhado de logotipos comerciais.
 - Carimbo institucional: só no papel, carimbado ou em relevo seco sobre documento assinado à mão, em uma cor, com diâmetro mínimo de 40 mm. Nunca em PDF, tela ou certificado digital.
 
 Registro em HTML, com componentes.css:
@@ -175,7 +176,7 @@ Carregue `https://urupema.github.io/marca/cores/tokens.css` (e `https://urupema.
 | `--papel-superficie` | superfície que agrupa |
 | `--papel-texto` | texto e símbolo; barra acesa |
 | `--papel-texto-secundario` | texto de apoio e rótulos |
-| `--papel-decisao` | a única forma em Urucum |
+| `--papel-decisao` | a forma em Urucum que marca a decisão |
 | `--papel-decisao-texto` | o único texto em Urucum |
 | `--papel-filete` / `--papel-filete-forte` | divisão / borda de controle |
 | `--papel-apagada` | barra apagada da malha |
@@ -213,7 +214,7 @@ Para desenhar um ícone que não está na lista, parta deste molde e mude só o 
 - Só barras soltas: cada barra é um subcaminho próprio (`M` seguido de um único `h`, `v` ou `l`; as formas absolutas `H`, `V`, `L` também valem). Barras não se cruzam nem se tocam: nada de X, T ou L fechados. Sem `fill`, sem curva (`c`, `q`, `a`), sem `rect`, `circle` ou `polyline`, sem canto: onde haveria um canto, duas barras e um vão.
 - Três direções: horizontal, vertical ou 45° (em `l`, os dois números têm o mesmo módulo).
 - De duas a quatro barras, nenhuma com menos de 3 px medidos ao longo da barra.
-- Ponta de seta: duas barras a 45°, cada uma com 3 px de projeção por eixo, abertas na ponta e afastadas da haste (como em Origem e Baixar).
+- Ponta de seta: duas barras a 45° da haste, cada uma com 3 px de projeção por eixo, abertas na ponta e afastadas da haste (como em Origem e Baixar).
 - Vão livre de 1 px ou mais entre barras: os eixos de duas barras ficam a 3 px ou mais um do outro no ponto mais próximo.
 - Desenhe o gesto, não o objeto: seta, marca, corte, linha de registro. Sem folha, caixa ou cadeado; cadeado nunca representa soberania sozinho.
 - Se o sentido não se desenha com até quatro barras retas (o que pede círculo, por exemplo), não force: use só o rótulo de texto.
