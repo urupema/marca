@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 5,
-    "version": "3.7.0",
+    "version": "3.8.0",
     "brand_name": "Instituto Urupema",
     "tier": "full",
     "touchpoints": [
@@ -639,7 +639,7 @@
         "The decision bar has the proportion of the symbol's bar (2.4 : 1, rounded ends) and marks the piece's single decision: main call to action, current step, value that matters or destination section. Long rules are Campo escuro or Superfície, never Urucum.",
         "Controlled asymmetry: the heading takes the left column or the upper third; nothing is centred by habit.",
         "Official pieces end in the record: labels in JetBrains Mono uppercase and values in JetBrains Mono, over a rule.",
-        "Themes in product: operation screens (dashboards, monitoring) open in Campo escuro; documentation and long reading offer both themes and follow the system preference; a short decision flow (sign-in, sign-up, consent) keeps one field from start to end.",
+        "Themes in product: operation screens (dashboards, monitoring) open in Campo escuro; product documentation offers both themes and follows the system preference, and every other long reading stays on Campo claro; a short decision flow (sign-in, sign-up, consent) keeps one field from start to end.",
         "Apparel and objects carry one logo, small, at the margin; the material is the rest. Print in two inks uses the colour version for its ground and any other fabric colour takes the one-colour version; embroidery is one colour. The tagline may run large (garment back, notebook cover) in Space Grotesk, whole and with its full stop, while the logo stays small. Urucum appears once per object beyond the symbol's centre, on what marks (on the notebook, the ribbon); trims stay black or raw. No malha de estado on garments. Ratified by the owner on 18 Dec 2026."
       ]
     },
@@ -733,8 +733,56 @@
   },
   "governance": {
     "source_of_truth": "This repository: the brand book and its files in docs/ (published by GitHub Pages) and this contract. The book is hand-edited HTML and CSS (docs/index.html, docs/livro.css); its Portuguese wording changes together with this contract. In the book the thesis is called “a ideia” and the tagline “frase da marca”. docs/llms.txt and docs/llms-full.txt restate the book for AI assistants; ferramentas/checar_llms.py fails when their version, colours, banned words or links drift from this contract, tokens.json and the book.",
-    "owner": "Brand owner appointed by the Institute's leadership; approves new applications and exceptions.",
+    "owner": "Ennio P. Lopes, brand owner appointed by the Institute's leadership; approves new applications and exceptions.",
     "change": "Proposal, test in a real application, owner approval and new version: a file fix changes the third number; a new rule or file, the second; thesis, tagline, symbol, base palette, type families or architecture, the first, with leadership approval.",
     "exceptions": "An exception is requested in writing, applies to one piece and is recorded; the same exception requested three times becomes a change proposal."
+  },
+  "book": {
+    "readers": [
+      {
+        "role": "brand owner",
+        "language": "pt-BR",
+        "tasks": [
+          "approve a new application before it is produced",
+          "answer an exception request for one piece",
+          "decide whether a new system receives a name and a bar"
+        ]
+      },
+      {
+        "role": "designer",
+        "language": "pt-BR",
+        "tasks": [
+          "lay out a poster or social post from the grid and the logo files",
+          "prepare a logo file for a print shop on coated or uncoated paper",
+          "specify embroidery or engraving for a garment or object"
+        ]
+      },
+      {
+        "role": "developer",
+        "language": "pt-BR",
+        "tasks": [
+          "build a product screen with the tokens and components",
+          "build a product documentation page with both themes",
+          "set the icons and signature of a system"
+        ]
+      },
+      {
+        "role": "writer",
+        "language": "pt-BR",
+        "tasks": [
+          "write a public call or institutional text in the brand voice",
+          "write a product message for an error or a maintenance notice",
+          "close an official document with its record"
+        ]
+      },
+      {
+        "role": "AI assistant",
+        "language": "pt-BR",
+        "tasks": [
+          "generate a card, screen or component from llms.txt alone",
+          "generate institutional copy without inventing a fact"
+        ]
+      }
+    ]
   }
 }
