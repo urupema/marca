@@ -246,7 +246,7 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 .regras li code, .regras li a { color: var(--texto); }
 .regras li:last-child:nth-child(odd) { grid-column: 1 / -1; padding-right: calc(50% + 36px); }
 .bloco.cheio .b-corpo > .regras, .bloco.cheio .b-corpo > .nota, .bloco.cheio .b-corpo > .casos { margin-left: calc(25% + 6px); }
-.bloco.cheio .b-corpo > .duas + .nota, .bloco.cheio .b-corpo > table + .nota { margin-left: 0; }
+.bloco.cheio .b-corpo > .duas + .nota, .bloco.cheio .b-corpo > table + .nota, .bloco.cheio .b-corpo > table + .nota + .nota { margin-left: 0; }
 .bloco.cheio .b-corpo > .duas + .nota { max-width: min(72ch, calc(50% - 16px)); }
 
 /* certo e errado: o rótulo fica fora do exemplo */

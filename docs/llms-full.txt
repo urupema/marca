@@ -56,7 +56,7 @@ Cores de estado, só em produto e operação e sempre com rótulo de texto; nunc
 
 Regras:
 
-- Urucum em um elemento só por página impressa, tela ou objeto, além do centro do símbolo, num destes: chamada principal, botão, etapa atual, valor que importa, barra de decisão ou barra da malha. Título nunca é a decisão. Algarismos, listas, títulos, fundos, ícones, links e séries secundárias de gráficos nunca são Urucum: o valor que importa ganha a barra de decisão ou a barra do gráfico em Urucum, e o algarismo fica na cor do texto. Estado nunca é Urucum. Nunca Urucum como campo grande.
+- Urucum em um elemento só por página impressa, tela ou objeto, além do centro do símbolo (num documento, cada página conta sozinha, mesmo aberta em página dupla), num destes: chamada principal, botão, etapa atual, valor que importa, barra de decisão ou barra da malha. Título nunca é a decisão. Algarismos, listas, títulos, fundos, ícones, links e séries secundárias de gráficos nunca são Urucum: o valor que importa ganha a barra de decisão ou a barra do gráfico em Urucum, e o algarismo fica na cor do texto. Estado nunca é Urucum. Nunca Urucum como campo grande.
 - Nada em Urucum sobre Superfície, nem Urucum texto: é regra da marca, não só de contraste. Sobre Superfície, o texto é Campo escuro ou Texto reduzido, e as cores de estado valem; o Filete forte sobre Superfície fica abaixo de 3 : 1. Sobre Superfície escura valem Campo claro, Texto reduzido sobre escuro, Urucum texto sobre escuro, Filete forte escuro (bordas) e as cores de estado sobre escuro; Urucum não. O guia mostra a razão de contraste de cada par em 04.5.
 - Campo escuro vale para a peça ou a seção inteira, nunca para um cartão escuro solto.
 - No impresso, o miolo sai em papel branco; Campo claro é o fundo das telas.
@@ -72,7 +72,7 @@ Impressão, em CMYK (convertido do sRGB para PSO Coated v3, FOGRA51, e PSO Uncoa
 | Superfície | C12 M7 Y6 K0 | C10 M5 Y4 K0 |
 
 - Texto, filetes e o logo na cor Campo escuro saem só em preto (K100); o CMYK composto é para fundo chapado, como capa e abertura. Todo fundo que chega à borda do papel leva sangria de 3 mm.
-- Em papel offset a quadricromia não alcança o Urucum: ali ele vai só no miolo. Peça em que o Urucum decide, como capa e convite, sai em couché. Não há tinta especial definida, então não cite um número de catálogo.
+- Em papel offset a quadricromia não alcança o Urucum: ali ele vai só no miolo. Peça em que o Urucum decide, como capa e convite, sai em couché. Não há tinta especial definida, então não cite um número de catálogo. Fora do papel (tecido, objeto, fachada), a cor do Urucum se aprova com amostra física, junto ao responsável pela marca.
 
 ## Tipografia
 
@@ -266,11 +266,11 @@ Vocabulário:
 
 Apresentação curta, pronta para copiar: "O Instituto Urupema refina tecnologia em bem comum: pesquisa, infraestrutura e formação para que dados, computação e conhecimento circulem com critério, soberania e prova."
 
-Apresentação média: "O Instituto Urupema é uma instituição brasileira de pesquisa, desenvolvimento e inovação em dados, inteligência artificial e infraestrutura computacional. Desenvolve plataformas para que instituições cooperem com dados sem perder controle sobre eles, opera infraestrutura computacional própria para parceiros e projetos sociais, forma pessoas em tecnologia com compromisso de conexão com trabalho e transfere conhecimento a organizações públicas e privadas."
+Apresentação média: "O Instituto Urupema é uma instituição brasileira de pesquisa, desenvolvimento e inovação em dados, inteligência artificial e infraestrutura computacional. Desenvolve plataformas para que instituições cooperem com dados sem perder controle sobre eles, opera infraestrutura computacional própria para parceiros e projetos sociais, forma pessoas em tecnologia com compromisso de conexão com trabalho, presta serviços tecnológicos de pesquisa e desenvolvimento e transfere conhecimento a organizações públicas e privadas."
 
 Como se escreve o que se repete:
 
-- Nome: Instituto Urupema na primeira menção; depois, o Instituto. Em minúsculas só dentro do logo. Sem sigla.
+- Nome: Instituto Urupema na primeira menção; depois, o Instituto. Em minúsculas só dentro do logo. Sem sigla no texto; o identificador fica como o sistema o emite.
 - Títulos: maiúscula só na primeira palavra e em nomes próprios. Sem ponto final; as duas frases da marca são a exceção.
 - Cores e elementos: inicial maiúscula no nome da cor (Campo escuro, Urucum); elementos em minúsculas no meio da frase (a malha de estado, o registro).
 - Datas: por extenso no texto (30 de setembro de 2026); abreviadas e sem ponto em registro, legenda e tabela (30 set 2026).
@@ -321,8 +321,8 @@ Abra, troque o texto e imprima ou salve em PDF; os números são ilustrativos.
 Uniforme técnico, camiseta, camisa, blusa, garrafa, caneca, caderno, sacola. O guia mostra dezoito aplicações em 11.4; são imagens geradas, nenhuma peça foi produzida.
 
 - Um logo por peça, pequeno, na margem: peito esquerdo, alto das costas ou canto inferior. Nunca repetido como estampa.
-- Bordado e gravação: versão em uma cor, com o símbolo em 12 mm ou mais.
-- Estampa em duas tintas: versão em cor. Sobre preto ou cinza-carvão, a versão para fundo escuro; sobre cru ou branco, a versão padrão. Em tecido de outra cor, a versão em uma cor.
+- Bordado e gravação: versão em uma cor, com o símbolo em 12 mm ou mais, sozinho ou na assinatura.
+- Estampa em duas tintas: versão em cor. Sobre preto ou cinza-carvão, a versão para fundo escuro; sobre cru ou branco, a versão padrão. Em estampa de uma tinta ou em tecido de outra cor, a versão em uma cor.
 - Onde a assinatura não cabe (etiqueta, zíper, tampa), só o símbolo.
 - A frase da marca pode entrar grande nas costas da camiseta ou na capa do caderno: em Space Grotesk, na cor do texto, inteira e com o ponto. O logo continua pequeno.
 - Urucum uma vez por objeto, além do centro do símbolo, no que marca: no caderno, a fita marcadora. Elástico, costura e borda em preto ou cru.

@@ -27,7 +27,7 @@ O `llms.txt` segue a especificação llmstxt.org 2.1 e é anunciado no `<head>` 
 | COMMIT DIRECTION | satisfeito | dono ratificou |
 | BUILD SYSTEM | satisfeito | masters, contrato 3.8.0, arquivos de gráfica em CMYK para couché e offset |
 | TEST IN USE | satisfeito | todas as peças declaradas renderizadas; vestuário e objetos como conceito |
-| PACKAGE | provisório | sem bloqueio do dono; falta evidência: a expressão ao lado das referências (última na 3.5.0) e a releitura das correções finais |
+| PACKAGE | provisório | sem bloqueio do dono; expressão julgada na 3.8.0 com ressalva de sistema (aberturas); as correções da segunda releitura não foram relidas |
 
 ## Critérios de direção em vigor
 
@@ -45,7 +45,8 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
 - **Diagramação e responsividade**: lidas por um revisor isolado em quatro larguras na 3.7.0. Na 3.8.0, medidas pelo estúdio em oito larguras (320 a 1440 px), sem rolagem lateral; a impressão tem 63 páginas. Os trechos alterados foram vistos pelo autor em mesa e celular.
 - **`llms.txt`**, até a 3.7.0: três rodadas de agentes isolados geraram card, tela de entrada, componentes, texto e painel só com o arquivo; os erros foram conferidos pelo autor contra o guia.
 - **Regras da 3.8.0**: um leitor isolado respondeu treze tarefas só com o texto extraído do guia. Onze tinham uma resposta só; as duas com duas respostas (salto de escala, canal para dúvida) e quatro contradições que ele achou no caminho (serigrafia, tema do fluxo curto, Urucum texto sobre escuro, responsável faltando no exemplo de registro) foram corrigidas pelo autor e não foram relidas.
-- **Expressão ao lado das referências**: não repetida desde a 3.5.0.
+- **Expressão ao lado das referências**, na 3.8.0: diretor de arte isolado, com capturas do guia e dos guias públicos de IBM, GitHub e Nubank. "Fica de pé, com ressalvas." Os quatro critérios aparecem nas peças; a malha com legenda que se pode contar, a cor como proporção, o CMYK por papel e a tabela de nomes superam a régua; nenhuma leitura de cibersegurança. Ressalva de sistema, mantida para decisão: as doze aberturas repetem título grande sobre Campo escuro e leem como manifesto (leitura de editora); o remédio proposto é cada abertura mostrar a malha com um dado da seção. Achados descartados após conferência: tela vazia no celular (captura no meio da rolagem suave), estados verde e âmbar no painel (definidos em 04.4), tipografia sem escala (está em 05.3), legenda da malha de 06 (traz os três termos). O marcador no certificado fica: sem domínio registrado, não há endereço verdadeiro para mostrar.
+- **Releitura da 3.8.0**: segundo leitor isolado, onze tarefas; as respostas duplas que restavam (Urucum em página dupla, forma × texto em Urucum, serviços em 08.3, estampa de uma tinta, nome do serviço junto da assinatura, sigla × identificador, mínimo em uma tinta, Urucum fora do papel) foram corrigidas pelo autor. Descartados após conferência: contagem do contraste (36 está certo; o riscado não aparece no texto extraído) e os modos de parceria (estão na figura de 09.3).
 - **Campo de formulário, tema do sistema e PDF de offset**: conferidos só pelo autor (render nos dois temas; valores de tinta lidos do PDF).
 - Nada disso é evidência de público.
 
@@ -67,7 +68,7 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
 
 | Ponto de contato | Maturidade | Nota |
 |---|---|---|
-| Guia da marca (tela, celular, impressão) | protótipo testado | publicado; não é final até a expressão ser julgada de novo ao lado das referências |
+| Guia da marca (tela, celular, impressão) | protótipo testado | publicado; não é final enquanto a ressalva das aberturas não for decidida |
 | `llms.txt` e `llms-full.txt` | protótipo testado | testado por agentes isolados; uso real depende de alguém passar o endereço |
 | Símbolo e assinaturas | master final em SVG e em PDF CMYK | PDF para couché e para offset, sem perfil de saída embutido; INSTITUTO em K70 |
 | Carimbo e relevo seco | master final em SVG | relevo físico não testado |
