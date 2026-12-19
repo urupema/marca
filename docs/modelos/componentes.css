@@ -1,6 +1,6 @@
 /* Instituto Urupema — componentes de marca para modelos em HTML.
    Depende de ../cores/tokens.css. */
-@import url("../cores/tokens.css?v=3.7.0");
+@import url("../cores/tokens.css?v=3.8.0");
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
@@ -14,7 +14,7 @@ body {
   font-feature-settings: "kern";
 }
 
-.escuro, [data-tema="escuro"], .claro, [data-tema="claro"] { background: var(--papel-fundo); color: var(--papel-texto); }
+.escuro, [data-tema="escuro"], .claro, [data-tema="claro"], [data-tema="sistema"] { background: var(--papel-fundo); color: var(--papel-texto); }
 
 /* ---------- papéis tipográficos ---------- */
 .monumental, .exibicao, .titulo {
@@ -114,9 +114,32 @@ body {
 .acao.cheia { background: var(--papel-texto); color: var(--papel-fundo); padding: 15px 20px; border: 0; border-radius: var(--radius-surface); }
 .acao-secundaria { font: 500 15px/1 var(--fonte-sistema); color: var(--papel-texto); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 
+/* ---------- campo de formulário: rótulo em Space Grotesk; o erro diz o que corrigir ----------
+   <div class="campo erro">
+     <label for="email">E-mail institucional</label>
+     <input id="email" type="email" aria-describedby="email-erro" aria-invalid="true">
+     <p class="ajuda" id="email-erro">Use o e-mail da sua instituição.</p>
+   </div> */
+.campo { display: grid; gap: var(--space-2); max-width: 44ch; }
+.campo label { font: 500 15px/1.4 var(--fonte-sistema); color: var(--papel-texto); }
+.campo input, .campo select, .campo textarea {
+  font: 400 16px/1.4 var(--fonte-sistema);
+  color: var(--papel-texto); background: var(--color-paper);
+  border: 1px solid var(--papel-filete-forte); border-radius: var(--radius-surface);
+  padding: 12px 14px; width: 100%;
+}
+.escuro .campo input, .escuro .campo select, .escuro .campo textarea,
+[data-tema="escuro"] .campo input, [data-tema="escuro"] .campo select, [data-tema="escuro"] .campo textarea { background: var(--papel-superficie); }
+@media (prefers-color-scheme: dark) {
+  [data-tema="sistema"] .campo input, [data-tema="sistema"] .campo select, [data-tema="sistema"] .campo textarea { background: var(--papel-superficie); }
+}
+.campo .ajuda { font-size: 14px; line-height: 1.4; color: var(--papel-texto-secundario); margin: 0; }
+.campo.erro input, .campo.erro select, .campo.erro textarea { border-color: var(--color-state-failure); }
+.campo.erro .ajuda { color: var(--color-state-failure); }
+
 /* ---------- estados de operação (produto e infraestrutura) ---------- */
 .estado { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; }
-.estado::before { content: ""; flex: none; width: 14px; height: 6px; border-radius: 3px; background: currentColor; }  /* a barra, 2,4 por 1 */
+.estado::before { content: ""; flex: none; width: 14px; height: 6px; border-radius: 3px; background: currentColor; }  /* a barra do símbolo, arredondada ao pixel */
 .estado.correto { color: var(--color-state-ok); }
 .estado.atencao { color: var(--color-state-warning); }
 .estado.falha { color: var(--color-state-failure); }

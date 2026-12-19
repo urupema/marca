@@ -2,7 +2,7 @@
 
 > Regras da marca do Instituto Urupema, instituição brasileira de pesquisa, infraestrutura computacional e formação em dados e IA, para assistentes que vão gerar peça, tela, código ou texto em nome dele. O guia completo em texto está em llms-full.txt; em caso de diferença, vale o guia em https://urupema.github.io/marca/
 
-Versão 3.7.0 · 19 dez 2026. Peças em português do Brasil. Frase da marca: "Refinar tecnologia em bem comum."
+Versão 3.8.0 · 19 dez 2026. Peças em português do Brasil. Frase da marca: "Refinar tecnologia em bem comum."
 
 As seis regras do guia, que valem em toda peça:
 
@@ -20,7 +20,7 @@ As seis regras do guia, que valem em toda peça:
 - Estados, só em produto e sempre com rótulo de texto, nunca em Urucum: correto #2F6B45, atenção #7A5A00, falha #B3303C sobre claro; #7FCB98, #D9B45A, #F08C9B sobre escuro.
 - Botão principal: fundo `--papel-texto`, texto `--papel-fundo`. Em Urucum só se nada mais na tela estiver em Urucum; o texto sobre Urucum é Campo escuro (#0B0C0E, 5,68 : 1) nos dois temas. Link secundário não conta.
 - Tema de tela: painel e monitoramento em Campo escuro; entrada, cadastro e consentimento num campo só, claro por padrão. Card e post: claro ou escuro.
-- Tamanhos: corpo 16–19 px, título 28–40 px, título de card e capa (exibição) 48–80 px, rótulo JetBrains Mono 11–13 px em caixa alta; título grande com pelo menos três vezes o corpo.
+- Tamanhos: corpo 16–19 px, título 28–40 px, título de card e capa (exibição) 48–80 px, rótulo JetBrains Mono 11–13 px em caixa alta; exibição com pelo menos três vezes o corpo.
 - Logo na tela: o símbolo, dentro da assinatura, com 44 px de altura no mínimo. O arquivo da assinatura já traz o respiro e tem 5/3 da altura do símbolo: dê a ele 74 px de altura ou mais. Sobre Campo escuro, a versão negativa: `assinatura-horizontal-negativa.svg`. Sistemas (IdP, Chat, Forja): `idp-assinatura.svg` e `idp-assinatura-negativa.svg`, e o mesmo padrão para `chat-` e `forja-`. Nomes por extenso: IdP Urupema, Chat Urupema, Forja.
 - Malha de estado: três estados de barra. Acesa na cor do texto; apagada em #CDD2D8 sobre claro e #2E3238 sobre escuro; decisão em Urucum, no máximo uma, e então nada mais na tela é Urucum. Falha e atenção não pintam barras: vão em rótulo de estado, fora da malha.
 - Fundo: Campo claro nas telas; branco (#FFFFFF) no impresso e em superfícies de produto, como cartão e campo de formulário.
@@ -36,7 +36,7 @@ As seis regras do guia, que valem em toda peça:
 
 - [Variáveis CSS](https://urupema.github.io/marca/cores/tokens.css): cores, fontes e papéis para tema claro e escuro
 - [Cores em JSON](https://urupema.github.io/marca/cores/tokens.json): formato de design tokens
-- [Estilo dos componentes](https://urupema.github.io/marca/modelos/componentes.css): tipografia por função, registro, selo, malha de estado, barra de decisão, botões, estados
+- [Estilo dos componentes](https://urupema.github.io/marca/modelos/componentes.css): tipografia por função, registro, selo, malha de estado, barra de decisão, botões, campo de formulário, estados
 - [Assinatura horizontal](https://urupema.github.io/marca/logo/assinatura-horizontal.svg): a padrão, sobre fundo claro
 - [Assinatura horizontal negativa](https://urupema.github.io/marca/logo/assinatura-horizontal-negativa.svg): sobre Campo escuro
 - [Símbolo](https://urupema.github.io/marca/logo/simbolo.svg): sozinho, quando o espaço é pequeno ou o nome já está na peça

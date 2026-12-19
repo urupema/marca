@@ -66,6 +66,24 @@
   --color-state-failure: var(--color-state-failure-dark);
 }
 
+/* documentação de produto: segue o tema do sistema de quem lê */
+@media (prefers-color-scheme: dark) {
+  [data-tema="sistema"] {
+    --papel-fundo: var(--color-dark-background);
+    --papel-superficie: var(--color-dark-surface);
+    --papel-texto: var(--color-dark-text);
+    --papel-texto-secundario: var(--color-dark-text-secondary);
+    --papel-decisao-texto: var(--color-dark-decision-text);
+    --papel-filete: var(--color-dark-rule);
+    --papel-filete-forte: var(--color-dark-rule-strong);
+    --papel-simbolo: var(--color-dark-text);
+    --papel-apagada: #2E3238;
+    --color-state-ok: var(--color-state-ok-dark);
+    --color-state-warning: var(--color-state-warning-dark);
+    --color-state-failure: var(--color-state-failure-dark);
+  }
+}
+
 /* volta ao campo claro dentro de uma peça escura */
 .claro, [data-tema="claro"] {
   --papel-fundo: var(--color-background);
