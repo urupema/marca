@@ -121,17 +121,38 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 
 /* ------------------------------------------------------------ abertura de seção */
 .abre { padding: 0 var(--m) clamp(36px, 4.4vw, 64px); min-height: min(calc(100svh - var(--topo)), 780px); display: flex; flex-direction: column; }
-.abre-cab { display: grid; grid-template-columns: repeat(12, minmax(0,1fr)); column-gap: var(--g); align-items: end; padding: clamp(40px, 5vw, 72px) 0 clamp(40px, 5vw, 72px); }
+.abre-cab { display: grid; grid-template-columns: repeat(12, minmax(0,1fr)); column-gap: var(--g); align-items: start; border-bottom: 1px solid var(--filete); padding: clamp(40px, 5vw, 72px) 0 clamp(40px, 5vw, 72px); }
 .abre h2 { grid-column: 1 / span 8; font-size: clamp(42px, 6.3vw, 100px); line-height: .95; letter-spacing: -.04em; margin-left: -.04em; }
-.abre .lede { grid-column: 9 / -1; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.4; margin: 0 0 .35em; }
+.abre .lede { grid-column: 9 / -1; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.4; margin: .5em 0 0; }
 .abre.curta { min-height: 0; }
 .abre.curta .abre-cab { padding: clamp(32px, 3.6vw, 52px) 0 clamp(28px, 3.2vw, 44px); }
-.abre.curta .prancha { margin-top: 0; padding-top: clamp(40px, 6vw, 96px); border-top: 1px solid var(--filete); }
+.abre.curta .prancha { margin-top: 0; padding-top: clamp(40px, 6vw, 96px); }
 .prancha { margin-top: auto; }
+.frase-ideia { font: 500 clamp(40px, 5.4vw, 80px)/1 var(--sis); letter-spacing: -.03em; margin: 14px 0 clamp(40px, 5vw, 72px) -.03em; max-width: 14em; text-wrap: balance; }
+.principios { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); column-gap: var(--g); }
+.principios li { border-top: 1px solid var(--filete); padding-top: 14px; }
+.principios .rotulo { display: block; margin-bottom: 8px; }
+.principios a { font: 500 clamp(17px, 1.5vw, 22px)/1.2 var(--sis); color: var(--texto); text-decoration: none; }
+.principios a:hover { text-decoration: underline; }
+.elementos { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); column-gap: var(--g); }
+.elementos li { border-top: 1px solid var(--filete); padding-top: 14px; display: flex; flex-direction: column; }
+.elementos li > a { color: var(--texto); text-decoration: none; }
+.elementos li > a:hover b { text-decoration: underline; }
+.elementos li > a .rotulo { display: block; margin-bottom: 8px; }
+.elementos b { font: 500 clamp(17px, 1.5vw, 22px)/1.2 var(--sis); }
+.el-fig { height: clamp(120px, 12vw, 180px); display: flex; align-items: center; margin: 20px 0 14px; }
+.el-fig.malha-estado svg { width: min(100%, 200px); }
+.el-grade { gap: 6%; padding: 0 9%; box-shadow: inset 0 0 0 1px var(--filete); align-items: stretch; padding-top: 12px; padding-bottom: 12px; width: min(100%, 220px); }
+.el-grade i { flex: 1; background: var(--filete); }
+.el-barra i { display: block; width: 81px; height: 34px; border-radius: 17px; background: var(--urucum); }
+.el-reg { grid-template-columns: repeat(2, minmax(0,1fr)) !important; row-gap: 10px; width: 100%; }
+.el-reg dd { font-size: 12px; }
+.el-leg { font: 500 11px/1.5 var(--reg); letter-spacing: .06em; text-transform: uppercase; color: var(--sec); }
+.grupos { --passo: clamp(20px, 3.6vw, 54px); display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0 calc(var(--passo) * 1.4); }
+.grupos svg { display: block; width: calc(var(--c) * var(--passo) - var(--passo) * .206); }
+.grupos .rotulo { margin-top: 14px; }
 .frase-prancha { font: 500 clamp(46px, 10.2vw, 164px)/.92 var(--sis); letter-spacing: -.045em; margin: 0 0 0 -.045em; max-width: none; text-wrap: balance; }
 
-.prancha.m40 svg { width: 58.4%; }
-.prancha.m49 svg { width: min(34%, 440px); }
 
 /* 01 as seis regras */
 .ouro { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: var(--g); }
@@ -518,8 +539,6 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .tl-nome { grid-column: 1 / -1; }
   .bloco.cheio .b-corpo > .regras, .bloco.cheio .b-corpo > .nota, .bloco.cheio .b-corpo > .casos { margin-left: 0; }
   .bloco.cheio .b-corpo > .duas + .nota { max-width: none; }
-  .prancha.m40 svg { width: 76%; }
-  .prancha.m49 svg { width: 52%; }
   .tl-nome { margin-bottom: 16px; }
   .tl-linha .mini { height: 150px; }
   .modo { grid-template-columns: 1fr; row-gap: 24px; padding: 36px 0; }
@@ -570,6 +589,10 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .frase-prancha { font-size: clamp(36px, 11.6vw, 80px); }
   .texto-prancha .frase-prancha { font-size: clamp(30px, 8.6vw, 44px); }
   .prancha { margin-top: 24px; }
+  .principios, .elementos { grid-template-columns: 1fr; row-gap: 20px; }
+  .elementos li:first-child { border-top: 0; padding-top: 0; }
+  .el-fig { height: auto; min-height: 90px; }
+  .grupos { --passo: 26px; gap: 24px 32px; }
   .ouro, .duas, .regras, .fichas, .casos, .contexto, .tres-estados, .frases, .demo-malha, .selo-grande dl { grid-template-columns: 1fr; }
   .ouro .esp { height: 104px; }
   .duas { row-gap: 40px; }
@@ -596,7 +619,6 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .prop-leg span { display: none; } .prop-leg b { border: 0; padding-left: 0; }
   .prova-prancha { font-size: 4.2vw; }
   .tipo-prancha .frase-prancha { font-size: 9.4vw; }
-  .prancha.m40 svg { width: 100%; }
   .regras li:last-child:nth-child(odd) { padding-right: 0; }
   .registro dd i { display: none; } .registro dd span { display: block; }
   footer.fim .registro div:nth-child(5) { grid-column: 1 / -1; }
@@ -750,8 +772,6 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .familia .amostra { font-size: 176px; }
   .selo-grande .selo-t { font-size: 44px; }
   .selo-grande svg { grid-column: 1 / span 4; } .selo-grande > div { grid-column: 6 / -1; }
-  .prancha.m40 svg { width: 58.4%; }
-  .prancha.m49 svg { width: 40%; }
   .tipo-prancha .frase-prancha { font-size: 96px; }
   .fichas { grid-template-columns: repeat(4, minmax(0,1fr)); }
   .indice ol { grid-template-columns: repeat(4, minmax(0,1fr)); }
