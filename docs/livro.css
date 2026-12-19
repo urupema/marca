@@ -68,6 +68,7 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 
 /* registro: fecha a capa, cada seção e o guia */
 .registro { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); column-gap: var(--g); margin: 0; padding: 14px 0 0; border-top: 1px solid var(--texto); }
+@media (min-width: 901px) { .demo-reg .registro { grid-template-columns: repeat(5, minmax(0,1fr)); } }
 .registro dt { font: 500 12px/1.4 var(--reg); letter-spacing: .06em; text-transform: uppercase; color: var(--sec); }
 .registro dd { margin: 3px 0 0; font: 400 14px/1.4 var(--reg); overflow-wrap: anywhere; }
 .registro a { text-decoration: none; }

@@ -32,7 +32,7 @@ Cores de apoio:
 | Cor | Hex | Função |
 |---|---|---|
 | Texto reduzido | #5A616A | texto secundário sobre Campo claro, Superfície e branco |
-| Urucum texto | #BE3F0B | texto em Urucum, só sobre Campo claro ou branco |
+| Urucum texto | #BE3F0B | texto em Urucum sobre Campo claro ou branco; sobre Campo escuro, o tom da linha abaixo |
 | Filete forte | #7E858E | bordas de campos, botões e controles |
 | Branco papel | #FFFFFF | documentos impressos e superfícies de produto |
 | Superfície escura | #14161A | superfície sobre Campo escuro |
@@ -81,18 +81,18 @@ Impressão, em CMYK (convertido do sRGB para PSO Coated v3, FOGRA51, e PSO Uncoa
 - Sem serifa e sem itálico em nenhuma peça.
 - Onde as fontes da marca podem não carregar, como arquivos que terceiros editam e e-mails, declare Arial depois da Space Grotesk e Courier New depois da JetBrains Mono, com as mesmas funções.
 - Em telas de produto, o rótulo de um campo de formulário é texto que se lê para agir: Space Grotesk, caixa normal. A JetBrains Mono fica no metadado da tela: estado, identificador, registro, código.
-- Um salto de escala por peça: a Exibição ou a Monumental tem pelo menos três vezes o tamanho do Corpo; o resto em dois ou três tamanhos.
+- Um salto de escala por peça: a Exibição ou a Monumental tem pelo menos três vezes o Corpo da mesma peça (com Corpo de 16 px, Exibição de 48 px ou mais); o resto em dois ou três tamanhos.
 - Títulos grandes com quebra de linha pelo sentido, sem palavra sozinha na última linha, alinhados à esquerda. Nada centralizado por hábito.
 
 | Função | Especificação |
 |---|---|
 | Monumental | Space Grotesk, 96–200 px ou 60–120 pt, peso 500, entrelinha 0,92, espaçamento −0,04 em; uma por peça, em capas e aberturas |
-| Exibição | Space Grotesk, 48–80 px, peso 500, entrelinha 1,0, espaçamento −0,03 em |
-| Título | Space Grotesk, 28–40 px, peso 500, entrelinha 1,1, espaçamento −0,02 em |
+| Exibição | Space Grotesk, 48–80 px ou 30–48 pt, peso 500, entrelinha 1,0, espaçamento −0,03 em |
+| Título | Space Grotesk, 28–40 px ou 17–24 pt, peso 500, entrelinha 1,1, espaçamento −0,02 em |
 | Corpo | Space Grotesk, 16–19 px ou 10–11 pt, peso 400, entrelinha 1,5, linha de 60–72 caracteres |
-| Apoio | Space Grotesk, 14–15 px, peso 400, em Texto reduzido |
+| Apoio | Space Grotesk, 14–15 px ou 8,5–9 pt, peso 400, em Texto reduzido |
 | Campo de formulário | Space Grotesk, 14–15 px, peso 500, caixa normal |
-| Rótulo | JetBrains Mono, 11–13 px, peso 500, caixa alta, espaçamento 0,06 em |
+| Rótulo | JetBrains Mono, 11–13 px ou 7–8 pt, peso 500, caixa alta, espaçamento 0,06 em |
 | Dado | JetBrains Mono, peso 400–500; em números grandes, espaçamento −0,04 em |
 
 As faixas valem para tela larga e papel; no celular, o título usa o maior tamanho que couber sem partir palavra.
@@ -101,7 +101,7 @@ As faixas valem para tela larga e papel; no celular, o título usa o maior taman
 
 Escolha o arquivo pelo fundo:
 
-| Arquivo | Fundo claro | Campo escuro | Uma cor (carimbo, relevo, gravação, serigrafia, bordado) | Uma cor sobre escuro |
+| Arquivo | Fundo claro | Campo escuro | Uma cor (carimbo, relevo, gravação, bordado, serigrafia de uma tinta) | Uma cor sobre escuro |
 |---|---|---|---|---|
 | Assinatura horizontal, a padrão | [SVG](https://urupema.github.io/marca/logo/assinatura-horizontal.svg) · [PNG](https://urupema.github.io/marca/logo/assinatura-horizontal-1200.png) | [SVG](https://urupema.github.io/marca/logo/assinatura-horizontal-negativa.svg) · [PNG](https://urupema.github.io/marca/logo/assinatura-horizontal-negativa-1200.png) | [SVG](https://urupema.github.io/marca/logo/assinatura-horizontal-mono.svg) | [SVG](https://urupema.github.io/marca/logo/assinatura-horizontal-mono-negativa.svg) |
 | Assinatura vertical, formatos estreitos e altos | [SVG](https://urupema.github.io/marca/logo/assinatura-vertical.svg) | [SVG](https://urupema.github.io/marca/logo/assinatura-vertical-negativa.svg) | [SVG](https://urupema.github.io/marca/logo/assinatura-vertical-mono.svg) | [SVG](https://urupema.github.io/marca/logo/assinatura-vertical-mono-negativa.svg) |
@@ -109,7 +109,7 @@ Escolha o arquivo pelo fundo:
 
 Ícones: [favicon](https://urupema.github.io/marca/logo/favicon.svg), [favicon 32](https://urupema.github.io/marca/logo/favicon-32.svg), [favicon 16](https://urupema.github.io/marca/logo/favicon-16.svg), [ícone de aplicativo](https://urupema.github.io/marca/logo/instituto-icone.svg), [avatar](https://urupema.github.io/marca/logo/avatar.svg).
 
-- Sobre Superfície, prefira a versão em uma cor. Na tela e no papel comum, o logo fica em cor mesmo quando a peça já tem sua decisão em Urucum: o centro do símbolo não conta.
+- Sobre Superfície, prefira a versão em uma cor. Na tela e no papel comum, o logo fica em cor mesmo quando a página já tem sua decisão em Urucum: o centro do símbolo não conta.
 - Tamanho mínimo na tela: assinatura horizontal com o símbolo em 44 px de altura (desenho com 164 px de largura; o arquivo, que traz o respiro, com 194 px); assinatura vertical com o símbolo em 44 px (desenho com 108 px; arquivo com 137 px); símbolo sozinho em 20 px, e de 16 a 20 px só com os arquivos de favicon. No papel: símbolo com 8,5 mm dentro da assinatura (horizontal: desenho com 32 mm, arquivo com 38 mm; vertical: desenho com 21 mm, arquivo com 27 mm); símbolo sozinho em 6 mm; em relevo seco, serigrafia ou bordado, símbolo com 12 mm. Abaixo do mínimo da assinatura, use só o símbolo.
 - Respiro: um terço do lado do símbolo, em toda a volta; a borda do arquivo da assinatura já é esse limite, e o arquivo do símbolo sozinho não o traz: deixe um terço do lado livre em volta. Pode crescer em capas e fachadas, nunca diminuir. O respiro é a medida do logo e não se confunde com a célula da grade da página.
 - Não acrescente frase, setor ou área à assinatura. Descritor, quando a peça pedir, vai como texto fora dela: "Pesquisa, infraestrutura e formação em dados, IA e computação."
@@ -182,7 +182,7 @@ Carregue `https://urupema.github.io/marca/cores/tokens.css` (e `https://urupema.
 | `--fonte-sistema` / `--fonte-registro` | Space Grotesk / JetBrains Mono, com substitutas |
 | `--color-state-ok` / `--color-state-warning` / `--color-state-failure` | estados de produto, sempre com rótulo |
 
-- Tema em produto: tela de operação (painel, monitoramento) abre em Campo escuro. Documentação de produto oferece os dois temas e abre no que o sistema de quem lê pede (`data-tema="sistema"`); as outras leituras longas ficam em Campo claro. Fluxo curto de decisão (entrada, cadastro, consentimento) fica num campo só do começo ao fim.
+- Tema em produto: tela de operação (painel, monitoramento) abre em Campo escuro. Documentação de produto oferece os dois temas e abre no que o sistema de quem lê pede (`data-tema="sistema"`); as outras leituras longas ficam em Campo claro. Fluxo curto de decisão (entrada, cadastro, consentimento) fica num campo só, claro por padrão, do começo ao fim.
 - Tema escuro: classe `escuro` (ou `data-tema="escuro"`) na peça ou seção; `claro` volta ao campo claro dentro dela.
 - Classes de componentes.css, que já aplicam os tamanhos da tabela de tipografia: `monumental`, `exibicao`, `titulo`, `corpo`, `apoio`, `rotulo`, `dado`, `registro`, `selo`, `malha-estado`, `barra-decisao`, `acao`, `acao cheia`, `estado correto|atencao|falha|neutro`, `campo` (rótulo, entrada, `ajuda`; com `erro`, a borda e a mensagem vão em estado de falha, e a mensagem diz o que corrigir).
 - Ícones: seis prontos e um método para desenhar outros; ver "Ícones de interface" abaixo.
