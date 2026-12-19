@@ -131,6 +131,7 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 .frase-prancha { font: 500 clamp(46px, 10.2vw, 164px)/.92 var(--sis); letter-spacing: -.045em; margin: 0 0 0 -.045em; max-width: none; text-wrap: balance; }
 
 .prancha.m40 svg { width: 58.4%; }
+.prancha.m49 svg { width: min(34%, 440px); }
 
 /* 01 as seis regras */
 .ouro { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: var(--g); }
@@ -176,7 +177,7 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 
 /* 05 tipografia */
 .tipo-prancha .rotulo { margin-bottom: 14px; }
-.tipo-prancha .frase-prancha { margin-bottom: clamp(28px, 3.4vw, 52px); }
+.tipo-prancha .frase-prancha { font-size: clamp(40px, 6.6vw, 108px); line-height: .96; letter-spacing: -.04em; max-width: 13em; margin-bottom: clamp(28px, 3.4vw, 52px); }
 .prova-prancha { font: 500 clamp(18px, 3.7vw, 58px)/1.1 var(--reg); letter-spacing: -.04em; margin: 0; max-width: none; padding-top: 14px; border-top: 1px solid var(--texto); white-space: nowrap; }
 .prova-prancha span { color: var(--sec); }
 
@@ -518,6 +519,7 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .bloco.cheio .b-corpo > .regras, .bloco.cheio .b-corpo > .nota, .bloco.cheio .b-corpo > .casos { margin-left: 0; }
   .bloco.cheio .b-corpo > .duas + .nota { max-width: none; }
   .prancha.m40 svg { width: 76%; }
+  .prancha.m49 svg { width: 52%; }
   .tl-nome { margin-bottom: 16px; }
   .tl-linha .mini { height: 150px; }
   .modo { grid-template-columns: 1fr; row-gap: 24px; padding: 36px 0; }
@@ -593,7 +595,7 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .proporcao i, .proporcao .p-superficie i { left: 20px; top: 16px; }
   .prop-leg span { display: none; } .prop-leg b { border: 0; padding-left: 0; }
   .prova-prancha { font-size: 4.2vw; }
-  .tipo-prancha .frase-prancha { font-size: 11vw; }
+  .tipo-prancha .frase-prancha { font-size: 9.4vw; }
   .prancha.m40 svg { width: 100%; }
   .regras li:last-child:nth-child(odd) { padding-right: 0; }
   .registro dd i { display: none; } .registro dd span { display: block; }
@@ -749,6 +751,8 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .selo-grande .selo-t { font-size: 44px; }
   .selo-grande svg { grid-column: 1 / span 4; } .selo-grande > div { grid-column: 6 / -1; }
   .prancha.m40 svg { width: 58.4%; }
+  .prancha.m49 svg { width: 40%; }
+  .tipo-prancha .frase-prancha { font-size: 96px; }
   .fichas { grid-template-columns: repeat(4, minmax(0,1fr)); }
   .indice ol { grid-template-columns: repeat(4, minmax(0,1fr)); }
   .ouro li > b { white-space: nowrap; font-size: 32px; }
