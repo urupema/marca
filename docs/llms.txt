@@ -7,8 +7,8 @@ Versão 3.7.0 · 19 dez 2026. Peças em português do Brasil. Frase da marca: "R
 As seis regras do guia, que valem em toda peça:
 
 1. Use os arquivos de logo prontos: nunca redesenhe, gire, troque as cores, recorte ou repita o símbolo como textura. Na tela e no papel comum, o logo fica em cor. Para gráfica, os PDF em CMYK; valores de impressão e tamanhos mínimos em llms-full.txt.
-2. Dois campos: Campo escuro (#0B0C0E) abre capas, aberturas e telas de operação; Campo claro (#F2F3F4) ou branco carrega a leitura; Superfície (#E3E6E9) agrupa e separa.
-3. Urucum (#F2551C) uma vez no que se vê de uma vez (a página, a tela, o objeto), no que pede ação ou decide; o centro do símbolo não conta. O valor que importa ganha a barra em Urucum; o algarismo fica na cor do texto. Texto em Urucum usa Urucum texto (#BE3F0B) sobre claro. Nada em Urucum sobre Superfície.
+2. Dois campos: Campo escuro (#0B0C0E) abre capas, aberturas e telas de operação; Campo claro (#F2F3F4) ou branco no miolo e no texto longo; Superfície (#E3E6E9) agrupa e separa.
+3. Urucum (#F2551C) em um elemento só por página, tela ou objeto: o que pede ação ou decide; o centro do símbolo não conta. O valor que importa ganha a barra em Urucum; o algarismo fica na cor do texto. Texto em Urucum usa Urucum texto (#BE3F0B) sobre claro. Nada em Urucum sobre Superfície.
 4. Malha de estado só com dado real: cada barra é uma unidade contável e a legenda diz quantas são. Sem dado, só o símbolo.
 5. Space Grotesk em títulos (peso 500) e texto (peso 400). JetBrains Mono só no que se pode conferir: rótulo, identificador, data, contagem, registro. Rótulo de campo de formulário é texto, em Space Grotesk. Sem serifa, sem itálico.
 6. Prove o que disser: fonte, número, versão ou responsável no lugar de superlativo. Não invente número, parceiro, resultado, nome de pessoa ou depoimento; onde faltar um dado real, deixe o marcador visível `[DADO A CONFIRMAR: o que falta]`, e os valores dos modelos são ilustrativos. Documento, certificado, relatório e tela de evidência terminam em registro: o que é, versão, data, responsável, identificador.
@@ -22,7 +22,7 @@ As seis regras do guia, que valem em toda peça:
 
 - [Variáveis CSS](https://urupema.github.io/marca/cores/tokens.css): cores, fontes e papéis para tema claro e escuro
 - [Cores em JSON](https://urupema.github.io/marca/cores/tokens.json): formato de design tokens
-- [Estilo dos componentes](https://urupema.github.io/marca/modelos/componentes.css): tipografia por papel, registro, selo, malha de estado, barra de decisão, botões, estados
+- [Estilo dos componentes](https://urupema.github.io/marca/modelos/componentes.css): tipografia por função, registro, selo, malha de estado, barra de decisão, botões, estados
 - [Assinatura horizontal](https://urupema.github.io/marca/logo/assinatura-horizontal.svg): a padrão, sobre fundo claro
 - [Assinatura horizontal negativa](https://urupema.github.io/marca/logo/assinatura-horizontal-negativa.svg): sobre Campo escuro
 - [Símbolo](https://urupema.github.io/marca/logo/simbolo.svg): sozinho, quando o espaço é pequeno ou o nome já está na peça
