@@ -4,7 +4,7 @@ Estado em 19 dez 2026, contrato e guia 3.8.0. O site urupema.github.io/marca pub
 
 ## Estágio atual
 
-PACKAGE na direção **Malha de estado**, ratificada pelo dono em 16 dez 2026. Fontes, quatro cores, símbolo e critérios estão como foram ratificados. O trabalho do estúdio está fechado; o que falta é uma verdade do dono (Pendências).
+PACKAGE na direção **Malha de estado**, ratificada pelo dono em 16 dez 2026. Fontes, quatro cores, símbolo e critérios estão como foram ratificados. O trabalho do estúdio está fechado; não falta verdade do dono; falta evidência (tabela abaixo).
 
 A 3.8.0 fecha o que a auditoria da 3.7.0 achou. Cada decisão saiu da ideia da marca, não de preferência:
 
@@ -27,7 +27,7 @@ O `llms.txt` segue a especificação llmstxt.org 2.1 e é anunciado no `<head>` 
 | COMMIT DIRECTION | satisfeito | dono ratificou |
 | BUILD SYSTEM | satisfeito | masters, contrato 3.8.0, arquivos de gráfica em CMYK para couché e offset |
 | TEST IN USE | satisfeito | todas as peças declaradas renderizadas; vestuário e objetos como conceito |
-| PACKAGE | provisório | o guia não é final enquanto durar o bloqueio do dono (Pendências, 1) |
+| PACKAGE | provisório | sem bloqueio do dono; falta evidência: a expressão ao lado das referências (última na 3.5.0) e a releitura das correções finais |
 
 ## Critérios de direção em vigor
 
@@ -67,7 +67,7 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
 
 | Ponto de contato | Maturidade | Nota |
 |---|---|---|
-| Guia da marca (tela, celular, impressão) | protótipo testado | publicado; não é final enquanto durar o bloqueio do dono |
+| Guia da marca (tela, celular, impressão) | protótipo testado | publicado; não é final até a expressão ser julgada de novo ao lado das referências |
 | `llms.txt` e `llms-full.txt` | protótipo testado | testado por agentes isolados; uso real depende de alguém passar o endereço |
 | Símbolo e assinaturas | master final em SVG e em PDF CMYK | PDF para couché e para offset, sem perfil de saída embutido; INSTITUTO em K70 |
 | Carimbo e relevo seco | master final em SVG | relevo físico não testado |
@@ -85,12 +85,11 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
 
 ## Pendências
 
-Bloqueia a publicação como final; só o dono resolve:
-
-1. **Afirmações institucionais prontas para copiar** (02.1, 05.3, 08.3). Cada uma precisa ser verdade hoje: o Instituto (a) opera infraestrutura computacional própria; (b) desenvolve plataformas para instituições cooperarem com dados sem perder o controle; (c) forma pessoas com compromisso de conexão com trabalho; (d) transfere conhecimento a organizações públicas e privadas e presta serviços tecnológicos. O que não for verdade hoje sai do guia.
+Nada bloqueia a publicação como final por parte do dono.
 
 Resolvidas nesta sessão:
 
+- **Afirmações institucionais** (02.1, 05.3, 08.3): o dono confirmou as quatro (infraestrutura própria, plataformas de cooperação com dados, formação com conexão com trabalho, transferência de conhecimento) e corrigiu os serviços para "serviços tecnológicos de pesquisa e desenvolvimento (P&D)".
 - **Responsável pela marca**: Ennio P. Lopes; o canal é github.com/urupema/marca/issues. Está em 12.3, no registro do guia, no `llms-full.txt` e no contrato.
 - **Natureza jurídica**: o dono confirmou "ICT privada sem fins lucrativos"; a ressalva saiu. O guia expande a sigla como a lei a define (Instituição Científica, Tecnológica e de Inovação); o dono a escreveu como "Instituto de Ciências e Tecnologia".
 - **Fotografia**: o dono mantém a foto gerada até ter fotos reais. A legenda já diz que ela mostra a direção e não entra em peça oficial.
