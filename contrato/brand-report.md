@@ -1,6 +1,6 @@
 # Instituto Urupema — relatório da marca
 
-Estado em 19 dez 2026, contrato e guia 3.8.0. O site urupema.github.io/marca publica a 3.8.0 quando o ramo entrar na principal; até lá serve a 3.7.0. Reescrito inteiro a cada sessão.
+Estado em 19 dez 2026, contrato e guia 3.8.0. O site urupema.github.io/marca publica a 3.8.0 desde a mesclagem de urupema/marca#20. Reescrito inteiro a cada sessão.
 
 ## Estágio atual
 
@@ -27,7 +27,7 @@ O `llms.txt` segue a especificação llmstxt.org 2.1 e é anunciado no `<head>` 
 | COMMIT DIRECTION | satisfeito | dono ratificou |
 | BUILD SYSTEM | satisfeito | masters, contrato 3.8.0, arquivos de gráfica em CMYK para couché e offset |
 | TEST IN USE | satisfeito | todas as peças declaradas renderizadas; vestuário e objetos como conceito |
-| PACKAGE | provisório | sem bloqueio do dono; expressão julgada na 3.8.0; aberturas redesenhadas, julgadas e relidas |
+| PACKAGE | satisfeito | expressão julgada na 3.8.0; aberturas redesenhadas, julgadas e relidas; publicado |
 
 ## Critérios de direção em vigor
 
@@ -69,7 +69,7 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
 
 | Ponto de contato | Maturidade | Nota |
 |---|---|---|
-| Guia da marca (tela, celular, impressão) | protótipo testado | publicado; aberturas resolvidas e relidas; final depende da mesclagem |
+| Guia da marca (tela, celular, impressão) | final | publicado na 3.8.0; aberturas resolvidas e relidas |
 | `llms.txt` e `llms-full.txt` | protótipo testado | testado por agentes isolados; uso real depende de alguém passar o endereço |
 | Símbolo e assinaturas | master final em SVG e em PDF CMYK | PDF para couché e para offset, sem perfil de saída embutido; INSTITUTO em K70 |
 | Carimbo e relevo seco | master final em SVG | relevo físico não testado |
