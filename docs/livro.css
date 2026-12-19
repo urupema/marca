@@ -68,7 +68,7 @@ th.num, td.num { text-align: right; padding-right: 0; padding-left: 16px; }
 
 /* registro: fecha a capa, cada seção e o guia */
 .registro { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); column-gap: var(--g); margin: 0; padding: 14px 0 0; border-top: 1px solid var(--texto); }
-@media (min-width: 901px) { .demo-reg .registro { grid-template-columns: repeat(5, minmax(0,1fr)); } }
+@media (min-width: 901px) { .demo-reg .registro, footer.fim .registro { grid-template-columns: repeat(5, minmax(0,1fr)); } }
 .registro dt { font: 500 12px/1.4 var(--reg); letter-spacing: .06em; text-transform: uppercase; color: var(--sec); }
 .registro dd { margin: 3px 0 0; font: 400 14px/1.4 var(--reg); overflow-wrap: anywhere; }
 .registro a { text-decoration: none; }
@@ -597,7 +597,7 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
   .prancha.m40 svg { width: 100%; }
   .regras li:last-child:nth-child(odd) { padding-right: 0; }
   .registro dd i { display: none; } .registro dd span { display: block; }
-  footer.fim .registro div:nth-child(3) { grid-column: 1 / -1; }
+  footer.fim .registro div:nth-child(5) { grid-column: 1 / -1; }
   .selo-grande .selo-t { white-space: normal; font-size: 26px; } .selo-grande .selo-t i { display: none; } .selo-grande .selo-t span { display: block; }
   .peca.par .mesa { grid-template-columns: 1fr; row-gap: 12px; }
   .familia .alfabeto { font-size: 18px; } .familia .alfabeto.reg { font-size: 15px; }

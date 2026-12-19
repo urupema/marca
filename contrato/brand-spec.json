@@ -733,7 +733,7 @@
   },
   "governance": {
     "source_of_truth": "This repository: the brand book and its files in docs/ (published by GitHub Pages) and this contract. The book is hand-edited HTML and CSS (docs/index.html, docs/livro.css); its Portuguese wording changes together with this contract. In the book the thesis is called “a ideia” and the tagline “frase da marca”. docs/llms.txt and docs/llms-full.txt restate the book for AI assistants; ferramentas/checar_llms.py fails when their version, colours, banned words or links drift from this contract, tokens.json and the book.",
-    "owner": "Brand owner appointed by the Institute's leadership; approves new applications and exceptions.",
+    "owner": "Ennio P. Lopes, brand owner appointed by the Institute's leadership; approves new applications and exceptions.",
     "change": "Proposal, test in a real application, owner approval and new version: a file fix changes the third number; a new rule or file, the second; thesis, tagline, symbol, base palette, type families or architecture, the first, with leadership approval.",
     "exceptions": "An exception is requested in writing, applies to one piece and is recorded; the same exception requested three times becomes a change proposal."
   },

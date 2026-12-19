@@ -4,7 +4,7 @@ Estado em 19 dez 2026, contrato e guia 3.8.0. O site urupema.github.io/marca pub
 
 ## Estágio atual
 
-PACKAGE na direção **Malha de estado**, ratificada pelo dono em 16 dez 2026. Fontes, quatro cores, símbolo e critérios estão como foram ratificados. O trabalho do estúdio está fechado; o que falta são verdades e decisões do dono (Pendências).
+PACKAGE na direção **Malha de estado**, ratificada pelo dono em 16 dez 2026. Fontes, quatro cores, símbolo e critérios estão como foram ratificados. O trabalho do estúdio está fechado; o que falta é uma verdade do dono (Pendências).
 
 A 3.8.0 fecha o que a auditoria da 3.7.0 achou. Cada decisão saiu da ideia da marca, não de preferência:
 
@@ -13,7 +13,7 @@ A 3.8.0 fecha o que a auditoria da 3.7.0 achou. Cada decisão saiu da ideia da m
 - **Sem prova, não é oficial.** Campo de registro sem dado leva o marcador, e a peça só sai como oficial sem marcador.
 - **Um logo por peça de roupa**, como o contrato já dizia; saiu a frase que admitia dois lados.
 - **Onde a cor não se reproduz, a marca não finge.** Em papel offset o Urucum vai só no miolo; peça em que ele decide sai em couché, até existir tinta especial.
-- **Pergunta e exceção ficam registradas.** O guia aponta github.com/urupema/marca/issues como canal; é provisório até o dono nomear o responsável (Pendências, 4).
+- **Pergunta e exceção ficam registradas.** O guia aponta github.com/urupema/marca/issues como canal; o responsável é Ennio P. Lopes.
 
 Entraram como arquivo: PDF de gráfica para papel offset, as duas fontes em TTF para instalar, o campo de formulário com erro em `componentes.css`, a mesa dos modelos em Superfície (era um cinza fora dos tokens). O contrato ganhou `book.readers`. Ficam sem mudança, por serem ratificadas ou públicas, a ideia "A malha vem antes do fluxo." e as variáveis `--papel-*`.
 
@@ -27,7 +27,7 @@ O `llms.txt` segue a especificação llmstxt.org 2.1 e é anunciado no `<head>` 
 | COMMIT DIRECTION | satisfeito | dono ratificou |
 | BUILD SYSTEM | satisfeito | masters, contrato 3.8.0, arquivos de gráfica em CMYK para couché e offset |
 | TEST IN USE | satisfeito | todas as peças declaradas renderizadas; vestuário e objetos como conceito |
-| PACKAGE | provisório | o guia não é final enquanto durarem os bloqueios do dono (Pendências, 1 a 7) |
+| PACKAGE | provisório | o guia não é final enquanto durar o bloqueio do dono (Pendências, 1) |
 
 ## Critérios de direção em vigor
 
@@ -67,7 +67,7 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
 
 | Ponto de contato | Maturidade | Nota |
 |---|---|---|
-| Guia da marca (tela, celular, impressão) | protótipo testado | publicado; não é final enquanto durarem os bloqueios do dono |
+| Guia da marca (tela, celular, impressão) | protótipo testado | publicado; não é final enquanto durar o bloqueio do dono |
 | `llms.txt` e `llms-full.txt` | protótipo testado | testado por agentes isolados; uso real depende de alguém passar o endereço |
 | Símbolo e assinaturas | master final em SVG e em PDF CMYK | PDF para couché e para offset, sem perfil de saída embutido; INSTITUTO em K70 |
 | Carimbo e relevo seco | master final em SVG | relevo físico não testado |
@@ -79,26 +79,30 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
 | Formação no celular | protótipo testado | foto provisória |
 | Parceria, coassinatura | protótipo testado | marcas de parceiros são substitutas neutras |
 | Selo de verificação | protótipo testado | |
-| Card, crachá, assinatura de e-mail, favicon, avatar | protótipo testado | crachá não produzido como objeto; telefone da assinatura é de enchimento |
+| Card, crachá, assinatura de e-mail, favicon, avatar | protótipo testado | crachá não produzido como objeto; contatos da assinatura em marcador |
 | Vestuário e objetos (doze peças de vestuário, três vistas de caderno, garrafa, caneca, sacola) | conceito | imagens geradas no FLUX com o arquivo do logo como referência; nenhuma peça produzida; regras de 11.4 ratificadas pelo dono |
 | IdP (login, e-mail, documentação) | aplicado em produção | urupema/idp#63 mesclado; e2e e axe passaram |
 
 ## Pendências
 
-Bloqueiam a publicação como final; só o dono resolve:
+Bloqueia a publicação como final; só o dono resolve:
 
-1. **Fotografia.** A única foto do guia e a do modelo de formação não são do Instituto. Trocar por foto real ou publicar 07.1 só com as regras.
-2. **Natureza jurídica.** 08.6 e o `llms-full.txt` dizem que "ICT privada sem fins lucrativos" depende do estatuto. Confirmar e retirar a ressalva, ou tirar a expressão.
-3. **Afirmações institucionais prontas para copiar** (02.1, 05.3, 08.3): infraestrutura própria, plataformas, transferência de conhecimento, formação com encaminhamento a trabalho. Cada uma precisa ser verdadeira hoje.
-4. **Responsável pela marca**: falta o nome. O canal publicado é github.com/urupema/marca/issues, escolhido pelo estúdio por já existir e deixar registro; confirmar ou dar outro.
-5. **Tinta especial do Urucum**: em offset o Urucum sai da gama do CMYK; a referência se escolhe com leque físico na mão. Até lá o guia manda a peça em que o Urucum decide para couché: não bloqueia mais a produção.
-6. **Domínio**: o guia diz urupema.github.io/marca; as peças usam institutourupema.org.
-7. **Dados de enchimento**: telefone "+55 11 0000-0000"; "Trilha de engenharia de dados" e "registro de execuções da Forja" aparecem como reais.
+1. **Afirmações institucionais prontas para copiar** (02.1, 05.3, 08.3). Cada uma precisa ser verdade hoje: o Instituto (a) opera infraestrutura computacional própria; (b) desenvolve plataformas para instituições cooperarem com dados sem perder o controle; (c) forma pessoas com compromisso de conexão com trabalho; (d) transfere conhecimento a organizações públicas e privadas e presta serviços tecnológicos. O que não for verdade hoje sai do guia.
+
+Resolvidas nesta sessão:
+
+- **Responsável pela marca**: Ennio P. Lopes; o canal é github.com/urupema/marca/issues. Está em 12.3, no registro do guia, no `llms-full.txt` e no contrato.
+- **Natureza jurídica**: o dono confirmou "ICT privada sem fins lucrativos"; a ressalva saiu. O guia expande a sigla como a lei a define (Instituição Científica, Tecnológica e de Inovação); o dono a escreveu como "Instituto de Ciências e Tecnologia".
+- **Fotografia**: o dono mantém a foto gerada até ter fotos reais. A legenda já diz que ela mostra a direção e não entra em peça oficial.
+- **Tinta especial do Urucum**: o dono não tem como decidir e a decisão é técnica; o estúdio fixou "peça em que o Urucum decide sai em couché" como regra. Escolher uma tinta especial vira melhoria opcional, que pede gráfica e leque físico.
+- **Domínio**: o guia fica em urupema.github.io/marca. `institutourupema.org`, usado nos modelos, não está registrado (consulta RDAP em 19 dez 2026): um certificado que apontasse para ele poderia ser verificado por quem comprasse o domínio. Os endereços dos modelos viraram marcador, e as capturas do certificado e da assinatura de e-mail foram refeitas.
+- **Dados de enchimento**: o telefone de enchimento virou marcador. Nomes de pessoa, programa e turma nos modelos ficam como exemplo, como o guia já declara.
 
 Decisões do dono que não bloqueiam:
 
 - **Números públicos reais** (aceleradores, nós, parceiros, execuções). Até lá, malha com número de exemplo não vai para peça pública.
 - **Apresentação institucional em inglês.**
+- **Domínio institucional das peças**: qual dos domínios do Instituto vai em e-mail, site e verificação de certificado. Até lá, o marcador.
 
 Dependências de realidade e de capacidade:
 

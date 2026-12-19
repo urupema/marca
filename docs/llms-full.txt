@@ -262,7 +262,7 @@ Vocabulário:
 
 - Palavras da casa, quando forem verdade: critério; prova; evidência; origem; soberania; federação; circulação; capacidade; acesso; trabalho; responsabilidade; revogação; versão; infraestrutura; cooperação.
 - Palavras que não usamos: disruptivo; revolucionário; transformação digital; solução 360°; ecossistema sem estrutura real; democratizar sem mecanismo e medida; empoderar; de ponta; líder.
-- Só escreva "ICT privada sem fins lucrativos" quando houver confirmação de que o estatuto do Instituto sustenta a qualificação.
+- O Instituto é uma ICT privada sem fins lucrativos (Instituição Científica, Tecnológica e de Inovação, como define a lei).
 
 Apresentação curta, pronta para copiar: "O Instituto Urupema refina tecnologia em bem comum: pesquisa, infraestrutura e formação para que dados, computação e conhecimento circulem com critério, soberania e prova."
 
@@ -329,6 +329,10 @@ Uniforme técnico, camiseta, camisa, blusa, garrafa, caneca, caderno, sacola. O 
 - Caderno: a capa pode levar o registro como campos de preencher (Projeto, Início, Caderno nº, Responsável), com a assinatura no canto inferior; o miolo, linha de registro no alto e pontos.
 - Sem malha de estado: brinde e roupa não têm dado para contar.
 - Ao gerar imagem de uma peça, dê o arquivo do logo como referência e confira o desenho ampliado: nove barras, só a do centro em Urucum, INSTITUTO e urupema legíveis. Se o desenho sair diferente, a imagem não serve.
+
+## Quem decide
+
+- O responsável pela marca, Ennio P. Lopes, aprova aplicações novas e exceções. Dúvida que os cinco princípios não resolvem e pedido de exceção vão por escrito em https://github.com/urupema/marca/issues.
 
 ## Conferência antes de entregar
 
