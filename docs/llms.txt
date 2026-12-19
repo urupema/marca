@@ -21,7 +21,9 @@ As seis regras do guia, que valem em toda peça:
 - Botão principal: fundo `--papel-texto`, texto `--papel-fundo`. Em Urucum só se nada mais na tela estiver em Urucum; o texto sobre Urucum é Campo escuro (#0B0C0E, 5,68 : 1) nos dois temas. Link secundário não conta.
 - Tema de tela: painel e monitoramento em Campo escuro; entrada, cadastro e consentimento num campo só, claro por padrão. Card e post: claro ou escuro.
 - Tamanhos: corpo 16–19 px, título 28–40 px, título de card e capa (exibição) 48–80 px, rótulo JetBrains Mono 11–13 px em caixa alta; título grande com pelo menos três vezes o corpo.
-- Logo na tela: o símbolo, dentro da assinatura, com 44 px de altura no mínimo; o arquivo já traz o respiro. Sobre Campo escuro, a versão negativa: `assinatura-horizontal-negativa.svg`. Sistemas (IdP, Chat, Forja): `idp-assinatura.svg` e `idp-assinatura-negativa.svg`, e o mesmo padrão para `chat-` e `forja-`.
+- Logo na tela: o símbolo, dentro da assinatura, com 44 px de altura no mínimo. O arquivo da assinatura já traz o respiro e tem 5/3 da altura do símbolo: dê a ele 74 px de altura ou mais. Sobre Campo escuro, a versão negativa: `assinatura-horizontal-negativa.svg`. Sistemas (IdP, Chat, Forja): `idp-assinatura.svg` e `idp-assinatura-negativa.svg`, e o mesmo padrão para `chat-` e `forja-`. Nomes por extenso: IdP Urupema, Chat Urupema, Forja.
+- Malha de estado: três estados de barra. Acesa na cor do texto; apagada em #CDD2D8 sobre claro e #2E3238 sobre escuro; decisão em Urucum, no máximo uma, e então nada mais na tela é Urucum. Falha e atenção não pintam barras: vão em rótulo de estado, fora da malha.
+- Fundo: Campo claro nas telas; branco (#FFFFFF) no impresso e em superfícies de produto, como cartão e campo de formulário.
 - Datas: por extenso no texto (20 de fevereiro de 2027); abreviadas, sem ponto, em registro, legenda de figura e tabela (20 fev 2027).
 - Card, convite, post e tela de entrada não levam registro. Rodapé de tela de entrada: nome do Instituto e links de privacidade e ajuda.
 
