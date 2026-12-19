@@ -662,7 +662,7 @@ footer.fim > p { font-size: clamp(22px, 2.4vw, 34px); line-height: 1.22; letter-
    página inteira em Campo escuro; o resto corre em páginas com margem,
    cabeça e número. Os links de arquivo somem: no papel vale o endereço. */
 @page { size: 420mm 297mm; margin: 20mm 25mm 20mm;
-  @bottom-left { content: "Instituto Urupema · Guia da marca · Edição 3.6.0 · 18 dez 2026"; font: 500 8pt "JetBrains Mono", monospace; letter-spacing: .06em; text-transform: uppercase; color: #5A616A; }
+  @bottom-left { content: "Instituto Urupema · Guia da marca · Edição 3.7.0 · 19 dez 2026"; font: 500 8pt "JetBrains Mono", monospace; letter-spacing: .06em; text-transform: uppercase; color: #5A616A; }
   @bottom-right { content: counter(page); font: 500 8pt "JetBrains Mono", monospace; color: #0B0C0E; } }
 @page escuro { size: 420mm 297mm; margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
 @media print {

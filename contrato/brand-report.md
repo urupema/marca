@@ -1,10 +1,10 @@
 # Instituto Urupema — relatório da marca
 
-Estado em 18 dez 2026, contrato 3.6.0, guia publicado em urupema.github.io/marca. Reescrito inteiro a cada sessão.
+Estado em 19 dez 2026, contrato 3.7.0, guia publicado em urupema.github.io/marca. Reescrito inteiro a cada sessão.
 
 ## Estágio atual
 
-PACKAGE na direção **Malha de estado** (ratificada pelo dono em 16 dez 2026). Fontes, quatro cores, símbolo e critérios não mudaram desde a ratificação. A 3.6.0 (urupema/marca#14) acrescentou vestuário e objetos (11.4) e uma revisão completa de diagramação e responsividade. O trabalho do estúdio está fechado: o que falta são verdades e decisões do dono, listadas em Pendências.
+PACKAGE na direção **Malha de estado** (ratificada pelo dono em 16 dez 2026). Fontes, quatro cores, símbolo e critérios não mudaram desde a ratificação. A 3.6.0 acrescentou vestuário e objetos (11.4) e a revisão de diagramação e responsividade. A 3.7.0 resolveu, com aprovação do dono, oito pares de regras que se contradiziam: as seis regras básicas são as mesmas no guia e no `llms.txt`; o algarismo nunca é Urucum, o valor que importa ganha a barra; estado nunca é Urucum; "uma vez" vale para o que se vê de uma vez (página, tela, objeto); o logo fica em cor; produto endossado usa o próprio ícone, sem o símbolo do Instituto; a tabela de contraste mostra todos os pares e proíbe só por regra da marca ou abaixo de 3 : 1 (36 permitidos, eram 28); o tamanho mínimo diz também a largura do arquivo, que traz o respiro. O trabalho do estúdio está fechado: o que falta são verdades e decisões do dono, listadas em Pendências.
 
 | Estágio | Estado | Observação |
 |---|---|---|
@@ -12,7 +12,7 @@ PACKAGE na direção **Malha de estado** (ratificada pelo dono em 16 dez 2026). 
 | FRAME | satisfeito | quatro critérios pareados confirmados pelo dono |
 | DIVERGE | satisfeito | três linhagens em prancha ao lado do piso |
 | COMMIT DIRECTION | satisfeito | dono ratificou |
-| BUILD SYSTEM | satisfeito | masters, contrato 3.6.0, arquivos de gráfica em CMYK |
+| BUILD SYSTEM | satisfeito | masters, contrato 3.7.0, arquivos de gráfica em CMYK |
 | TEST IN USE | satisfeito | todas as peças declaradas renderizadas; vestuário e objetos como conceito |
 | PACKAGE | provisório | o guia não é final enquanto durarem os bloqueios do dono (Pendências, 1 a 7) |
 
@@ -31,6 +31,7 @@ Evitar a leitura de editora ou fundação cultural, de SaaS ou documentação de
 - **Transferência**: quatro leitores isolados (gráfica, programador, designer, redator) trabalharam só com o guia; as lacunas foram fechadas na 3.4.0 e o teste não foi repetido. O método de ícone foi testado por um leitor isolado que desenhou cinco ícones novos na família.
 - **Diagramação e responsividade da 3.6.0**: medida pelo estúdio em dez larguras (320 a 1440 px) e na impressão em A3, depois lida por um revisor isolado sobre capturas em 1440, 1024, 768 e 390. Dos vinte apontamentos, dezoito entraram; os dois mantidos estão abaixo. Sem rolagem lateral em nenhuma largura; a impressão tem 61 páginas sem página órfã.
 - **Vestuário e objetos (11.4)**: cada imagem conferida ampliada contra o master pelo autor; não julgado por avaliador isolado.
+- **3.7.0**: só texto e quatro modelos com o logo de volta em cor; conferida pelo autor nas capturas, nas verificações do pacote e no PDF, que mantém a paginação.
 - Nada disso é evidência de público.
 
 ## Apontado e mantido, para decisão do dono
@@ -79,7 +80,6 @@ Bloqueiam a publicação como final; só o dono resolve:
 
 Decisões do dono que não bloqueiam:
 
-- **Escolher entre regras que se contradizem** (proposta pronta, não aplicada porque cada uma pede escolha): seis regras de cor no guia e oito no `llms.txt`; numeral nunca em Urucum contra "valor que importa"; estado em Urucum (04.3 contra 04.4); Urucum uma vez por página, por peça ou por composição; logo em cor ou em uma cor quando a malha já usa Urucum; produto endossado "sem símbolo" contra o ícone da Forja; o "não" da tabela 04.5 é regra de marca, e hoje proíbe pares que passam no contraste; largura mínima medida na tinta ou no arquivo com respiro.
 - **Números públicos reais** (aceleradores, nós, parceiros, execuções). Até lá, malha com número de exemplo não vai para peça pública.
 - **Apresentação institucional em inglês.**
 

@@ -2,7 +2,7 @@
 
 > Tudo o que um assistente precisa para gerar peça, tela, código ou texto em nome do Instituto Urupema, instituição brasileira de pesquisa, infraestrutura computacional e formação em dados e IA. Em caso de diferença, vale o guia ilustrado em https://urupema.github.io/marca/
 
-Versão 3.6.0 · 18 dez 2026. Peças em português do Brasil.
+Versão 3.7.0 · 19 dez 2026. Peças em português do Brasil.
 
 A marca deve ser lida como instituição de computação e IA, atual e confiável. Não pode parecer editora ou fundação cultural, SaaS ou fintech genérico, nem empresa de cibersegurança. O nome indígena (urupema é a peneira) informa o método, uma malha que decide o que passa, e nunca vira grafismo ou vocabulário pseudoindígena.
 
@@ -25,7 +25,7 @@ Quatro cores de marca:
 | Campo claro | #F2F3F4 | fundo de leitura em telas |
 | Superfície | #E3E6E9 | agrupa e separa; filetes |
 | Campo escuro | #0B0C0E | capas, aberturas, telas de operação; texto e símbolo sobre claro |
-| Urucum | #F2551C | a decisão, uma vez por peça |
+| Urucum | #F2551C | a decisão, uma vez por página, tela ou objeto |
 
 Cores de apoio:
 
@@ -38,7 +38,7 @@ Cores de apoio:
 | Superfície escura | #14161A | superfície sobre Campo escuro |
 | Filete escuro | #262A30 | filetes sobre Campo escuro |
 | Texto reduzido sobre escuro | #9AA0A8 | texto secundário sobre Campo escuro |
-| Urucum texto sobre escuro | #FF7A45 | chamada ou estado sobre Campo escuro, só a partir de 16 px e peso 500 |
+| Urucum texto sobre escuro | #FF7A45 | chamada sobre Campo escuro, só a partir de 16 px e peso 500; estado usa as cores de estado |
 | Filete forte escuro | #6B727B | bordas de controles sobre Campo escuro |
 | Barra apagada | #CDD2D8 | unidade apagada da malha sobre claro |
 | Barra apagada sobre escuro | #2E3238 | unidade apagada da malha sobre escuro |
@@ -56,8 +56,8 @@ Cores de estado, só em produto e operação e sempre com rótulo de texto; nunc
 
 Regras:
 
-- Urucum aparece uma vez por página, tela ou peça, além do centro do símbolo, num destes: chamada principal, botão, etapa atual, valor que importa, barra de decisão ou barra da malha. Título nunca é a decisão. Numerais, listas, títulos, fundos, ícones, links e séries secundárias de gráficos nunca são Urucum. Nunca Urucum como campo grande.
-- Nada em Urucum sobre Superfície (contraste insuficiente). Sobre Superfície, o texto é Campo escuro ou Texto reduzido.
+- Urucum aparece uma vez no que se vê de uma vez (a página impressa, a tela, o objeto), além do centro do símbolo, num destes: chamada principal, botão, etapa atual, valor que importa, barra de decisão ou barra da malha. Título nunca é a decisão. Algarismos, listas, títulos, fundos, ícones, links e séries secundárias de gráficos nunca são Urucum: o valor que importa ganha a barra de decisão ou a barra do gráfico em Urucum, e o algarismo fica na cor do texto. Estado nunca é Urucum. Nunca Urucum como campo grande.
+- Nada em Urucum sobre Superfície, nem Urucum texto: é regra da marca, não só de contraste. Sobre Superfície, o texto é Campo escuro ou Texto reduzido, e as cores de estado valem; o Filete forte sobre Superfície fica abaixo de 3 : 1. Sobre Superfície escura valem Campo claro, Texto reduzido sobre escuro, Urucum texto sobre escuro, Filete forte escuro (bordas) e as cores de estado sobre escuro; Urucum não. O guia mostra a razão de contraste de cada par em 04.5.
 - Campo escuro vale para a peça ou a seção inteira, nunca para um cartão escuro solto.
 - No impresso, o miolo sai em papel branco; Campo claro é o fundo das telas.
 - Os neutros são frios; o único calor da marca é o Urucum.
@@ -109,11 +109,11 @@ Escolha o arquivo pelo fundo:
 
 Ícones: [favicon](https://urupema.github.io/marca/logo/favicon.svg), [favicon 32](https://urupema.github.io/marca/logo/favicon-32.svg), [favicon 16](https://urupema.github.io/marca/logo/favicon-16.svg), [ícone de aplicativo](https://urupema.github.io/marca/logo/instituto-icone.svg), [avatar](https://urupema.github.io/marca/logo/avatar.svg).
 
-- Sobre Superfície, prefira a versão em uma cor.
-- Tamanho mínimo na tela: assinatura horizontal com o símbolo em 44 px de altura (164 px de largura); assinatura vertical com o símbolo em 44 px (108 px de largura); símbolo sozinho em 20 px, e de 16 a 20 px só com os arquivos de favicon. No papel: símbolo com 8,5 mm dentro da assinatura (horizontal com 32 mm de largura, vertical com 21 mm); símbolo sozinho em 6 mm; em relevo seco, serigrafia ou bordado, símbolo com 12 mm. Abaixo do mínimo da assinatura, use só o símbolo.
-- Respiro: um terço do lado do símbolo, em toda a volta; a borda do arquivo já é esse limite. Pode crescer em capas e fachadas, nunca diminuir. O respiro é a medida do logo e não se confunde com a célula da grade da página.
+- Sobre Superfície, prefira a versão em uma cor. Na tela e no papel comum, o logo fica em cor mesmo quando a peça já tem sua decisão em Urucum: o centro do símbolo não conta.
+- Tamanho mínimo na tela: assinatura horizontal com o símbolo em 44 px de altura (desenho com 164 px de largura; o arquivo, que traz o respiro, com 194 px); assinatura vertical com o símbolo em 44 px (desenho com 108 px; arquivo com 137 px); símbolo sozinho em 20 px, e de 16 a 20 px só com os arquivos de favicon. No papel: símbolo com 8,5 mm dentro da assinatura (horizontal: desenho com 32 mm, arquivo com 38 mm; vertical: desenho com 21 mm, arquivo com 27 mm); símbolo sozinho em 6 mm; em relevo seco, serigrafia ou bordado, símbolo com 12 mm. Abaixo do mínimo da assinatura, use só o símbolo.
+- Respiro: um terço do lado do símbolo, em toda a volta; a borda do arquivo da assinatura já é esse limite, e o arquivo do símbolo sozinho não o traz: deixe um terço do lado livre em volta. Pode crescer em capas e fachadas, nunca diminuir. O respiro é a medida do logo e não se confunde com a célula da grade da página.
 - Não acrescente frase, setor ou área à assinatura. Descritor, quando a peça pedir, vai como texto fora dela: "Pesquisa, infraestrutura e formação em dados, IA e computação."
-- Nunca redesenhe, gire, espelhe, espace, reordene ou recorte as barras, nem troque as cores delas; não ponha letras dentro do símbolo; não repita o símbolo como textura nem o amplie como fundo. O único recorte da malha é o ícone de sistema, que vem pronto no arquivo.
+- Nunca redesenhe, gire, espelhe, espace, reordene ou recorte as barras, nem troque as cores delas; não ponha letras dentro do símbolo; não repita o símbolo como textura nem o amplie como fundo. O único recorte da malha é o ícone de sistema, que vem pronto no arquivo. Sistema sem barra atribuída aparece só com o nome em texto, sem ícone, até o responsável pela marca atribuir a barra.
 - Para gráfica, use os PDF vetoriais em CMYK: [assinatura horizontal](https://urupema.github.io/marca/logo/impressao/assinatura-horizontal-cmyk.pdf), [horizontal negativa](https://urupema.github.io/marca/logo/impressao/assinatura-horizontal-negativa-cmyk.pdf), [vertical](https://urupema.github.io/marca/logo/impressao/assinatura-vertical-cmyk.pdf), [vertical negativa](https://urupema.github.io/marca/logo/impressao/assinatura-vertical-negativa-cmyk.pdf), [símbolo](https://urupema.github.io/marca/logo/impressao/simbolo-cmyk.pdf), [símbolo negativo](https://urupema.github.io/marca/logo/impressao/simbolo-negativa-cmyk.pdf), [horizontal em preto](https://urupema.github.io/marca/logo/impressao/assinatura-horizontal-preto.pdf) e [símbolo em preto](https://urupema.github.io/marca/logo/impressao/simbolo-preto.pdf). Neles o Campo escuro sai em preto puro (K100).
 
 ## Malha de estado
@@ -284,7 +284,7 @@ Como se escreve o que se repete:
 |---|---|---|
 | Instituto | Instituto Urupema | a assinatura do Instituto; o símbolo é só dele |
 | Serviço da casa | nome descritivo + Urupema (IdP Urupema, Chat Urupema) | assinatura horizontal do Instituto, filete e nome do serviço |
-| Produto endossado | nome próprio (Forja) | nome sobre a linha "um produto do Instituto Urupema", em texto, sem símbolo |
+| Produto endossado | nome próprio (Forja) | nome sobre a linha "um produto do Instituto Urupema", em texto, sem o símbolo do Instituto; o produto usa o próprio ícone |
 | Programa (de pesquisa, educação ou impacto; ex.: Trilha de engenharia de dados do Instituto Urupema) | nome descritivo + "do Instituto Urupema" | sem assinatura própria; nome próprio só com público externo recorrente e horizonte de vários anos |
 | Componente técnico | sem nome público; descrito pela função | — |
 
@@ -325,7 +325,7 @@ Uniforme técnico, camiseta, camisa, blusa, garrafa, caneca, caderno, sacola. O 
 - Estampa em duas tintas: versão em cor. Sobre preto ou cinza-carvão, a versão para fundo escuro; sobre cru ou branco, a versão padrão. Em tecido de outra cor, a versão em uma cor.
 - Onde a assinatura não cabe (etiqueta, zíper, tampa), só o símbolo.
 - A frase da marca pode entrar grande nas costas da camiseta ou na capa do caderno: em Space Grotesk, na cor do texto, inteira e com o ponto. O logo continua pequeno.
-- Urucum uma vez por peça, além do centro do símbolo, no que marca: no caderno, a fita marcadora. Elástico, costura e borda em preto ou cru.
+- Urucum uma vez por objeto, além do centro do símbolo, no que marca: no caderno, a fita marcadora. Elástico, costura e borda em preto ou cru.
 - Caderno: a capa pode levar o registro como campos de preencher (Projeto, Início, Caderno nº, Responsável), com a assinatura no canto inferior; o miolo, linha de registro no alto e pontos.
 - Sem malha de estado: brinde e roupa não têm dado para contar.
 - Ao gerar imagem de uma peça, dê o arquivo do logo como referência e confira o desenho ampliado: nove barras, só a do centro em Urucum, INSTITUTO e urupema legíveis. Se o desenho sair diferente, a imagem não serve.

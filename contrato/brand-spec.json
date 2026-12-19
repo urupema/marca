@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 5,
-    "version": "3.6.0",
+    "version": "3.7.0",
     "brand_name": "Instituto Urupema",
     "tier": "full",
     "touchpoints": [
@@ -59,7 +59,7 @@
       },
       {
         "name": "One decision in Urucum",
-        "rule": "Per composition (page, screen, piece), at most one element in Urucum besides the centre of the symbol, which is part of the mark and does not count. Numerals, lists, headings, backgrounds, icons, running-text links and secondary chart series are never Urucum."
+        "rule": "In what is seen at once (the printed page, the screen, the object), at most one element in Urucum besides the centre of the symbol, which is part of the mark and does not count. Numerals (the value that matters takes the decision bar or the chart bar in Urucum; the numeral stays in the text colour), lists, headings, backgrounds, icons, running-text links and secondary chart series are never Urucum."
       },
       {
         "name": "Legible structure, not decorative network",
@@ -352,15 +352,16 @@
     },
     "palette": {
       "names_note": "Colour names state the role (Campo claro, Superfície, Campo escuro, Texto reduzido, Filete forte); Urucum is the one proper name. Names are Portuguese and are not translated.",
-      "behavior": "Two fields: Campo escuro opens (covers, hero, product and operations screens) and Campo claro or white reads (body, documents, tables). Superfície separates and groups. Urucum appears once per composition as the decision. Functional colours exist for contrast and states and never represent the brand in communication.",
+      "behavior": "Two fields: Campo escuro opens (covers, hero, product and operations screens) and Campo claro or white reads (body, documents, tables). Superfície separates and groups. Urucum appears once in what is seen at once (the printed page, the screen, the object) as the decision. Functional colours exist for contrast and states and never represent the brand in communication.",
       "rules": [
-        "Text in Urucum uses Urucum texto, and only on Campo claro or white; on Superfície, text is Campo escuro or Texto reduzido, and no Urucum bar sits on Superfície (2.75:1).",
+        "Text in Urucum uses Urucum texto, and only on Campo claro or white. Neither Urucum nor Urucum texto sits on Superfície: a brand rule, not only a contrast one. On Superfície, text is Campo escuro or Texto reduzido, and state colours are allowed.",
         "A Superfície rule separates only where space already separates; borders of fields, buttons and controls use Filete forte (3:1).",
         "State colours exist only in product and operations, always with a label; never in institutional communication.",
         "A Campo escuro background is a decision for a whole piece or a whole section, not a loose dark card.",
         "In print, body pages use white paper; Campo claro is the field of screens.",
-        "Urucum texto sobre escuro only at 16 px or more with weight 500 or more: call to action, state or highlight, never body text.",
-        "Neutrals are cool and carry no hue of their own; warmth exists only in Urucum."
+        "Urucum texto sobre escuro only at 16 px or more with weight 500 or more: call to action or highlight, never body text and never a state; states use the state colours.",
+        "Neutrals are cool and carry no hue of their own; warmth exists only in Urucum.",
+        "The contrast table shows the ratio of every text-on-field pair; a pair is forbidden only by a brand rule (Urucum and Urucum texto on Superfície, Urucum on Superfície escura) or by falling below 3:1 (Filete forte on Superfície)."
       ],
       "print": {
         "coated": {
@@ -522,6 +523,46 @@
         "text": "{color.state.failure_dark}",
         "background": "{color.dark.background}",
         "usage": "body"
+      },
+      {
+        "text": "{color.state.ok}",
+        "background": "{color.surface}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.state.warning}",
+        "background": "{color.surface}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.state.failure}",
+        "background": "{color.surface}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.dark.text}",
+        "background": "{color.dark.surface}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.dark.rule_strong}",
+        "background": "{color.dark.surface}",
+        "usage": "ui"
+      },
+      {
+        "text": "{color.state.ok_dark}",
+        "background": "{color.dark.surface}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.state.warning_dark}",
+        "background": "{color.dark.surface}",
+        "usage": "body"
+      },
+      {
+        "text": "{color.state.failure_dark}",
+        "background": "{color.dark.surface}",
+        "usage": "body"
       }
     ],
     "typography": {
@@ -570,17 +611,17 @@
         "criterion": "SVG masters with outlined lettering, symbol geometry identical to the 285-unit master, and structural check with no font, raster or script. Masters are final files: a change is made in the SVG itself and checked again."
       },
       "construction": "3 × 3 mesh of 81 × 34 bars with radius 17, alternating horizontal and vertical; the horizontal centre bar is Urucum. Respiro = one third of the symbol side (95 units of the 285-unit master). In the signatures, the cap height of INSTITUTO equals the bar thickness (34), the x-height of urupema equals the bar length (81), the gap between the two lines equals the gap between bars (44.5), the distance from symbol to text is one bar length (81) in both signatures, and in the horizontal signature the text block, from cap top to the end of the descenders, is centred on the symbol's height.",
-      "clear_space": "One respiro (one third of the symbol side) on every side of the symbol or the signature; the files already include it as their own edge. The respiro is the logo's unit and is not the page cell of the grid.",
+      "clear_space": "One respiro (one third of the symbol side) on every side of the symbol or the signature. The signature files include it as their own edge; the symbol file alone does not, so leave one third of its side free around it. The respiro is the logo's unit and is not the page cell of the grid.",
       "minimum_size": {
         "symbol": "20 px with the master; 16 to 20 px with the pixel-fitted favicon files; 6 mm in print",
-        "horizontal_signature": "symbol at least 44 px tall on screen (signature 164 px wide) or 8.5 mm in print (signature 32 mm wide), so that INSTITUTO stays legible; below that, the symbol alone",
-        "vertical_signature": "the same minimum symbol height: 44 px (signature 108 px wide) or 8.5 mm (signature 21 mm wide)",
+        "horizontal_signature": "symbol at least 44 px tall on screen (drawing 164 px wide; the file, which includes the respiro, 194 px) or 8.5 mm in print (drawing 32 mm, file 38 mm), so that INSTITUTO stays legible; below that, the symbol alone",
+        "vertical_signature": "the same minimum symbol height: 44 px (drawing 108 px wide, file 137 px) or 8.5 mm (drawing 21 mm, file 27 mm)",
         "single_ink_relief": "symbol at least 12 mm in blind embossing, screen print or embroidery, so that the bars do not close",
         "single_ink_relief_basis": "Studio recommendation from the 1.4 mm bar thickness at that size; not yet confirmed by a production proof.",
         "stamp": "40 mm diameter; below that, the symbol in one colour",
         "stamp_basis": "At 25 mm the lower ring text measured 0.6 mm cap height and the inner ring 0.13 mm; 40 mm is the smallest size at which the upper text reaches 1.6 mm and the inner ring 0.2 mm."
       },
-      "variants": "Campo escuro and Urucum on light, with INSTITUTO in Texto reduzido; Campo claro and Urucum on Campo escuro; one colour Campo escuro for stamp, blind embossing and engraving; one colour Campo claro on dark. Stamp lettering is Space Grotesk 500 in outline.",
+      "variants": "Campo escuro and Urucum on light, with INSTITUTO in Texto reduzido; Campo claro and Urucum on Campo escuro; one colour Campo escuro for stamp, blind embossing and engraving; one colour Campo claro on dark. Stamp lettering is Space Grotesk 500 in outline. On screen and ordinary paper the logo stays in colour even when the piece already has its decision in Urucum: the symbol's centre does not count.",
       "rules": [
         "Do not redraw, rotate, mirror, respace or reorder the bars; do not place letters inside the symbol.",
         "The symbol is always whole: never cropped, never enlarged into a field, never a pattern or texture. What extends across a surface is the malha de estado, not the symbol. The one declared crop is the system icon, drawn once and delivered as a file; nobody crops the symbol to make another.",
@@ -678,7 +719,7 @@
     "rules": [
       "Instituto Urupema is the parent brand and the only source of institutional authority; the symbol belongs to it alone.",
       "House service: a system the Institute's own community uses to exist as an institution (identity, communication, organisation). It takes a descriptive name followed by Urupema and signs with the Institute's horizontal signature, a vertical rule and the service name in Space Grotesk 400 at the x-height of urupema.",
-      "Endorsed product: a system offered to other institutions, who operate or buy it directly and need to recognise it where the Institute does not appear. It takes its own name, set in Space Grotesk 600 at the x-height of urupema, over the line “um produto do Instituto Urupema” in text, one bar length below the name's baseline; no symbol in the line.",
+      "Endorsed product: a system offered to other institutions, who operate or buy it directly and need to recognise it where the Institute does not appear. It takes its own name, set in Space Grotesk 600 at the x-height of urupema, over the line “um produto do Instituto Urupema” in text, one bar length below the name's baseline; no symbol of the Institute in the line; the product keeps its own system icon. A system without an assigned bar appears by name in text only, browser tab and header included, until the brand owner assigns one.",
       "A research, education or impact programme uses a descriptive name followed by “do Instituto Urupema”; it gets its own name only with a recurring external audience and a multi-year horizon, and never creates a symbol.",
       "An internal technical component gets no public name; it is described by its function.",
       "An initiative that does not answer the urupema test (raw technology goes in, passes through criteria, becomes value for those who need it) is a strategic exception and gets neither name nor signature.",
